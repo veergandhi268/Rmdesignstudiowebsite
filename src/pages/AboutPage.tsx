@@ -13,6 +13,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const topTextRef = useRef<HTMLDivElement | null>(null);
   const bottomTextRef = useRef<HTMLDivElement | null>(null);
+  const [hasVideoStarted, setHasVideoStarted] = useState(false);
   const [isMobileViewport, setIsMobileViewport] = useState(() =>
     typeof window !== 'undefined'
       ? window.matchMedia('(max-width: 767px)').matches
@@ -194,6 +195,15 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 willChange: 'clip-path',
               }}
             >
+              {!hasVideoStarted && (
+                <img
+                  src={heroPosterSrc}
+                  alt=""
+                  fetchPriority="high"
+                  decoding="sync"
+                  className="pointer-events-none absolute inset-0 w-full h-full object-cover object-center"
+                />
+              )}
               <video
                 ref={videoRef}
                 src={heroVideoSrc}
@@ -207,7 +217,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 onLoadedData={() => {
                   void videoRef.current?.play().catch(() => {});
                 }}
-                className="w-full h-full object-cover object-center will-change-transform"
+                onPlaying={() => setHasVideoStarted(true)}
+                className={`w-full h-full object-cover object-center will-change-transform transition-opacity duration-200 ${
+                  hasVideoStarted ? 'opacity-100' : 'opacity-0'
+                }`}
                 style={{
                   transform: 'translate3d(0, 0, 0) scale(1.05)',
                   backfaceVisibility: 'hidden',

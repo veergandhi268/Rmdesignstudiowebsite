@@ -43,6 +43,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
   const [city, setCity] = useState('');
   const [message, setMessage] = useState('');
   const [submitted, setSubmitted] = useState(false);
+  const [hasVideoStarted, setHasVideoStarted] = useState(false);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -116,11 +117,23 @@ export const ContactPage: React.FC<ContactPageProps> = ({
 
   return (
     <div className="bg-[#F5F1EB] text-[#161412]">
-      {/* 1. Full-Bleed Hero Architectural Video (Home Hero Parity, Starting at 1s) */}
+      {/* 1. Full-Bleed Hero Architectural Video (Home Hero Parity) */}
       <section
         ref={heroSectionRef}
         className="relative w-full h-[100svh] min-h-[540px] sm:min-h-[660px] overflow-hidden bg-[#171411]"
       >
+        {!hasVideoStarted && (
+          <img
+            src={heroPosterSrc}
+            alt=""
+            fetchPriority="high"
+            decoding="sync"
+            className="pointer-events-none absolute inset-0 w-full h-full object-cover object-center"
+            style={{
+              transform: `translate3d(0, 0, 0) scale(${isMobileViewport ? 1.01 : 1.06})`,
+            }}
+          />
+        )}
         <video
           ref={videoRef}
           src={heroVideoSrc}
@@ -131,7 +144,10 @@ export const ContactPage: React.FC<ContactPageProps> = ({
           playsInline
           preload="auto"
           onLoadedData={handleVideoLoadedData}
-          className="absolute inset-0 w-full h-full object-cover object-center"
+          onPlaying={() => setHasVideoStarted(true)}
+          className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-200 ${
+            hasVideoStarted ? 'opacity-100' : 'opacity-0'
+          }`}
           style={{
             transform: `translate3d(0, 0, 0) scale(${isMobileViewport ? 1.01 : 1.06})`,
             backfaceVisibility: 'hidden',

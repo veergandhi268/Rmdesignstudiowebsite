@@ -21,6 +21,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   const lastFadeRef = useRef(false);
   const lastLightRef = useRef(false);
   const [isLogoRevealPhase, setIsLogoRevealPhase] = useState(false);
+  const [hasVideoStarted, setHasVideoStarted] = useState(false);
   const [isMobileViewport, setIsMobileViewport] = useState(() =>
     typeof window !== 'undefined'
       ? window.matchMedia('(max-width: 767px)').matches
@@ -86,6 +87,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
     const video = videoRef.current;
     if (!video) return;
     const cur = video.currentTime;
+    if (cur > 0 && !hasVideoStarted) {
+      setHasVideoStarted(true);
+    }
     const nextFade = cur >= fadeStart;
     const nextLight = cur >= lightStart;
 
@@ -105,6 +109,18 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       id="hero"
       className="relative w-full h-[100svh] min-h-[540px] sm:min-h-[660px] overflow-hidden bg-[#171411]"
     >
+      {/* Seamless First-Frame Backdrop — prevents iOS WebKit blank dark flash while MP4 decodes */}
+      {!hasVideoStarted && (
+        <img
+          src={posterSrc}
+          alt=""
+          fetchPriority="high"
+          decoding="sync"
+          className="pointer-events-none absolute inset-0 w-full h-full object-cover object-center"
+          style={{ transform: 'translate3d(0, 0, 0) scale(1.01)' }}
+        />
+      )}
+
       {/* Full-Bleed Architectural Film — Vertical 9:16 on Mobile, Widescreen 16:9 on Desktop */}
       <video
         ref={videoRef}
@@ -120,9 +136,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             void videoRef.current?.play().catch(() => {});
           }
         }}
+        onPlaying={() => setHasVideoStarted(true)}
         onTimeUpdate={handleTimeUpdate}
         onLoadedMetadata={handleTimeUpdate}
-        className="absolute inset-0 w-full h-full object-cover object-center"
+        className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-200 ${
+          hasVideoStarted ? 'opacity-100' : 'opacity-0'
+        }`}
         style={{ transform: 'translate3d(0, 0, 0) scale(1.01)', backfaceVisibility: 'hidden' }}
       />
 
