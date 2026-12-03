@@ -35,6 +35,27 @@
     />
   </head>
   <body class="bg-[#F5F1EB] text-[#161412] antialiased selection:bg-[#24352C] selection:text-[#F5F1EB]">
+    <script>
+      (function () {
+        var m = window.matchMedia && window.matchMedia('(max-width: 767px)').matches;
+        var p = window.location.pathname.replace(/\/+$/, '') || '/';
+        var s =
+          p === '/about'
+            ? m ? '/videos/about-mobile.mp4' : '/videos/about-desktop.mp4'
+            : p === '/contact'
+              ? m ? '/videos/contact-studio-mobile.mp4' : '/videos/contact-studio.mp4'
+              : p === '/'
+                ? m ? '/videos/risha-mehta-hero-mobile.mp4' : '/videos/risha-mehta-hero.mp4'
+                : '';
+        if (s) {
+          var v = document.createElement('video');
+          v.preload = 'auto';
+          v.muted = true;
+          v.src = s;
+          v.load();
+        }
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

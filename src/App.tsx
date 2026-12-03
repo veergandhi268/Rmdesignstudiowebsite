@@ -2,6 +2,7 @@ import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import { HeaderNav } from './components/HeaderNav';
 import { OpeningWordmarkIntro } from './components/OpeningWordmarkIntro';
 import { FooterSection } from './components/FooterSection';
+import { VideoPrewarmer } from './components/VideoPrewarmer';
 import { HomePage } from './pages/HomePage';
 import { PROJECTS } from './data/studioData';
 import type { PageRoute, ProjectItem } from './types';
@@ -252,6 +253,8 @@ export function App() {
           />
         </Suspense>
       )}
+
+      <VideoPrewarmer activePage={locationState.page} />
     </div>
   );
 }

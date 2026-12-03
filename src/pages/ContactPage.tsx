@@ -32,7 +32,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
 
   const heroVideoSrc = isMobileViewport
     ? '/videos/contact-studio-mobile.mp4'
-    : '/videos/contact-studio.mp4#t=1';
+    : '/videos/contact-studio.mp4';
 
   const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
@@ -78,27 +78,10 @@ export const ContactPage: React.FC<ContactPageProps> = ({
     return () => observer.disconnect();
   }, [isHeroPlaying, isMobileViewport]);
 
-  const handleVideoLoaded = () => {
-    if (isMobileViewport) return;
+  const handleVideoLoadedData = () => {
     const video = videoRef.current;
-    if (!video) return;
-    if (video.currentTime < 1) {
-      video.currentTime = 1;
-    }
-  };
-
-  const handleVideoTimeUpdate = () => {
-    if (isMobileViewport) return;
-    const video = videoRef.current;
-    if (!video) return;
-    if (video.currentTime < 1) {
-      video.currentTime = 1;
-    } else if (video.duration && video.currentTime >= video.duration - 0.12) {
-      video.currentTime = 1;
-      if (isHeroPlaying) {
-        void video.play().catch(() => {});
-      }
-    }
+    if (!video || !isHeroPlaying) return;
+    void video.play().catch(() => {});
   };
 
   const scrollToForm = () => {
@@ -140,20 +123,11 @@ export const ContactPage: React.FC<ContactPageProps> = ({
           src={heroVideoSrc}
           poster="/projects/deval-ben-office/renders/option-2-1.jpg"
           autoPlay
-          loop={isMobileViewport}
+          loop
           muted={isMuted}
           playsInline
           preload="auto"
-          onLoadedMetadata={handleVideoLoaded}
-          onTimeUpdate={handleVideoTimeUpdate}
-          onEnded={() => {
-            if (!isMobileViewport && videoRef.current) {
-              videoRef.current.currentTime = 1;
-              if (isHeroPlaying) {
-                void videoRef.current.play().catch(() => {});
-              }
-            }
-          }}
+          onLoadedData={handleVideoLoadedData}
           className="absolute inset-0 w-full h-full object-cover object-center"
           style={{
             transform: `translate3d(0, 0, 0) scale(${isMobileViewport ? 1.01 : 1.06})`,

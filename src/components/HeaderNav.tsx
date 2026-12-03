@@ -42,7 +42,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 h-[56px] sm:h-[64px] lg:h-[72px] flex items-center will-change-transform ${
+      className={`fixed top-0 left-0 right-0 z-50 h-[68px] sm:h-[72px] flex items-center will-change-transform ${
         playIntro
           ? 'kw-intro-bar'
           : 'transition-[background-color,color,border-color] duration-300 ease-out'
@@ -57,7 +57,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
       }`}
     >
       <div className="w-full mx-auto max-w-[1600px] px-4 sm:px-8 lg:px-14">
-        <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-3 sm:gap-4">
+        <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-4">
           {/* Left Navigation Group — Hamburger on Mobile/Tablet, Links on Desktop */}
           <nav
             aria-label="Primary Left Navigation"
@@ -69,10 +69,14 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             <button
               type="button"
               onClick={onToggleMenu}
-              className="lg:hidden inline-flex items-center gap-2 font-editorial text-[13px] cursor-pointer"
+              className="lg:hidden inline-flex items-center gap-2 font-editorial text-[14px] p-1 -ml-1 cursor-pointer"
               aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             >
-              {isMenuOpen ? <X className="w-4 h-4 stroke-[1.25]" /> : <Menu className="w-4 h-4 stroke-[1.25]" />}
+              {isMenuOpen ? (
+                <X className="w-6 h-6 stroke-[1.5]" />
+              ) : (
+                <Menu className="w-6 h-6 stroke-[1.5]" />
+              )}
               <span className="hidden sm:inline">{isMenuOpen ? 'Close' : 'Menu'}</span>
             </button>
 
@@ -96,7 +100,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             </div>
           </nav>
 
-          {/* Centre Top Sovereign Wordmark — Druk Wide Heavy Style (Restored per Page) */}
+          {/* Centre Top Sovereign Wordmark — Large Stacked Style on Mobile Matching Reference */}
           <a
             href="/"
             onClick={(e) => {
@@ -107,20 +111,38 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
               playIntro ? 'kw-intro-mark' : ''
             }`}
           >
+            {isSubPage ? (
+              <span
+                className={`kelly-wordmark uppercase leading-none whitespace-nowrap transition-transform duration-300 ${
+                  isScrolled
+                    ? 'text-[13.5px] sm:text-[16px] md:text-[17px] tracking-[0.03em]'
+                    : 'text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] tracking-[0.03em]'
+                }`}
+              >
+                RM DESIGN STUDIO
+              </span>
+            ) : (
+              <>
+                <span className="sm:hidden kelly-wordmark uppercase leading-[0.92] tracking-[0.03em] text-[16.5px]">
+                  <span className="block">RISHA</span>
+                  <span className="block">MEHTA</span>
+                </span>
+                <span
+                  className={`hidden sm:inline-block kelly-wordmark uppercase leading-none whitespace-nowrap transition-transform duration-300 ${
+                    isScrolled
+                      ? 'text-[16px] md:text-[17px] tracking-[0.03em]'
+                      : 'text-[16px] md:text-[18px] lg:text-[20px] tracking-[0.03em]'
+                  }`}
+                >
+                  RISHA MEHTA
+                </span>
+              </>
+            )}
             <span
-              className={`kelly-wordmark uppercase leading-none whitespace-nowrap transition-transform duration-300 ${
+              className={`kelly-wordmark uppercase leading-none whitespace-nowrap mt-1 transition-colors duration-300 ${subTextClass} ${
                 isScrolled
-                  ? 'text-[12px] sm:text-[15px] md:text-[17px] tracking-[0.03em]'
-                  : 'text-[12.5px] sm:text-[16px] md:text-[18px] lg:text-[20px] tracking-[0.03em]'
-              }`}
-            >
-              {isSubPage ? 'RM DESIGN STUDIO' : 'RISHA MEHTA'}
-            </span>
-            <span
-              className={`kelly-wordmark uppercase leading-none whitespace-nowrap mt-1 sm:mt-1.5 transition-colors duration-300 ${subTextClass} ${
-                isScrolled
-                  ? 'text-[8px] sm:text-[9.5px] md:text-[10px] tracking-[0.14em]'
-                  : 'text-[8.5px] sm:text-[10px] md:text-[11px] tracking-[0.15em]'
+                  ? 'text-[9px] sm:text-[9.5px] md:text-[10px] tracking-[0.14em]'
+                  : 'text-[9.5px] sm:text-[10px] md:text-[11px] tracking-[0.15em]'
               }`}
             >
               {isSubPage ? 'RISHA MEHTA' : 'RM DESIGN STUDIO'}
@@ -155,40 +177,40 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             </div>
 
             {(activePage === 'home' || activePage === 'contact') && (
-              <div className="inline-flex items-center gap-2">
+              <div className="inline-flex items-center gap-1 sm:gap-2">
                 <button
                   type="button"
                   onClick={onToggleHeroPlay}
-                  className={`inline-flex items-center gap-1.5 p-1.5 border transition-all duration-500 cursor-pointer ${
+                  className={`inline-flex items-center gap-1.5 p-1.5 sm:border transition-colors duration-300 cursor-pointer ${
                     useDarkInk
-                      ? 'border-[#161412]/25 hover:border-[#161412]'
-                      : 'border-[#FAF7F2]/35 hover:border-[#FAF7F2]'
+                      ? 'sm:border-[#161412]/25 hover:border-[#161412]'
+                      : 'sm:border-[#FAF7F2]/35 hover:border-[#FAF7F2]'
                   }`}
                   aria-label={isHeroPlaying ? 'Pause hero film' : 'Play hero film'}
                   title={isHeroPlaying ? 'Pause' : 'Play'}
                 >
                   {isHeroPlaying ? (
-                    <Pause className="w-3.5 h-3.5 stroke-[1.35]" />
+                    <Pause className="w-[18px] h-[18px] sm:w-3.5 sm:h-3.5 stroke-[1.5]" />
                   ) : (
-                    <Play className="w-3.5 h-3.5 stroke-[1.35]" />
+                    <Play className="w-[18px] h-[18px] sm:w-3.5 sm:h-3.5 stroke-[1.5]" />
                   )}
                 </button>
 
                 <button
                   type="button"
                   onClick={onToggleMute}
-                  className={`inline-flex items-center gap-1.5 p-1.5 border transition-all duration-500 cursor-pointer ${
+                  className={`inline-flex items-center gap-1.5 p-1.5 sm:border transition-colors duration-300 cursor-pointer ${
                     useDarkInk
-                      ? 'border-[#161412]/25 hover:border-[#161412]'
-                      : 'border-[#FAF7F2]/35 hover:border-[#FAF7F2]'
+                      ? 'sm:border-[#161412]/25 hover:border-[#161412]'
+                      : 'sm:border-[#FAF7F2]/35 hover:border-[#FAF7F2]'
                   }`}
                   aria-label={isMuted ? 'Unmute studio film audio' : 'Mute studio film audio'}
                   title={isMuted ? 'Sound Off' : 'Sound On'}
                 >
                   {isMuted ? (
-                    <VolumeX className="w-3.5 h-3.5 stroke-[1.35]" />
+                    <VolumeX className="w-[18px] h-[18px] sm:w-3.5 sm:h-3.5 stroke-[1.5]" />
                   ) : (
-                    <Volume2 className="w-3.5 h-3.5 stroke-[1.35]" />
+                    <Volume2 className="w-[18px] h-[18px] sm:w-3.5 sm:h-3.5 stroke-[1.5]" />
                   )}
                 </button>
               </div>

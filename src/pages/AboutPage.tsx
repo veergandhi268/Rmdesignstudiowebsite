@@ -200,6 +200,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 playsInline
                 preload="auto"
                 disablePictureInPicture
+                onLoadedData={() => {
+                  void videoRef.current?.play().catch(() => {});
+                }}
                 className="w-full h-full object-cover object-center will-change-transform"
                 style={{
                   transform: 'translate3d(0, 0, 0) scale(1.05)',

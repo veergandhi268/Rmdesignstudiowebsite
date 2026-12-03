@@ -112,6 +112,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         muted={isMuted}
         playsInline
         preload="auto"
+        onLoadedData={() => {
+          if (isPlaying) {
+            void videoRef.current?.play().catch(() => {});
+          }
+        }}
         onTimeUpdate={handleTimeUpdate}
         onLoadedMetadata={handleTimeUpdate}
         className="absolute inset-0 w-full h-full object-cover object-center"
