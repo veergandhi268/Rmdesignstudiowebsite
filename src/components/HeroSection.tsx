@@ -106,6 +106,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       <video
         ref={videoRef}
         src={videoSrc}
+        poster="/projects/divya-jyoti/renders/living-room-1.jpg"
         autoPlay
         loop
         muted={isMuted}

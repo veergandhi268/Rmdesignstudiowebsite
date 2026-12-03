@@ -138,6 +138,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
         <video
           ref={videoRef}
           src={heroVideoSrc}
+          poster="/projects/deval-ben-office/renders/option-2-1.jpg"
           autoPlay
           loop={isMobileViewport}
           muted={isMuted}
