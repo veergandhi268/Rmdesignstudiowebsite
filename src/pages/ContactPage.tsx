@@ -122,22 +122,9 @@ export const ContactPage: React.FC<ContactPageProps> = ({
         ref={heroSectionRef}
         className="relative w-full h-[100svh] min-h-[540px] sm:min-h-[660px] overflow-hidden bg-[#171411]"
       >
-        {!hasVideoStarted && (
-          <img
-            src={heroPosterSrc}
-            alt=""
-            fetchPriority="high"
-            decoding="sync"
-            className="pointer-events-none absolute inset-0 w-full h-full object-cover object-center"
-            style={{
-              transform: `translate3d(0, 0, 0) scale(${isMobileViewport ? 1.01 : 1.06})`,
-            }}
-          />
-        )}
         <video
           ref={videoRef}
           src={heroVideoSrc}
-          poster={heroPosterSrc}
           autoPlay
           loop
           muted={isMuted}
@@ -145,12 +132,27 @@ export const ContactPage: React.FC<ContactPageProps> = ({
           preload="auto"
           onLoadedData={handleVideoLoadedData}
           onPlaying={() => setHasVideoStarted(true)}
-          className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-200 ${
-            hasVideoStarted ? 'opacity-100' : 'opacity-0'
-          }`}
+          onTimeUpdate={() => {
+            if (!hasVideoStarted && videoRef.current && videoRef.current.currentTime > 0) {
+              setHasVideoStarted(true);
+            }
+          }}
+          className="absolute inset-0 z-0 w-full h-full object-cover object-center"
           style={{
             transform: `translate3d(0, 0, 0) scale(${isMobileViewport ? 1.01 : 1.06})`,
             backfaceVisibility: 'hidden',
+          }}
+        />
+        <img
+          src={heroPosterSrc}
+          alt=""
+          fetchPriority="high"
+          decoding="sync"
+          className={`pointer-events-none absolute inset-0 z-[1] w-full h-full object-cover object-center transition-opacity duration-200 ${
+            hasVideoStarted ? 'opacity-0' : 'opacity-100'
+          }`}
+          style={{
+            transform: `translate3d(0, 0, 0) scale(${isMobileViewport ? 1.01 : 1.06})`,
           }}
         />
 

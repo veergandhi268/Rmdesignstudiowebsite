@@ -109,23 +109,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       id="hero"
       className="relative w-full h-[100svh] min-h-[540px] sm:min-h-[660px] overflow-hidden bg-[#171411]"
     >
-      {/* Seamless First-Frame Backdrop — prevents iOS WebKit blank dark flash while MP4 decodes */}
-      {!hasVideoStarted && (
-        <img
-          src={posterSrc}
-          alt=""
-          fetchPriority="high"
-          decoding="sync"
-          className="pointer-events-none absolute inset-0 w-full h-full object-cover object-center"
-          style={{ transform: 'translate3d(0, 0, 0) scale(1.01)' }}
-        />
-      )}
-
-      {/* Full-Bleed Architectural Film — Vertical 9:16 on Mobile, Widescreen 16:9 on Desktop */}
+      {/* Full-Bleed Architectural Film — stays opacity-100 so Android Chromium never throttles decode */}
       <video
         ref={videoRef}
         src={videoSrc}
-        poster={posterSrc}
         autoPlay
         loop
         muted={isMuted}
@@ -139,10 +126,20 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         onPlaying={() => setHasVideoStarted(true)}
         onTimeUpdate={handleTimeUpdate}
         onLoadedMetadata={handleTimeUpdate}
-        className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-200 ${
-          hasVideoStarted ? 'opacity-100' : 'opacity-0'
-        }`}
+        className="absolute inset-0 z-0 w-full h-full object-cover object-center"
         style={{ transform: 'translate3d(0, 0, 0) scale(1.01)', backfaceVisibility: 'hidden' }}
+      />
+
+      {/* Seamless First-Frame Overlay — prevents iOS & Android blank frame before first video tick */}
+      <img
+        src={posterSrc}
+        alt=""
+        fetchPriority="high"
+        decoding="sync"
+        className={`pointer-events-none absolute inset-0 z-[1] w-full h-full object-cover object-center transition-opacity duration-200 ${
+          hasVideoStarted ? 'opacity-0' : 'opacity-100'
+        }`}
+        style={{ transform: 'translate3d(0, 0, 0) scale(1.01)' }}
       />
 
       {/* Restrained editorial scrim for legibility during interior frames */}

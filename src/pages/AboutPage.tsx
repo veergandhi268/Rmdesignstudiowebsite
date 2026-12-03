@@ -195,19 +195,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 willChange: 'clip-path',
               }}
             >
-              {!hasVideoStarted && (
-                <img
-                  src={heroPosterSrc}
-                  alt=""
-                  fetchPriority="high"
-                  decoding="sync"
-                  className="pointer-events-none absolute inset-0 w-full h-full object-cover object-center"
-                />
-              )}
               <video
                 ref={videoRef}
                 src={heroVideoSrc}
-                poster={heroPosterSrc}
                 autoPlay
                 loop
                 muted
@@ -218,13 +208,25 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                   void videoRef.current?.play().catch(() => {});
                 }}
                 onPlaying={() => setHasVideoStarted(true)}
-                className={`w-full h-full object-cover object-center will-change-transform transition-opacity duration-200 ${
-                  hasVideoStarted ? 'opacity-100' : 'opacity-0'
-                }`}
+                onTimeUpdate={() => {
+                  if (!hasVideoStarted && videoRef.current && videoRef.current.currentTime > 0) {
+                    setHasVideoStarted(true);
+                  }
+                }}
+                className="relative z-0 w-full h-full object-cover object-center will-change-transform"
                 style={{
                   transform: 'translate3d(0, 0, 0) scale(1.05)',
                   backfaceVisibility: 'hidden',
                 }}
+              />
+              <img
+                src={heroPosterSrc}
+                alt=""
+                fetchPriority="high"
+                decoding="sync"
+                className={`pointer-events-none absolute inset-0 z-[1] w-full h-full object-cover object-center transition-opacity duration-200 ${
+                  hasVideoStarted ? 'opacity-0' : 'opacity-100'
+                }`}
               />
             </div>
 
