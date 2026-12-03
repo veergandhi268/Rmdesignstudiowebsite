@@ -40,7 +40,7 @@ export const VideoPrewarmer: React.FC<VideoPrewarmerProps> = ({ activePage }) =>
   useEffect(() => {
     const timer = window.setTimeout(() => {
       setReady(true);
-    }, 900);
+    }, 250);
     return () => window.clearTimeout(timer);
   }, []);
 
