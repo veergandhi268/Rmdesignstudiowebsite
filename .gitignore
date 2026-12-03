@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output & caches
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+.vite/
+
+# macOS & Editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# Environment & Vercel
+.env
+.env.*
+.vercel
+
+# Raw architectural archive at repo root (contains >100MB MP4s exceeding GitHub file limit)
+/Projects/

@@ -1,0 +1,1184 @@
+{
+  "divya-jyoti": {
+    "sitePhotos": [],
+    "renders": [
+      {
+        "src": "/projects/divya-jyoti/renders/dadi-room-1.jpg",
+        "label": "DADI ROOM 1",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1008,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/renders/dadi-room-2.jpg",
+        "label": "DADI ROOM 2",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/renders/living-room-1.jpg",
+        "label": "LIVING ROOM 1",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1472,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/renders/living-room-2.jpg",
+        "label": "LIVING ROOM 2",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/renders/parent-s-bedroom.jpg",
+        "label": "PARENT S BEDROOM",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/renders/rea-room-1.jpg",
+        "label": "REA ROOM 1",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/renders/rea-room-2.jpg",
+        "label": "REA ROOM 2",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      }
+    ],
+    "siteProcess": [
+      {
+        "src": "/projects/divya-jyoti/siteProcess/entrance-foyer.jpg",
+        "label": "entrance foyer",
+        "category": "Site Progress & Execution",
+        "width": 1200,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218125956.jpg",
+        "label": "IMG20251218125956",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218125958.jpg",
+        "label": "IMG20251218125958",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130003.jpg",
+        "label": "IMG20251218130003",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130009.jpg",
+        "label": "IMG20251218130009",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130014.jpg",
+        "label": "IMG20251218130014",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130017.jpg",
+        "label": "IMG20251218130017",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130023.jpg",
+        "label": "IMG20251218130023",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130024.jpg",
+        "label": "IMG20251218130024",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130026.jpg",
+        "label": "IMG20251218130026",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130327.jpg",
+        "label": "IMG20251218130327",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130336.jpg",
+        "label": "IMG20251218130336",
+        "category": "Site Progress & Execution",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130339.jpg",
+        "label": "IMG20251218130339",
+        "category": "Site Progress & Execution",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130348.jpg",
+        "label": "IMG20251218130348",
+        "category": "Site Progress & Execution",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130506.jpg",
+        "label": "IMG20251218130506",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130517.jpg",
+        "label": "IMG20251218130517",
+        "category": "Site Progress & Execution",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130537.jpg",
+        "label": "IMG20251218130537",
+        "category": "Site Progress & Execution",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130547.jpg",
+        "label": "IMG20251218130547",
+        "category": "Site Progress & Execution",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20251218130558.jpg",
+        "label": "IMG20251218130558",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20260321115855.jpg",
+        "label": "IMG20260321115855",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20260321115858.jpg",
+        "label": "IMG20260321115858",
+        "category": "Site Progress & Execution",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20260321115904.jpg",
+        "label": "IMG20260321115904",
+        "category": "Site Progress & Execution",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20260321115909.jpg",
+        "label": "IMG20260321115909",
+        "category": "Site Progress & Execution",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20260321115915.jpg",
+        "label": "IMG20260321115915",
+        "category": "Site Progress & Execution",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20260321121259.jpg",
+        "label": "IMG20260321121259",
+        "category": "Site Progress & Execution",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/img20260321123105.jpg",
+        "label": "IMG20260321123105",
+        "category": "Site Progress & Execution",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/living-room-1.jpg",
+        "label": "living room 1",
+        "category": "Site Progress & Execution",
+        "width": 1600,
+        "height": 1200,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/living-room-2.jpg",
+        "label": "living room 2",
+        "category": "Site Progress & Execution",
+        "width": 1600,
+        "height": 1200,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/passage-2.jpg",
+        "label": "passage 2",
+        "category": "Site Progress & Execution",
+        "width": 1200,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/passage.jpg",
+        "label": "passage",
+        "category": "Site Progress & Execution",
+        "width": 1200,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/rea-bedroom-2.jpg",
+        "label": "rea bedroom 2",
+        "category": "Site Progress & Execution",
+        "width": 1200,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/divya-jyoti/siteProcess/rea-bedroom.jpg",
+        "label": "rea bedroom",
+        "category": "Site Progress & Execution",
+        "width": 1200,
+        "height": 1600,
+        "orientation": "portrait"
+      }
+    ],
+    "videos": [],
+    "documents": [
+      {
+        "src": "/projects/divya-jyoti/divya-jyoti-renders.pdf",
+        "label": "DIVYA JYOTI RENDERS"
+      }
+    ]
+  },
+  "three-solutions": {
+    "sitePhotos": [
+      {
+        "src": "/projects/three-solutions/sitePhotos/1.jpg",
+        "label": "1",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/2.jpg",
+        "label": "2",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/3.jpg",
+        "label": "3",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/4.jpg",
+        "label": "4",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/5.jpg",
+        "label": "5",
+        "category": "Completed Site",
+        "width": 1600,
+        "height": 1068,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/6.jpg",
+        "label": "6",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/7.jpg",
+        "label": "7",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/8.jpg",
+        "label": "8",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/9.jpg",
+        "label": "9",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/10.jpg",
+        "label": "10",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/11.jpg",
+        "label": "11",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/12.jpg",
+        "label": "12",
+        "category": "Completed Site",
+        "width": 1600,
+        "height": 1068,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/13.jpg",
+        "label": "13",
+        "category": "Completed Site",
+        "width": 1600,
+        "height": 1068,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/14.jpg",
+        "label": "14",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/15.jpg",
+        "label": "15",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/16.jpg",
+        "label": "16",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/17.jpg",
+        "label": "17",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/18.jpg",
+        "label": "18",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/19.jpg",
+        "label": "19",
+        "category": "Completed Site",
+        "width": 1600,
+        "height": 1068,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/20.jpg",
+        "label": "20",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/21.jpg",
+        "label": "21",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/22.jpg",
+        "label": "22",
+        "category": "Completed Site",
+        "width": 1600,
+        "height": 1068,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/23.jpg",
+        "label": "23",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/24.jpg",
+        "label": "24",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/25.jpg",
+        "label": "25",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/26.jpg",
+        "label": "26",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/27.jpg",
+        "label": "27",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/28.jpg",
+        "label": "28",
+        "category": "Completed Site",
+        "width": 1069,
+        "height": 1600,
+        "orientation": "portrait"
+      }
+    ],
+    "renders": [
+      {
+        "src": "/projects/three-solutions/renders/8.jpg",
+        "label": "8",
+        "category": "Design Render",
+        "width": 1445,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/renders/bathroom-1.jpg",
+        "label": "BATHROOM 1",
+        "category": "Design Render",
+        "width": 900,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/renders/bathroom-2.jpg",
+        "label": "BATHROOM 2",
+        "category": "Design Render",
+        "width": 782,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/renders/main-cabin-2.jpg",
+        "label": "MAIN CABIN 2",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1241,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/renders/main-cabin-3.jpg",
+        "label": "MAIN CABIN 3",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1566,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/renders/option-7b.jpg",
+        "label": "OPTION 7B",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1280,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/renders/pantry-area.jpg",
+        "label": "PANTRY AREA",
+        "category": "Design Render",
+        "width": 891,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/renders/reception-back-panel.jpg",
+        "label": "reception back panel",
+        "category": "Design Render",
+        "width": 900,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/renders/reception-table.jpg",
+        "label": "reception table",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1493,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/renders/staff-working-area-waiting-area.jpg",
+        "label": "STAFF WORKING AREA,WAITING AREA",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 881,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/renders/waiting-area.jpg",
+        "label": "WAITING AREA",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1465,
+        "orientation": "landscape"
+      }
+    ],
+    "siteProcess": [
+      {
+        "src": "/projects/three-solutions/siteProcess/img20260918124501.jpg",
+        "label": "IMG20260918124501",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20260924103346.jpg",
+        "label": "IMG20260924103346",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20260924103351.jpg",
+        "label": "IMG20260924103351",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20260927132024.jpg",
+        "label": "IMG20260927132024",
+        "category": "Execution Process",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20260927132922.jpg",
+        "label": "IMG20260927132922",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20260929131436.jpg",
+        "label": "IMG20260929131436",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20260930122557.jpg",
+        "label": "IMG20260930122557",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20260930122602.jpg",
+        "label": "IMG20260930122602",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261005155922.jpg",
+        "label": "IMG20261005155922",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261005155940.jpg",
+        "label": "IMG20261005155940",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261007131506.jpg",
+        "label": "IMG20261007131506",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261007131509.jpg",
+        "label": "IMG20261007131509",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261016193720.jpg",
+        "label": "IMG20261016193720",
+        "category": "Execution Process",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261016193727.jpg",
+        "label": "IMG20261016193727",
+        "category": "Execution Process",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261016193741.jpg",
+        "label": "IMG20261016193741",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261016193750.jpg",
+        "label": "IMG20261016193750",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261017190140.jpg",
+        "label": "IMG20261017190140",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261017190147.jpg",
+        "label": "IMG20261017190147",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261018111301.jpg",
+        "label": "IMG20261018111301",
+        "category": "Execution Process",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261018111423.jpg",
+        "label": "IMG20261018111423",
+        "category": "Execution Process",
+        "width": 1865,
+        "height": 1398,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261019195033.jpg",
+        "label": "IMG20261019195033",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261024140446.jpg",
+        "label": "IMG20261024140446",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/img20261024203235.jpg",
+        "label": "IMG20261024203235",
+        "category": "Execution Process",
+        "width": 1049,
+        "height": 1398,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/three-solutions/siteProcess/vid20261020123712.jpg",
+        "label": "VID20261020123712",
+        "category": "Execution Process",
+        "width": 786,
+        "height": 1398,
+        "orientation": "portrait"
+      }
+    ],
+    "videos": [
+      {
+        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/Boss%20Cabin.mp4",
+        "label": "Boss Cabin"
+      },
+      {
+        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/Cabin.mp4",
+        "label": "Cabin"
+      },
+      {
+        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/Full%20office.mp4",
+        "label": "Full office"
+      },
+      {
+        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/Horizontal.mp4",
+        "label": "Horizontal"
+      },
+      {
+        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/INITIAL%20VIDEO.mp4",
+        "label": "INITIAL VIDEO"
+      },
+      {
+        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/Reception%20n%20Workstations.mp4",
+        "label": "Reception n Workstations"
+      },
+      {
+        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/vertical%20testimonial.mp4",
+        "label": "vertical testimonial"
+      }
+    ],
+    "documents": []
+  },
+  "deval-ben-office": {
+    "sitePhotos": [
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4797.jpg",
+        "label": "KCP-4797",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4798.jpg",
+        "label": "KCP-4798",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4799.jpg",
+        "label": "KCP-4799",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4800.jpg",
+        "label": "KCP-4800",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4801.jpg",
+        "label": "KCP-4801",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4802.jpg",
+        "label": "KCP-4802",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4803.jpg",
+        "label": "KCP-4803",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4804.jpg",
+        "label": "KCP-4804",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4806.jpg",
+        "label": "KCP-4806",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4808.jpg",
+        "label": "KCP-4808",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4815.jpg",
+        "label": "KCP-4815",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4816.jpg",
+        "label": "KCP-4816",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4818.jpg",
+        "label": "KCP-4818",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4819.jpg",
+        "label": "KCP-4819",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4820.jpg",
+        "label": "KCP-4820",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4821.jpg",
+        "label": "KCP-4821",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4822.jpg",
+        "label": "KCP-4822",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4823.jpg",
+        "label": "KCP-4823",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4824.jpg",
+        "label": "KCP-4824",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4825.jpg",
+        "label": "KCP-4825",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4826.jpg",
+        "label": "KCP-4826",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4828.jpg",
+        "label": "KCP-4828",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4829.jpg",
+        "label": "KCP-4829",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4830.jpg",
+        "label": "KCP-4830",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4832.jpg",
+        "label": "KCP-4832",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4833.jpg",
+        "label": "KCP-4833",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4835.jpg",
+        "label": "KCP-4835",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4836.jpg",
+        "label": "KCP-4836",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4839.jpg",
+        "label": "KCP-4839",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4840.jpg",
+        "label": "KCP-4840",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4841.jpg",
+        "label": "KCP-4841",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4842.jpg",
+        "label": "KCP-4842",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4843.jpg",
+        "label": "KCP-4843",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4844.jpg",
+        "label": "KCP-4844",
+        "category": "Architectural Shoot",
+        "width": 1066,
+        "height": 1600,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/deval-ben-office/sitePhotos/kcp-4845.jpg",
+        "label": "KCP-4845",
+        "category": "Architectural Shoot",
+        "width": 1600,
+        "height": 1066,
+        "orientation": "landscape"
+      }
+    ],
+    "renders": [
+      {
+        "src": "/projects/deval-ben-office/renders/option-2-1.jpg",
+        "label": "OPTION 2.1",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1231,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/renders/option-2-2.jpg",
+        "label": "OPTION 2.2",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1190,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/deval-ben-office/renders/option-2-3.jpg",
+        "label": "OPTION 2.3",
+        "category": "Design Render",
+        "width": 1600,
+        "height": 1035,
+        "orientation": "landscape"
+      }
+    ],
+    "siteProcess": [],
+    "videos": [],
+    "documents": []
+  }
+}
