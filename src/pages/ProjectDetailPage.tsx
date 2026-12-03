@@ -555,29 +555,74 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                 </h2>
               </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                {assets.videos.map((vid) => (
-                  <div key={vid.src} className="space-y-3">
-                    <div className="bg-[#151311] aspect-video overflow-hidden">
-                      <video
-                        ref={(el) => {
-                          if (el) {
-                            walkthroughVideoRefs.current.set(vid.src, el);
-                          } else {
-                            walkthroughVideoRefs.current.delete(vid.src);
-                          }
-                        }}
-                        src={vid.src}
-                        controls
-                        playsInline
-                        preload="metadata"
-                        onPlay={(e) => handleWalkthroughPlay(e.currentTarget)}
-                        className="w-full h-full object-contain"
-                      />
+              {/* Featured Client Testimonial at the top of Walkthrough & Site Films */}
+              {assets.videos
+                .filter((v) => v.label === 'Client Testimonial')
+                .map((vid) => (
+                  <div
+                    key={vid.src}
+                    className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-10 border-b border-[#161412]/12"
+                  >
+                    <div className="md:col-span-5 flex justify-center md:justify-start">
+                      <div className="w-full max-w-[320px] aspect-[9/16] bg-[#151311] overflow-hidden">
+                        <video
+                          ref={(el) => {
+                            if (el) {
+                              walkthroughVideoRefs.current.set(vid.src, el);
+                            } else {
+                              walkthroughVideoRefs.current.delete(vid.src);
+                            }
+                          }}
+                          src={vid.src}
+                          controls
+                          playsInline
+                          preload="metadata"
+                          onPlay={(e) => handleWalkthroughPlay(e.currentTarget)}
+                          className="w-full h-full object-cover"
+                        />
+                      </div>
                     </div>
-                    <h3 className="font-display-serif text-[22px]">{vid.label}</h3>
+                    <div className="md:col-span-7 space-y-4">
+                      <span className="kelly-wordmark-left uppercase text-[10px] tracking-[0.04em] text-[#8E7961]">
+                        CLIENT TESTIMONIAL
+                      </span>
+                      <h3 className="font-display-serif text-[28px] sm:text-[34px] leading-tight">
+                        {vid.label}
+                      </h3>
+                      <p className="font-editorial text-[16px] leading-[1.68] text-[#161412]/80 max-w-xl">
+                        Hear directly from the leadership team at {project.title} on collaborating
+                        with Risha Mehta from concept visualization through completed workplace
+                        handover.
+                      </p>
+                    </div>
                   </div>
                 ))}
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+                {assets.videos
+                  .filter((v) => v.label !== 'Client Testimonial')
+                  .map((vid) => (
+                    <div key={vid.src} className="space-y-3">
+                      <div className="bg-[#151311] aspect-video overflow-hidden">
+                        <video
+                          ref={(el) => {
+                            if (el) {
+                              walkthroughVideoRefs.current.set(vid.src, el);
+                            } else {
+                              walkthroughVideoRefs.current.delete(vid.src);
+                            }
+                          }}
+                          src={vid.src}
+                          controls
+                          playsInline
+                          preload="metadata"
+                          onPlay={(e) => handleWalkthroughPlay(e.currentTarget)}
+                          className="w-full h-full object-contain"
+                        />
+                      </div>
+                      <h3 className="font-display-serif text-[22px]">{vid.label}</h3>
+                    </div>
+                  ))}
               </div>
             </section>
           )}

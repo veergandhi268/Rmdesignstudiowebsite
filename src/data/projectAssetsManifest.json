@@ -838,32 +838,32 @@
     ],
     "videos": [
       {
-        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/Boss%20Cabin.mp4",
-        "label": "Boss Cabin"
+        "src": "/projects/three-solutions/videos/client-testimonial.mp4",
+        "label": "Client Testimonial"
       },
       {
-        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/Cabin.mp4",
-        "label": "Cabin"
+        "src": "/projects/three-solutions/videos/full-office.mp4",
+        "label": "Full Office Walkthrough"
       },
       {
-        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/Full%20office.mp4",
-        "label": "Full office"
+        "src": "/projects/three-solutions/videos/reception-workstations.mp4",
+        "label": "Reception & Workstations"
       },
       {
-        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/Horizontal.mp4",
-        "label": "Horizontal"
+        "src": "/projects/three-solutions/videos/boss-cabin.mp4",
+        "label": "Principal Cabin"
       },
       {
-        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/INITIAL%20VIDEO.mp4",
-        "label": "INITIAL VIDEO"
+        "src": "/projects/three-solutions/videos/cabin.mp4",
+        "label": "Executive Cabin"
       },
       {
-        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/Reception%20n%20Workstations.mp4",
-        "label": "Reception n Workstations"
+        "src": "/projects/three-solutions/videos/office-walkthrough.mp4",
+        "label": "Horizontal Spatial Tour"
       },
       {
-        "src": "/project-videos/3%20SOLUTIONS/SITE%20PICS%20AND%20VIDEOS/vertical%20testimonial.mp4",
-        "label": "vertical testimonial"
+        "src": "/projects/three-solutions/videos/initial-video.mp4",
+        "label": "Site Handover Preview"
       }
     ],
     "documents": []
