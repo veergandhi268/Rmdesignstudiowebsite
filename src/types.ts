@@ -18,6 +18,8 @@ export interface ProjectMediaItem {
 export interface ProjectVideoItem {
   src: string;
   label: string;
+  poster?: string;
+  orientation?: 'portrait' | 'landscape';
 }
 
 export interface ProjectDocumentItem {

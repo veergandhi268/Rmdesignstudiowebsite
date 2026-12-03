@@ -5,6 +5,7 @@ import {
   ChevronLeft,
   ChevronRight,
   FileText,
+  Play,
   X,
 } from 'lucide-react';
 import { getProjectAssets, PROJECTS } from '../data/studioData';
@@ -96,19 +97,13 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
   const [activeTab, setActiveTab] = useState<ChapterFilter>('ALL');
   const [lightboxItems, setLightboxItems] = useState<ProjectMediaItem[]>([]);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
-  const walkthroughVideoRefs = useRef<Map<string, HTMLVideoElement>>(new Map());
-
-  const handleWalkthroughPlay = (activeVideo: HTMLVideoElement) => {
-    walkthroughVideoRefs.current.forEach((videoEl) => {
-      if (videoEl !== activeVideo && !videoEl.paused) {
-        videoEl.pause();
-      }
-    });
-  };
+  const [activeVideoSrc, setActiveVideoSrc] = useState<string | null>(null);
+  const activeVideoRef = useRef<HTMLVideoElement | null>(null);
 
   useLayoutEffect(() => {
     setActiveTab('ALL');
     setLightboxIndex(null);
+    setActiveVideoSrc(null);
     window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
     document.documentElement.scrollTop = 0;
     document.body.scrollTop = 0;
@@ -119,29 +114,25 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
   }, [project.id]);
 
   useEffect(() => {
-    const videos = Array.from(walkthroughVideoRefs.current.values());
-    if (videos.length === 0) return;
+    const videoEl = activeVideoRef.current;
+    if (!videoEl || !activeVideoSrc) return;
 
     const observer = new IntersectionObserver(
       (entries) => {
-        entries.forEach((entry) => {
-          const videoEl = entry.target as HTMLVideoElement;
-          if (!entry.isIntersecting && !videoEl.paused) {
-            videoEl.pause();
-          }
-        });
+        const entry = entries[0];
+        if (entry && !entry.isIntersecting && !videoEl.paused) {
+          videoEl.pause();
+        }
       },
-      { threshold: 0.25 }
+      { threshold: 0.05 }
     );
 
-    videos.forEach((videoEl) => observer.observe(videoEl));
+    observer.observe(videoEl);
     return () => {
       observer.disconnect();
-      videos.forEach((videoEl) => {
-        if (!videoEl.paused) videoEl.pause();
-      });
+      if (!videoEl.paused) videoEl.pause();
     };
-  }, [project.id, activeTab, assets.videos.length]);
+  }, [activeVideoSrc, project.id, activeTab]);
 
   useEffect(() => {
     if (lightboxIndex === null || lightboxItems.length === 0) return;
@@ -564,22 +555,41 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                     className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-10 border-b border-[#161412]/12"
                   >
                     <div className="md:col-span-5 flex justify-center md:justify-start">
-                      <div className="w-full max-w-[320px] aspect-[9/16] bg-[#151311] overflow-hidden">
-                        <video
-                          ref={(el) => {
-                            if (el) {
-                              walkthroughVideoRefs.current.set(vid.src, el);
-                            } else {
-                              walkthroughVideoRefs.current.delete(vid.src);
-                            }
-                          }}
-                          src={vid.src}
-                          controls
-                          playsInline
-                          preload="metadata"
-                          onPlay={(e) => handleWalkthroughPlay(e.currentTarget)}
-                          className="w-full h-full object-cover"
-                        />
+                      <div className="relative w-full max-w-[320px] aspect-[9/16] bg-[#151311] overflow-hidden">
+                        {activeVideoSrc === vid.src ? (
+                          <video
+                            ref={activeVideoRef}
+                            src={vid.src}
+                            poster={vid.poster}
+                            controls
+                            autoPlay
+                            playsInline
+                            preload="auto"
+                            className="w-full h-full object-cover"
+                          />
+                        ) : (
+                          <button
+                            type="button"
+                            onClick={() => setActiveVideoSrc(vid.src)}
+                            aria-label={`Play ${vid.label}`}
+                            className="group relative w-full h-full cursor-pointer text-left"
+                          >
+                            {vid.poster && (
+                              <img
+                                src={vid.poster}
+                                alt={vid.label}
+                                loading="lazy"
+                                decoding="async"
+                                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                              />
+                            )}
+                            <div className="absolute inset-0 bg-[#12100E]/25 group-hover:bg-[#12100E]/35 transition-colors flex items-center justify-center">
+                              <span className="w-14 h-14 rounded-full bg-[#FAF7F2]/92 text-[#161412] flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-105">
+                                <Play className="w-5 h-5 fill-current ml-0.5" />
+                              </span>
+                            </div>
+                          </button>
+                        )}
                       </div>
                     </div>
                     <div className="md:col-span-7 space-y-4">
@@ -598,31 +608,57 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                   </div>
                 ))}
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
                 {assets.videos
                   .filter((v) => v.label !== 'Client Testimonial')
-                  .map((vid) => (
-                    <div key={vid.src} className="space-y-3">
-                      <div className="bg-[#151311] aspect-video overflow-hidden">
-                        <video
-                          ref={(el) => {
-                            if (el) {
-                              walkthroughVideoRefs.current.set(vid.src, el);
-                            } else {
-                              walkthroughVideoRefs.current.delete(vid.src);
-                            }
-                          }}
-                          src={vid.src}
-                          controls
-                          playsInline
-                          preload="metadata"
-                          onPlay={(e) => handleWalkthroughPlay(e.currentTarget)}
-                          className="w-full h-full object-contain"
-                        />
+                  .map((vid) => {
+                    const isLandscape = vid.orientation === 'landscape';
+                    return (
+                      <div key={vid.src} className="space-y-3">
+                        <div
+                          className={`relative bg-[#151311] overflow-hidden ${
+                            isLandscape ? 'aspect-video' : 'aspect-[9/16] max-h-[520px] w-full'
+                          }`}
+                        >
+                          {activeVideoSrc === vid.src ? (
+                            <video
+                              ref={activeVideoRef}
+                              src={vid.src}
+                              poster={vid.poster}
+                              controls
+                              autoPlay
+                              playsInline
+                              preload="auto"
+                              className="w-full h-full object-contain"
+                            />
+                          ) : (
+                            <button
+                              type="button"
+                              onClick={() => setActiveVideoSrc(vid.src)}
+                              aria-label={`Play ${vid.label}`}
+                              className="group relative w-full h-full cursor-pointer"
+                            >
+                              {vid.poster && (
+                                <img
+                                  src={vid.poster}
+                                  alt={vid.label}
+                                  loading="lazy"
+                                  decoding="async"
+                                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                                />
+                              )}
+                              <div className="absolute inset-0 bg-[#12100E]/25 group-hover:bg-[#12100E]/35 transition-colors flex items-center justify-center">
+                                <span className="w-12 h-12 rounded-full bg-[#FAF7F2]/92 text-[#161412] flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-105">
+                                  <Play className="w-4 h-4 fill-current ml-0.5" />
+                                </span>
+                              </div>
+                            </button>
+                          )}
+                        </div>
+                        <h3 className="font-display-serif text-[20px] sm:text-[22px]">{vid.label}</h3>
                       </div>
-                      <h3 className="font-display-serif text-[22px]">{vid.label}</h3>
-                    </div>
-                  ))}
+                    );
+                  })}
               </div>
             </section>
           )}

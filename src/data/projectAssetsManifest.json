@@ -839,31 +839,45 @@
     "videos": [
       {
         "src": "/projects/three-solutions/videos/client-testimonial.mp4",
-        "label": "Client Testimonial"
+        "label": "Client Testimonial",
+        "poster": "/projects/three-solutions/videos/client-testimonial-thumb.jpg",
+        "orientation": "portrait"
       },
       {
         "src": "/projects/three-solutions/videos/full-office.mp4",
-        "label": "Full Office Walkthrough"
+        "label": "Full Office Walkthrough",
+        "poster": "/projects/three-solutions/videos/full-office-thumb.jpg",
+        "orientation": "portrait"
       },
       {
         "src": "/projects/three-solutions/videos/reception-workstations.mp4",
-        "label": "Reception & Workstations"
+        "label": "Reception & Workstations",
+        "poster": "/projects/three-solutions/videos/reception-workstations-thumb.jpg",
+        "orientation": "portrait"
       },
       {
         "src": "/projects/three-solutions/videos/boss-cabin.mp4",
-        "label": "Principal Cabin"
+        "label": "Principal Cabin",
+        "poster": "/projects/three-solutions/videos/boss-cabin-thumb.jpg",
+        "orientation": "portrait"
       },
       {
         "src": "/projects/three-solutions/videos/cabin.mp4",
-        "label": "Executive Cabin"
+        "label": "Executive Cabin",
+        "poster": "/projects/three-solutions/videos/cabin-thumb.jpg",
+        "orientation": "portrait"
       },
       {
         "src": "/projects/three-solutions/videos/office-walkthrough.mp4",
-        "label": "Horizontal Spatial Tour"
+        "label": "Horizontal Spatial Tour",
+        "poster": "/projects/three-solutions/videos/office-walkthrough-thumb.jpg",
+        "orientation": "landscape"
       },
       {
         "src": "/projects/three-solutions/videos/initial-video.mp4",
-        "label": "Site Handover Preview"
+        "label": "Site Handover Preview",
+        "poster": "/projects/three-solutions/videos/initial-video-thumb.jpg",
+        "orientation": "portrait"
       }
     ],
     "documents": []

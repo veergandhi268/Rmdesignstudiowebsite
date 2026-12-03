@@ -1,29 +1,16 @@
-import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { HeaderNav } from './components/HeaderNav';
 import { OpeningWordmarkIntro } from './components/OpeningWordmarkIntro';
+import { NavigationDrawer } from './components/NavigationDrawer';
 import { FooterSection } from './components/FooterSection';
 import { VideoPrewarmer } from './components/VideoPrewarmer';
 import { HomePage } from './pages/HomePage';
+import { AboutPage } from './pages/AboutPage';
+import { PortfolioPage } from './pages/PortfolioPage';
+import { ProjectDetailPage } from './pages/ProjectDetailPage';
+import { ContactPage } from './pages/ContactPage';
 import { PROJECTS } from './data/studioData';
 import type { PageRoute, ProjectItem } from './types';
-
-const loadAboutPage = () => import('./pages/AboutPage');
-const loadPortfolioPage = () => import('./pages/PortfolioPage');
-const loadProjectDetailPage = () => import('./pages/ProjectDetailPage');
-const loadContactPage = () => import('./pages/ContactPage');
-const loadNavigationDrawer = () => import('./components/NavigationDrawer');
-
-const AboutPage = lazy(() => loadAboutPage().then((m) => ({ default: m.AboutPage })));
-const PortfolioPage = lazy(() =>
-  loadPortfolioPage().then((m) => ({ default: m.PortfolioPage }))
-);
-const ProjectDetailPage = lazy(() =>
-  loadProjectDetailPage().then((m) => ({ default: m.ProjectDetailPage }))
-);
-const ContactPage = lazy(() => loadContactPage().then((m) => ({ default: m.ContactPage })));
-const NavigationDrawer = lazy(() =>
-  loadNavigationDrawer().then((m) => ({ default: m.NavigationDrawer }))
-);
 
 interface ParsedLocation {
   page: PageRoute;
@@ -76,29 +63,6 @@ export function App() {
 
   const handleIntroComplete = useCallback(() => {
     setIsIntroActive(false);
-  }, []);
-
-  useEffect(() => {
-    const prefetchSecondaryRoutes = () => {
-      void loadAboutPage();
-      void loadPortfolioPage();
-      void loadProjectDetailPage();
-      void loadContactPage();
-      void loadNavigationDrawer();
-    };
-
-    const win = window as Window & {
-      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
-      cancelIdleCallback?: (id: number) => void;
-    };
-
-    if (typeof win.requestIdleCallback === 'function') {
-      const idleId = win.requestIdleCallback(prefetchSecondaryRoutes, { timeout: 2200 });
-      return () => win.cancelIdleCallback?.(idleId);
-    }
-
-    const timer = window.setTimeout(prefetchSecondaryRoutes, 1400);
-    return () => window.clearTimeout(timer);
   }, []);
 
   useEffect(() => {
@@ -202,39 +166,37 @@ export function App() {
       )}
 
       <main>
-        <Suspense fallback={<div className="min-h-screen bg-[#F5F1EB]" />}>
-          {locationState.page === 'home' && (
-            <HomePage
-              isMuted={isMuted}
-              isHeroPlaying={isHeroPlaying}
-              onLightFrameChange={setIsLightFrame}
-              onNavigate={handleNavigate}
-              onSelectProject={handleSelectProject}
-            />
-          )}
-          {locationState.page === 'about' && <AboutPage onNavigate={handleNavigate} />}
-          {locationState.page === 'portfolio' && (
-            <PortfolioPage
-              onNavigate={handleNavigate}
-              onSelectProject={handleSelectProject}
-            />
-          )}
-          {locationState.page === 'project' && activeProject && (
-            <ProjectDetailPage
-              key={activeProject.id}
-              project={activeProject}
-              onNavigate={handleNavigate}
-              onSelectProject={handleSelectProject}
-            />
-          )}
-          {locationState.page === 'contact' && (
-            <ContactPage
-              isMuted={isMuted}
-              isHeroPlaying={isHeroPlaying}
-              onNavigate={handleNavigate}
-            />
-          )}
-        </Suspense>
+        {locationState.page === 'home' && (
+          <HomePage
+            isMuted={isMuted}
+            isHeroPlaying={isHeroPlaying}
+            onLightFrameChange={setIsLightFrame}
+            onNavigate={handleNavigate}
+            onSelectProject={handleSelectProject}
+          />
+        )}
+        {locationState.page === 'about' && <AboutPage onNavigate={handleNavigate} />}
+        {locationState.page === 'portfolio' && (
+          <PortfolioPage
+            onNavigate={handleNavigate}
+            onSelectProject={handleSelectProject}
+          />
+        )}
+        {locationState.page === 'project' && activeProject && (
+          <ProjectDetailPage
+            key={activeProject.id}
+            project={activeProject}
+            onNavigate={handleNavigate}
+            onSelectProject={handleSelectProject}
+          />
+        )}
+        {locationState.page === 'contact' && (
+          <ContactPage
+            isMuted={isMuted}
+            isHeroPlaying={isHeroPlaying}
+            onNavigate={handleNavigate}
+          />
+        )}
       </main>
 
       <FooterSection
@@ -243,16 +205,12 @@ export function App() {
         onSelectProject={handleSelectProject}
       />
 
-      {isMenuOpen && (
-        <Suspense fallback={null}>
-          <NavigationDrawer
-            isOpen={isMenuOpen}
-            activePage={locationState.page}
-            onClose={() => setIsMenuOpen(false)}
-            onNavigate={handleNavigate}
-          />
-        </Suspense>
-      )}
+      <NavigationDrawer
+        isOpen={isMenuOpen}
+        activePage={locationState.page}
+        onClose={() => setIsMenuOpen(false)}
+        onNavigate={handleNavigate}
+      />
 
       <VideoPrewarmer activePage={locationState.page} />
     </div>
