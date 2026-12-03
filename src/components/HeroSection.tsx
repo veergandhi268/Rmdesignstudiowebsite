@@ -38,6 +38,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   const videoSrc = isMobileViewport
     ? '/videos/risha-mehta-hero-mobile.mp4'
     : '/videos/risha-mehta-hero.mp4';
+  const posterSrc = isMobileViewport
+    ? '/images/hero-poster-mobile.jpg'
+    : '/images/hero-poster-desktop.jpg';
 
   useEffect(() => {
     const video = videoRef.current;
@@ -106,7 +109,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       <video
         ref={videoRef}
         src={videoSrc}
-        poster="/projects/divya-jyoti/renders/living-room-1.jpg"
+        poster={posterSrc}
         autoPlay
         loop
         muted={isMuted}

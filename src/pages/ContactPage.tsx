@@ -33,6 +33,9 @@ export const ContactPage: React.FC<ContactPageProps> = ({
   const heroVideoSrc = isMobileViewport
     ? '/videos/contact-studio-mobile.mp4'
     : '/videos/contact-studio.mp4';
+  const heroPosterSrc = isMobileViewport
+    ? '/images/contact-poster-mobile.jpg'
+    : '/images/contact-poster-desktop.jpg';
 
   const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
@@ -121,7 +124,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
         <video
           ref={videoRef}
           src={heroVideoSrc}
-          poster="/projects/deval-ben-office/renders/option-2-1.jpg"
+          poster={heroPosterSrc}
           autoPlay
           loop
           muted={isMuted}
