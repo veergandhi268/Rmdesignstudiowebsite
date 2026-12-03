@@ -59,6 +59,8 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
         <img
           src="/images/projects-hero-salon.jpg"
           alt="RM Design Studio travertine oak and beige boucle salon alcove"
+          fetchPriority="high"
+          decoding="async"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
 

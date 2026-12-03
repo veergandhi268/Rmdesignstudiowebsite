@@ -249,6 +249,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                   alt="Risha Mehta, Founder and Principal Interior Designer at RM Design Studio"
                   className="w-full h-full object-cover object-top"
                   loading="eager"
+                  decoding="async"
                 />
               </div>
             </div>

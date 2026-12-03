@@ -85,6 +85,8 @@ export const HomePage: React.FC<HomePageProps> = ({
             <img
               src={project.coverImage}
               alt={project.title}
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover object-center transition-transform duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
             />
 

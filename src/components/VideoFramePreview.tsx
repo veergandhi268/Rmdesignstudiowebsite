@@ -83,7 +83,7 @@ export const VideoFramePreview: React.FC<VideoFramePreviewProps> = ({
         src={`/videos/risha-mehta-hero.mp4#t=${clip.posterTime}`}
         muted
         playsInline
-        preload="auto"
+        preload="metadata"
         onTimeUpdate={handleTimeUpdate}
         className={`w-full h-full object-cover object-center transition-transform duration-[1100ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
           playOnHover ? 'group-hover:scale-[1.035]' : ''
