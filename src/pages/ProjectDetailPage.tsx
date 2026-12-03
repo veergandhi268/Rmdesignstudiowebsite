@@ -246,6 +246,8 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
         <img
           src={project.coverImage}
           alt={project.title}
+          fetchPriority="high"
+          decoding="async"
           className="w-full h-full object-cover object-center"
         />
         {/* Soft upper scrim so white transparent navigation remains legible */}

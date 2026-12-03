@@ -153,6 +153,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
   const heroVideoSrc = isMobileViewport
     ? '/videos/about-mobile.mp4'
     : '/videos/about-desktop.mp4';
+  const heroPosterSrc = isMobileViewport
+    ? '/images/about-poster-mobile.jpg'
+    : '/images/about-poster-desktop.jpg';
 
   const startH = isMobileViewport ? 240 : 206;
   const offsetHalfPx = Math.round(startH / 2 + (isMobileViewport ? 12 : 16));
@@ -194,6 +197,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               <video
                 ref={videoRef}
                 src={heroVideoSrc}
+                poster={heroPosterSrc}
                 autoPlay
                 loop
                 muted

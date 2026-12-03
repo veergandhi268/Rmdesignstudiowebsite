@@ -59,6 +59,9 @@ export const VideoPrewarmer: React.FC<VideoPrewarmerProps> = ({ activePage }) =>
       {targets.map((src) => (
         <video key={src} src={src} muted playsInline preload="auto" />
       ))}
+      {activePage !== 'portfolio' && (
+        <img src="/images/projects-hero-salon.jpg" alt="" decoding="async" />
+      )}
     </div>
   );
 };
