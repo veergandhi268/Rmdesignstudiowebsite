@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowDown, ArrowRight, Check, Mail, MapPin, Phone } from 'lucide-react';
+import { ArrowDown, ArrowRight, Check, Facebook, Instagram, Mail, MapPin, Phone } from 'lucide-react';
 import { STUDIO_CONTACT } from '../data/studioData';
 import type { PageRoute } from '../types';
 
@@ -283,6 +283,34 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                   <p className="font-editorial italic text-[14.5px] text-[#6E655B]">
                     Private studio appointments upon request
                   </p>
+                </div>
+
+                <div className="py-5 sm:py-6 space-y-3">
+                  <div>
+                    <span className="kelly-wordmark-left uppercase text-[11.5px] sm:text-[12.5px] tracking-[0.03em] text-[#161412]">
+                      SOCIAL HANDLES
+                    </span>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-x-8 gap-y-3">
+                    <a
+                      href={STUDIO_CONTACT.instagramUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group inline-flex items-center gap-2.5 font-editorial text-[18px] sm:text-[20px] leading-[1.35] text-[#161412]"
+                    >
+                      <Instagram className="w-4 h-4 stroke-[1.3] text-[#8E7961] shrink-0" />
+                      <span className="editorial-link pb-0.5">{STUDIO_CONTACT.instagramHandle}</span>
+                    </a>
+                    <a
+                      href={STUDIO_CONTACT.facebookUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group inline-flex items-center gap-2.5 font-editorial text-[18px] sm:text-[20px] leading-[1.35] text-[#161412]"
+                    >
+                      <Facebook className="w-4 h-4 stroke-[1.3] text-[#8E7961] shrink-0" />
+                      <span className="editorial-link pb-0.5">{STUDIO_CONTACT.facebookLabel}</span>
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>

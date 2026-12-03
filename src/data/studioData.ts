@@ -340,4 +340,8 @@ export const STUDIO_CONTACT = {
   ],
   googleMapsUrl:
     'https://www.google.com/maps/search/?api=1&query=8%20%2F%20Jal%2C%20Indraprastha%20C.H.S.%20Ltd.%2C%20Satya%20Nagar%2C%20Sai%20Baba%20Road%2C%20Borivali%20(West)%2C%20Mumbai%20-%20400092',
+  instagramHandle: '@officialrmds',
+  instagramUrl: 'https://www.instagram.com/officialrmds/',
+  facebookLabel: 'RM Design Studio',
+  facebookUrl: 'https://www.facebook.com/profile.php?id=61596779266005',
 } as const;
