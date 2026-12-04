@@ -108,12 +108,12 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           <div className="max-w-2xl">
             <div className="flex items-center gap-3 mb-3 sm:mb-4">
               <span className="inline-block w-7 h-px bg-[#FAF7F2]/65" />
-              <p className="font-sans-ui text-[9.5px] sm:text-[10.5px] tracking-[0.32em] uppercase text-[#FAF7F2]/85">
-                FOUNDER &amp; PRINCIPAL INTERIOR DESIGNER
+              <p className="font-sans-ui text-[9.5px] sm:text-[10.5px] tracking-[0.26em] uppercase text-[#FAF7F2]/85">
+                FOUNDER &amp; PRINCIPAL ARCHITECT
               </p>
             </div>
             <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[38px] sm:text-[56px] lg:text-[72px] leading-[1.01] tracking-[-0.015em]">
-              Risha Mehta
+              Ar. Risha Mehta
             </h1>
           </div>
         </div>
@@ -138,7 +138,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               <div className="relative aspect-[3/4] w-full sm:max-h-[82vh] bg-[#EAE3D7] overflow-hidden">
                 <img
                   src="/images/risha-mehta-portrait.jpg"
-                  alt="Risha Mehta, Founder and Principal Interior Designer at RM Design Studio"
+                  alt="Ar. Risha Mehta, Founder and Principal Architect at RM Design Studio"
                   className="w-full h-full object-cover object-top"
                   loading="eager"
                   decoding="async"
@@ -149,19 +149,19 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             {/* Right Column: Clean Editorial Biography Prose */}
             <div className="lg:col-span-4 lg:pt-1 space-y-6 font-editorial text-[16px] sm:text-[17.5px] leading-[1.6] text-[#161412]/88">
               <p>
-                Risha Mehta is the founder and principal interior designer of RM Design Studio,
-                shaping a calm language of modern luxury through spatial proportion, honest craft
-                and tactile materiality across residential and commercial interiors.
+                Ar. Risha Mehta is the founder and principal architect of RM Design Studio. Backed
+                by a formal architectural degree and 6+ years of practice, she leads residential and
+                commercial interior projects from spatial concept through completion.
               </p>
               <p>
-                Her studio creates work that moves naturally between private homes and bespoke
-                workplaces: sculpted lime plaster walls alongside veined Calacatta marble, fluted
-                warm oak joinery and soft indirect architectural lighting tuned to everyday life.
+                Her studio prioritizes clear space planning, functional detailing and durable
+                material palettes—balancing natural stone, bespoke timber joinery and balanced
+                architectural lighting across private residences and modern workplaces.
               </p>
               <p>
-                Curiosity drives the practice from early 3D visualization through hands-on turnkey
-                execution—tailoring every joinery detail, stone slab and surface to the people
-                inhabiting the room so no space ever repeats a formula.
+                Every commission moves smoothly from layout planning and detailed working drawings to
+                turnkey execution on site, ensuring timelines, finishes and budgets stay aligned with
+                each client&apos;s brief.
               </p>
             </div>
           </div>
@@ -175,18 +175,20 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             <div className="lg:col-span-5 space-y-8">
               <div>
                 <span className="font-display-wide text-[10px] tracking-[0.3em] uppercase text-[#6E655B]">
-                  02 / HOW WE WORK
+                  01 / HOW WE WORK
                 </span>
                 <h2 className="font-display-serif text-[36px] sm:text-[48px] leading-[1.05] mt-3">
                   From Spatial Concept to{' '}
-                  <span className="italic font-light text-[#6E655B]">Final Light</span>
+                  <span className="italic font-light text-[#6E655B]">Execution</span>
                 </h2>
               </div>
 
               <div className="aspect-[4/3] border border-[#161412]/14 overflow-hidden">
                 <img
-                  src="/projects/divya-jyoti/renders/parent-s-bedroom.jpg"
-                  alt="Sculptural Plaster Headboard Detail"
+                  src="/projects/deval-ben-office/sitePhotos/kcp-4797.jpg"
+                  alt="RM Design Studio executed interior architecture"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover"
                 />
               </div>

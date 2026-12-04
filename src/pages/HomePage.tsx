@@ -41,7 +41,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <p className="font-display-serif text-[30px] sm:text-[44px] leading-[1.08] tracking-[-0.015em]">
                 Tailored residential &amp; commercial interiors anchored in{' '}
                 <span className="italic font-light text-[#6E655B]">
-                  lime plaster, natural stone &amp; light.
+                  spatial clarity, natural materials &amp; light.
                 </span>
               </p>
             </div>

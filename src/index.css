@@ -19,11 +19,12 @@
     overflow-x: clip;
     background-color: var(--bg-limestone);
     color: var(--ink-obsidian);
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
   }
 
   body {
     overflow-x: clip;
+    font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -35,17 +36,17 @@
   }
 
   .font-display-serif {
-    font-family: 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
+    font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
   }
 
   .font-display-wide {
-    font-family: 'Archivo', 'Plus Jakarta Sans', sans-serif;
+    font-family: 'Archivo', 'Libre Caslon Text', serif;
     font-variation-settings: 'wdth' 125, 'wght' 900;
     font-stretch: 125%;
   }
 
   .kelly-wordmark {
-    font-family: 'Archivo', 'Plus Jakarta Sans', sans-serif;
+    font-family: 'Archivo', 'Libre Caslon Text', serif;
     font-variation-settings: 'wdth' 125, 'wght' 900;
     font-stretch: 125%;
     font-weight: 900;
@@ -57,7 +58,7 @@
   }
 
   .kelly-wordmark-left {
-    font-family: 'Archivo', 'Plus Jakarta Sans', sans-serif;
+    font-family: 'Archivo', 'Libre Caslon Text', serif;
     font-variation-settings: 'wdth' 125, 'wght' 900;
     font-stretch: 125%;
     font-weight: 900;
@@ -69,7 +70,9 @@
   }
 
   .font-sans-ui {
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Archivo', 'Libre Caslon Text', serif;
+    font-variation-settings: 'wdth' 125, 'wght' 700;
+    font-stretch: 125%;
   }
 
   /* Gallery hairline hover underline */
@@ -332,8 +335,9 @@
 
 .social-btn .social-label {
   color: #fff;
-  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size: 0.75rem;
+  font-family: 'Archivo', 'Libre Caslon Text', serif;
+  font-variation-settings: 'wdth' 125, 'wght' 700;
+  font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.5px;
   text-transform: uppercase;

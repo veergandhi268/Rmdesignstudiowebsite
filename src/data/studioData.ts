@@ -312,19 +312,19 @@ export const DESIGN_PROCESS = [
     step: '02',
     title: 'Material Palette & Stone Curation',
     description:
-      'Selection of raw quarry slabs, lime washes, smoked timbers and natural textiles developed into a unified room-by-room palette.',
+      'Selection of natural quarry stone, smoked timbers, architectural hardware and woven textiles unified for every room.',
   },
   {
     step: '03',
     title: 'Custom Millwork & Lighting Design',
     description:
-      'Bespoke cabinetry, monolithic stone consoles, ribbed-glass doors and concealed cove illumination drawn to millimetre precision.',
+      'Bespoke cabinetry, stone consoles, acoustic glass partitions and concealed architectural lighting detailed to millimetre precision.',
   },
   {
     step: '04',
     title: 'Site Realisation & Styling',
     description:
-      'End-to-end execution alongside master artisans, finishing with custom furnishings, mural art and final atmospheric calibration.',
+      'End-to-end execution alongside master artisans, finishing with custom furnishings, curated art and final atmospheric calibration.',
   },
 ];
 
