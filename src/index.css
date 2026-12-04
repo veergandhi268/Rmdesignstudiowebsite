@@ -1,6 +1,14 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+  --font-mono: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+}
+
 :root {
+  --font-sans: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
   --bg-limestone: #f5f1eb;
   --bg-travertine: #eae3d7;
   --bg-obsidian: #151311;
@@ -28,6 +36,14 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
+
+  button,
+  input,
+  textarea,
+  select,
+  option {
+    font-family: inherit;
+  }
 }
 
 @layer components {
@@ -43,6 +59,12 @@
     font-family: 'Archivo', 'Libre Caslon Text', serif;
     font-variation-settings: 'wdth' 125, 'wght' 900;
     font-stretch: 125%;
+    font-weight: 900;
+    display: inline-block;
+    transform: scaleX(1.16);
+    transform-origin: left center;
+    -webkit-text-stroke: 0.012em currentColor;
+    paint-order: stroke fill;
   }
 
   .kelly-wordmark {
@@ -71,8 +93,12 @@
 
   .font-sans-ui {
     font-family: 'Archivo', 'Libre Caslon Text', serif;
-    font-variation-settings: 'wdth' 125, 'wght' 700;
+    font-variation-settings: 'wdth' 125, 'wght' 900;
     font-stretch: 125%;
+    font-weight: 900;
+    display: inline-block;
+    transform: scaleX(1.14);
+    transform-origin: left center;
   }
 
   /* Gallery hairline hover underline */
@@ -336,9 +362,10 @@
 .social-btn .social-label {
   color: #fff;
   font-family: 'Archivo', 'Libre Caslon Text', serif;
-  font-variation-settings: 'wdth' 125, 'wght' 700;
+  font-variation-settings: 'wdth' 125, 'wght' 900;
+  font-stretch: 125%;
   font-size: 0.72rem;
-  font-weight: 600;
+  font-weight: 900;
   letter-spacing: 0.5px;
   text-transform: uppercase;
   white-space: nowrap;

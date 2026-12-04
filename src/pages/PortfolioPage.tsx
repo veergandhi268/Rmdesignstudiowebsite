@@ -134,7 +134,7 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
                 type="button"
                 onClick={() => setActiveCategory(category)}
                 data-active={activeCategory === category}
-                className={`editorial-link text-[10.5px] font-medium tracking-[0.24em] uppercase cursor-pointer transition-colors ${
+                className={`editorial-link font-editorial text-[11px] font-normal tracking-[0.24em] uppercase cursor-pointer transition-colors ${
                   activeCategory === category
                     ? 'text-[#161412]'
                     : 'text-[#6E655B] hover:text-[#161412]'
@@ -243,7 +243,7 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
           <button
             type="button"
             onClick={() => onNavigate('contact')}
-            className="group inline-flex items-center gap-3 text-[10.5px] font-medium tracking-[0.26em] uppercase cursor-pointer"
+            className="group inline-flex items-center gap-3 font-editorial text-[11px] font-normal tracking-[0.26em] uppercase cursor-pointer"
           >
             <span className="editorial-link pb-0.5">CONTACT US</span>
             <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] transition-transform group-hover:translate-x-1" />

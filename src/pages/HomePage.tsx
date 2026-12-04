@@ -40,7 +40,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               </span>
               <p className="font-display-serif text-[30px] sm:text-[44px] leading-[1.08] tracking-[-0.015em]">
                 Tailored residential &amp; commercial interiors anchored in{' '}
-                <span className="italic font-light text-[#6E655B]">
+                <span className="italic font-normal text-[#6E655B]">
                   spatial clarity, natural materials &amp; light.
                 </span>
               </p>
@@ -50,7 +50,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={() => onNavigate('about')}
-                className="group inline-flex items-center gap-3 text-[10.5px] font-medium tracking-[0.26em] uppercase cursor-pointer"
+                className="group inline-flex items-center gap-3 font-editorial text-[11px] font-normal tracking-[0.26em] uppercase cursor-pointer"
               >
                 <span className="editorial-link pb-0.5">ABOUT US</span>
                 <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] transition-transform duration-500 group-hover:translate-x-1.5" />
@@ -59,7 +59,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={() => onNavigate('portfolio')}
-                className="group inline-flex items-center gap-3 text-[10.5px] font-medium tracking-[0.26em] uppercase cursor-pointer"
+                className="group inline-flex items-center gap-3 font-editorial text-[11px] font-normal tracking-[0.26em] uppercase cursor-pointer"
               >
                 <span className="editorial-link pb-0.5">FULL PORTFOLIO</span>
                 <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] transition-transform duration-500 group-hover:translate-x-1.5" />
