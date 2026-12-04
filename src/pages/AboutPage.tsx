@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
-import { DESIGN_PROCESS, STUDIO_PILLARS } from '../data/studioData';
+import { DESIGN_PROCESS } from '../data/studioData';
 import type { PageRoute } from '../types';
 
 interface AboutPageProps {
@@ -8,11 +8,8 @@ interface AboutPageProps {
 }
 
 export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
-  const heroTrackRef = useRef<HTMLDivElement | null>(null);
-  const videoBoxRef = useRef<HTMLDivElement | null>(null);
+  const heroSectionRef = useRef<HTMLElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const topTextRef = useRef<HTMLDivElement | null>(null);
-  const bottomTextRef = useRef<HTMLDivElement | null>(null);
   const [hasVideoStarted, setHasVideoStarted] = useState(false);
   const [isMobileViewport, setIsMobileViewport] = useState(() =>
     typeof window !== 'undefined'
@@ -29,126 +26,24 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
   }, []);
 
   useEffect(() => {
-    const startW = isMobileViewport ? 176 : 336;
-    const startH = isMobileViewport ? 240 : 206;
-
-    let rafId = 0;
-    let isRunning = false;
-    let currentProgress = 0;
-    let targetProgress = 0;
-    let trackTop = 0;
-    let scrollable = 1;
-    let cachedBoxW = 0;
-    let cachedBoxH = 0;
-
-    const measureMetrics = () => {
-      const el = heroTrackRef.current;
-      if (el) {
-        trackTop = el.getBoundingClientRect().top + window.scrollY;
-        scrollable = Math.max(el.offsetHeight - window.innerHeight, 1);
-      }
-      const box = videoBoxRef.current;
-      if (box) {
-        cachedBoxW = box.clientWidth;
-        cachedBoxH = box.clientHeight;
-      }
-    };
-
-    const readTargetProgress = () => {
-      const passed = Math.min(Math.max(window.scrollY - trackTop, 0), scrollable);
-      return passed / scrollable;
-    };
-
-    const applyFrame = (progress: number) => {
-      const rawExpand = Math.min(1, progress / 0.78);
-      const expand = 1 - Math.pow(1 - rawExpand, 3);
-      const textFade = Math.max(0, 1 - progress * 2.4);
-
-      const box = videoBoxRef.current;
-      if (box && cachedBoxW > 0 && cachedBoxH > 0) {
-        const insetX = Math.max(0, (cachedBoxW - startW) / 2) * (1 - expand);
-        const insetY = Math.max(0, (cachedBoxH - startH) / 2) * (1 - expand);
-        box.style.clipPath = `inset(${insetY.toFixed(2)}px ${insetX.toFixed(2)}px)`;
-      }
-
-      if (videoRef.current) {
-        const scale = 1.05 - 0.05 * expand;
-        videoRef.current.style.transform = `translate3d(0, 0, 0) scale(${scale.toFixed(4)})`;
-      }
-
-      const shiftY = (expand * 46).toFixed(2);
-      const opacityStr = textFade.toFixed(4);
-
-      if (topTextRef.current) {
-        topTextRef.current.style.opacity = opacityStr;
-        topTextRef.current.style.transform = `translate3d(0, -${shiftY}px, 0)`;
-      }
-
-      if (bottomTextRef.current) {
-        bottomTextRef.current.style.opacity = opacityStr;
-        bottomTextRef.current.style.transform = `translate3d(0, ${shiftY}px, 0)`;
-      }
-    };
-
-    const tick = () => {
-      const diff = targetProgress - currentProgress;
-      if (Math.abs(diff) < 0.0005) {
-        currentProgress = targetProgress;
-        applyFrame(currentProgress);
-        isRunning = false;
-        return;
-      }
-      currentProgress += diff * 0.16;
-      applyFrame(currentProgress);
-      rafId = requestAnimationFrame(tick);
-    };
-
-    const onScroll = () => {
-      targetProgress = readTargetProgress();
-      if (!isRunning) {
-        isRunning = true;
-        rafId = requestAnimationFrame(tick);
-      }
-    };
-
-    const onResize = () => {
-      measureMetrics();
-      onScroll();
-    };
-
-    // Snap immediately on mount / viewport change without initial lerp jump
-    measureMetrics();
-    targetProgress = readTargetProgress();
-    currentProgress = targetProgress;
-    applyFrame(currentProgress);
-
     const video = videoRef.current;
-    const track = heroTrackRef.current;
-    let observer: IntersectionObserver | null = null;
-    if (video && track) {
-      observer = new IntersectionObserver(
-        (entries) => {
-          const entry = entries[0];
-          if (!entry) return;
-          if (entry.isIntersecting) {
-            void video.play().catch(() => {});
-          } else if (!video.paused) {
-            video.pause();
-          }
-        },
-        { threshold: 0.02 }
-      );
-      observer.observe(track);
-    }
+    const section = heroSectionRef.current;
+    if (!video || !section) return;
 
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onResize, { passive: true });
-    return () => {
-      cancelAnimationFrame(rafId);
-      observer?.disconnect();
-      window.removeEventListener('scroll', onScroll);
-      window.removeEventListener('resize', onResize);
-    };
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const entry = entries[0];
+        if (!entry) return;
+        if (entry.isIntersecting) {
+          void video.play().catch(() => {});
+        } else if (!video.paused) {
+          video.pause();
+        }
+      },
+      { threshold: 0.05 }
+    );
+    observer.observe(section);
+    return () => observer.disconnect();
   }, [isMobileViewport]);
 
   const heroVideoSrc = isMobileViewport
@@ -158,93 +53,68 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
     ? '/images/about-poster-mobile.jpg'
     : '/images/about-poster-desktop.jpg';
 
-  const startH = isMobileViewport ? 240 : 206;
-  const offsetHalfPx = Math.round(startH / 2 + (isMobileViewport ? 12 : 16));
-  const initialClipPath = isMobileViewport
-    ? 'inset(calc((72svh - 240px) / 2) calc((100% - 176px) / 2))'
-    : 'inset(calc((78svh - 206px) / 2) calc((100% - 336px) / 2))';
-
   return (
     <div className="bg-[#F5F1EB] text-[#161412]">
-      {/* 1. Kelly Wearstler Style Scroll-Expand Hero: RISHA / [MP4 Box] / MEHTA */}
-      <section ref={heroTrackRef} className="relative h-[185svh] bg-[#F5F1EB]">
+      {/* 1. Full-Bleed Architectural MP4 Hero with Overlaid Typography */}
+      <section
+        ref={heroSectionRef}
+        className="relative w-full h-[100svh] min-h-[540px] sm:min-h-[660px] overflow-hidden bg-[#171411]"
+      >
+        <video
+          ref={videoRef}
+          src={heroVideoSrc}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          disablePictureInPicture
+          onLoadedData={() => {
+            void videoRef.current?.play().catch(() => {});
+          }}
+          onPlaying={() => setHasVideoStarted(true)}
+          onTimeUpdate={() => {
+            if (!hasVideoStarted && videoRef.current && videoRef.current.currentTime > 0) {
+              setHasVideoStarted(true);
+            }
+          }}
+          className="absolute inset-0 z-0 w-full h-full object-cover object-center"
+          style={{
+            transform: 'translate3d(0, 0, 0) scale(1.02)',
+            backfaceVisibility: 'hidden',
+          }}
+        />
+        <img
+          src={heroPosterSrc}
+          alt=""
+          fetchPriority="high"
+          decoding="sync"
+          className={`pointer-events-none absolute inset-0 z-[1] w-full h-full object-cover object-center transition-opacity duration-200 ${
+            hasVideoStarted ? 'opacity-0' : 'opacity-100'
+          }`}
+          style={{ transform: 'translate3d(0, 0, 0) scale(1.02)' }}
+        />
+
         <div
-          className="sticky top-0 h-[100svh] w-full overflow-hidden flex items-center justify-center pt-[56px] sm:pt-[64px] lg:pt-[72px]"
-          style={{ transform: 'translate3d(0, 0, 0)' }}
-        >
-          <div className="relative w-full h-full flex items-center justify-center">
-            {/* Top Bold Extended Name: RISHA — fades smoothly upwards on scroll */}
-            <div
-              ref={topTextRef}
-              className="pointer-events-none absolute left-0 right-0 z-20 flex justify-center select-none will-change-transform"
-              style={{
-                bottom: `calc(50% + ${offsetHalfPx}px)`,
-              }}
-            >
-              <h1 className="kelly-wordmark uppercase text-[#161412] leading-[0.86] whitespace-nowrap tracking-[0.04em] text-[clamp(3.8rem,min(17.5vw,23svh),17.5rem)]">
-                RISHA
-              </h1>
-            </div>
+          className="pointer-events-none absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-[#12100E]/58 via-[#12100E]/20 to-transparent"
+          aria-hidden="true"
+        />
+        <div
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[44%] bg-gradient-to-t from-[#12100E]/72 via-[#12100E]/22 to-transparent"
+          aria-hidden="true"
+        />
 
-            {/* Center Video Box — GPU clip-path expansion with zero layout thrash */}
-            <div
-              ref={videoBoxRef}
-              className="relative z-10 w-full h-[72svh] md:h-[78svh] overflow-hidden bg-[#151311]"
-              style={{
-                clipPath: initialClipPath,
-                willChange: 'clip-path',
-              }}
-            >
-              <video
-                ref={videoRef}
-                src={heroVideoSrc}
-                autoPlay
-                loop
-                muted
-                playsInline
-                preload="auto"
-                disablePictureInPicture
-                onLoadedData={() => {
-                  void videoRef.current?.play().catch(() => {});
-                }}
-                onPlaying={() => setHasVideoStarted(true)}
-                onTimeUpdate={() => {
-                  if (!hasVideoStarted && videoRef.current && videoRef.current.currentTime > 0) {
-                    setHasVideoStarted(true);
-                  }
-                }}
-                className="relative z-0 w-full h-full object-cover object-center will-change-transform"
-                style={{
-                  transform: 'translate3d(0, 0, 0) scale(1.05)',
-                  backfaceVisibility: 'hidden',
-                }}
-              />
-              <img
-                src={heroPosterSrc}
-                alt=""
-                fetchPriority="high"
-                decoding="sync"
-                className={`pointer-events-none absolute inset-0 z-[1] w-full h-full object-cover object-center transition-opacity duration-200 ${
-                  hasVideoStarted ? 'opacity-0' : 'opacity-100'
-                }`}
-              />
+        <div className="relative z-20 h-full mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 flex flex-col justify-end pb-10 sm:pb-16">
+          <div className="max-w-2xl">
+            <div className="flex items-center gap-3 mb-3 sm:mb-4">
+              <span className="inline-block w-7 h-px bg-[#FAF7F2]/65" />
+              <p className="font-sans-ui text-[9.5px] sm:text-[10.5px] tracking-[0.32em] uppercase text-[#FAF7F2]/85">
+                FOUNDER &amp; PRINCIPAL INTERIOR DESIGNER
+              </p>
             </div>
-
-            {/* Bottom Bold Extended Name: MEHTA — fades smoothly downwards on scroll */}
-            <div
-              ref={bottomTextRef}
-              className="pointer-events-none absolute left-0 right-0 z-20 flex justify-center select-none will-change-transform"
-              style={{
-                top: `calc(50% + ${offsetHalfPx}px)`,
-              }}
-            >
-              <span
-                aria-hidden="true"
-                className="kelly-wordmark uppercase text-[#161412] leading-[0.86] whitespace-nowrap tracking-[0.04em] text-[clamp(3.8rem,min(17.5vw,23svh),17.5rem)]"
-              >
-                MEHTA
-              </span>
-            </div>
+            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[38px] sm:text-[56px] lg:text-[72px] leading-[1.01] tracking-[-0.015em]">
+              Risha Mehta
+            </h1>
           </div>
         </div>
       </section>
@@ -298,35 +168,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Studio Pillars — Obsidian Black Section */}
-      <section className="py-14 sm:py-28 bg-[#151311] text-[#FAF7F2]">
-        <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
-          <div className="mb-12 sm:mb-14">
-            <span className="font-display-wide text-[10px] tracking-[0.3em] uppercase text-[#C5AF90]">
-              01 / DESIGN PHILOSOPHY
-            </span>
-            <h2 className="font-display-serif text-[34px] sm:text-[46px] leading-[1.06] mt-3">
-              Three Pillars of the Practice
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-14">
-            {STUDIO_PILLARS.map((pillar) => (
-              <div key={pillar.code} className="pt-6 border-t border-[#FAF7F2]/16 space-y-4">
-                <span className="font-editorial italic text-[28px] text-[#C5AF90] block">
-                  {pillar.code}.
-                </span>
-                <h3 className="font-sans-ui text-[11.5px] font-medium tracking-[0.24em] uppercase text-[#FAF7F2]">
-                  {pillar.title}
-                </h3>
-                <p className="text-[14px] leading-[1.8] text-[#FAF7F2]/75">{pillar.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 02 / METHODOLOGY — Warm Travertine Beige Section matching Pillars Palette above Footer */}
+      {/* 01 / METHODOLOGY — Warm Travertine Beige Section above Footer */}
       <section className="bg-[#EAE3D7]/65 text-[#161412] py-16 sm:py-32">
         <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 items-start">

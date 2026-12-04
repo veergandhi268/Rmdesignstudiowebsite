@@ -17,7 +17,7 @@ interface ProjectDetailPageProps {
   onSelectProject: (project: ProjectItem) => void;
 }
 
-type ChapterFilter = 'ALL' | 'SITE_PHOTOS' | 'RENDERS' | 'VIDEOS' | 'PROCESS';
+type ChapterFilter = 'ALL' | 'SITE_PHOTOS' | 'VIDEOS';
 
 const CURATED_SITE_PHOTOS: Partial<Record<ProjectItem['manifestKey'], string[]>> = {
   'three-solutions': [
@@ -31,21 +31,6 @@ const CURATED_SITE_PHOTOS: Partial<Record<ProjectItem['manifestKey'], string[]>>
     '/projects/deval-ben-office/sitePhotos/kcp-4815.jpg',
     '/projects/deval-ben-office/sitePhotos/kcp-4830.jpg',
     '/projects/deval-ben-office/sitePhotos/kcp-4842.jpg',
-  ],
-};
-
-const CURATED_SITE_PROCESS: Partial<Record<ProjectItem['manifestKey'], string[]>> = {
-  'divya-jyoti': [
-    '/projects/divya-jyoti/siteProcess/img20251218130336.jpg',
-    '/projects/divya-jyoti/siteProcess/img20251218130348.jpg',
-    '/projects/divya-jyoti/siteProcess/img20251218130537.jpg',
-    '/projects/divya-jyoti/siteProcess/img20260321115904.jpg',
-  ],
-  'three-solutions': [
-    '/projects/three-solutions/siteProcess/img20260927132024.jpg',
-    '/projects/three-solutions/siteProcess/img20261016193720.jpg',
-    '/projects/three-solutions/siteProcess/img20261016193727.jpg',
-    '/projects/three-solutions/siteProcess/img20261018111423.jpg',
   ],
 };
 
@@ -172,14 +157,8 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
     ...(assets.sitePhotos.length > 0
       ? [{ id: 'SITE_PHOTOS' as const, label: 'Executed Interiors' }]
       : []),
-    ...(assets.renders.length > 0
-      ? [{ id: 'RENDERS' as const, label: 'Final Design Renders' }]
-      : []),
     ...(assets.videos.length > 0
       ? [{ id: 'VIDEOS' as const, label: 'Walkthrough Films' }]
-      : []),
-    ...(assets.siteProcess.length > 0
-      ? [{ id: 'PROCESS' as const, label: 'Site Construction' }]
       : []),
   ];
 
@@ -196,28 +175,6 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
     (item) => item.orientation === 'portrait'
   );
   const siteOrdered = [...siteLandscape, ...sitePortrait];
-
-  const rendersLandscape = assets.renders.filter(
-    (item) => item.orientation === 'landscape'
-  );
-  const rendersPortrait = assets.renders.filter(
-    (item) => item.orientation === 'portrait'
-  );
-  const rendersOrdered = [...rendersLandscape, ...rendersPortrait];
-
-  const preferredProcess = CURATED_SITE_PROCESS[project.manifestKey] ?? [];
-  const curatedSiteProcess = pickCuratedMedia(
-    assets.siteProcess,
-    preferredProcess,
-    4
-  );
-  const processLandscape = curatedSiteProcess.filter(
-    (item) => item.orientation === 'landscape'
-  );
-  const processPortrait = curatedSiteProcess.filter(
-    (item) => item.orientation === 'portrait'
-  );
-  const processOrdered = [...processLandscape, ...processPortrait];
 
   const activeLightboxItem =
     lightboxIndex !== null ? lightboxItems[lightboxIndex] : null;
@@ -446,94 +403,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
             </section>
           )}
 
-        {/* 2. Final Design Renders — Even Landscape & Portrait Bands */}
-        {assets.renders.length > 0 &&
-          (activeTab === 'ALL' || activeTab === 'RENDERS') && (
-            <section className="space-y-12">
-              <div className="pb-6 border-b border-[#161412]/12">
-                <span className="kelly-wordmark-left uppercase text-[10.5px] tracking-[0.03em] text-[#6E655B]">
-                  ARCHITECTURAL VISUALIZATION
-                </span>
-                <h2 className="font-display-serif text-[32px] sm:text-[42px] leading-tight mt-2">
-                  Final Design Renders
-                </h2>
-              </div>
-
-              {rendersLandscape.length > 0 && (
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-14">
-                  {rendersLandscape.map((item, idx) => {
-                    const matchedGallery = project.gallery.find(
-                      (g) => g.image === item.src
-                    );
-                    const displayTitle = matchedGallery?.room ?? item.label;
-                    return (
-                      <figure
-                        key={item.src}
-                        onClick={() => openLightbox(rendersOrdered, idx)}
-                        className="group cursor-pointer space-y-3.5"
-                      >
-                        <div className="overflow-hidden bg-[#EAE3D7]">
-                          <img
-                            src={item.src}
-                            alt={`${project.title} — ${displayTitle}`}
-                            loading="lazy"
-                            className="w-full aspect-[4/3] object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]"
-                          />
-                        </div>
-                        <figcaption className="space-y-1">
-                          <span className="font-display-serif text-[22px] sm:text-[26px] block">
-                            {displayTitle}
-                          </span>
-                          {matchedGallery?.caption && (
-                            <p className="font-editorial text-[14px] leading-[1.6] text-[#6E655B] max-w-2xl">
-                              {matchedGallery.caption}
-                            </p>
-                          )}
-                        </figcaption>
-                      </figure>
-                    );
-                  })}
-                </div>
-              )}
-
-              {rendersPortrait.length > 0 && (
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
-                  {rendersPortrait.map((item, idx) => {
-                    const matchedGallery = project.gallery.find(
-                      (g) => g.image === item.src
-                    );
-                    const displayTitle = matchedGallery?.room ?? item.label;
-                    return (
-                      <figure
-                        key={item.src}
-                        onClick={() =>
-                          openLightbox(
-                            rendersOrdered,
-                            rendersLandscape.length + idx
-                          )
-                        }
-                        className="group cursor-pointer space-y-3"
-                      >
-                        <div className="overflow-hidden bg-[#EAE3D7]">
-                          <img
-                            src={item.src}
-                            alt={`${project.title} — ${displayTitle}`}
-                            loading="lazy"
-                            className="w-full aspect-[3/4] object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]"
-                          />
-                        </div>
-                        <figcaption className="font-display-serif text-[21px] sm:text-[24px]">
-                          {displayTitle}
-                        </figcaption>
-                      </figure>
-                    );
-                  })}
-                </div>
-              )}
-            </section>
-          )}
-
-        {/* 3. Site Walkthrough Films */}
+        {/* 2. Site Walkthrough Films */}
         {assets.videos.length > 0 &&
           (activeTab === 'ALL' || activeTab === 'VIDEOS') && (
             <section className="space-y-12">
@@ -660,64 +530,6 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                     );
                   })}
               </div>
-            </section>
-          )}
-
-        {/* 4. Site Execution & Construction Process — Even Landscape & Portrait Bands */}
-        {assets.siteProcess.length > 0 &&
-          (activeTab === 'ALL' || activeTab === 'PROCESS') && (
-            <section className="space-y-12">
-              <div className="pb-6 border-b border-[#161412]/12">
-                <span className="kelly-wordmark-left uppercase text-[10.5px] tracking-[0.03em] text-[#6E655B]">
-                  EXECUTION ARCHIVE
-                </span>
-                <h2 className="font-display-serif text-[32px] sm:text-[42px] leading-tight mt-2">
-                  Site Construction &amp; Civil Progress
-                </h2>
-              </div>
-
-              {processLandscape.length > 0 && (
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-                  {processLandscape.map((item, idx) => (
-                    <figure
-                      key={item.src}
-                      onClick={() => openLightbox(processOrdered, idx)}
-                      className="group cursor-pointer overflow-hidden bg-[#EAE3D7]"
-                    >
-                      <img
-                        src={item.src}
-                        alt={`${project.title} site progress`}
-                        loading="lazy"
-                        className="w-full aspect-[4/3] object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
-                      />
-                    </figure>
-                  ))}
-                </div>
-              )}
-
-              {processPortrait.length > 0 && (
-                <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5 sm:gap-7">
-                  {processPortrait.map((item, idx) => (
-                    <figure
-                      key={item.src}
-                      onClick={() =>
-                        openLightbox(
-                          processOrdered,
-                          processLandscape.length + idx
-                        )
-                      }
-                      className="group cursor-pointer overflow-hidden bg-[#EAE3D7]"
-                    >
-                      <img
-                        src={item.src}
-                        alt={`${project.title} site progress`}
-                        loading="lazy"
-                        className="w-full aspect-[3/4] object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
-                      />
-                    </figure>
-                  ))}
-                </div>
-              )}
             </section>
           )}
       </div>

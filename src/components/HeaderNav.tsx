@@ -30,7 +30,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
   onNavigate,
 }) => {
   const isSubPage = activePage !== 'home';
-  const isLightPageTop = activePage === 'about';
+  const isLightPageTop = false;
   const useDarkInk = isLightPageTop || isScrolled || isLightFrame || isMenuOpen;
   const playIntro = isIntroActive && activePage === 'home' && !isScrolled && !isMenuOpen;
 

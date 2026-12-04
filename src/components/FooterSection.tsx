@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Facebook, Instagram, Minus, Plus } from 'lucide-react';
+import { Minus, Plus } from 'lucide-react';
 import { PROJECTS, STUDIO_CONTACT } from '../data/studioData';
 import type { PageRoute, ProjectItem } from '../types';
 
@@ -155,26 +155,6 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
                       ))}
                     </a>
                   </li>
-                  <li className="pt-1 flex flex-wrap items-center gap-5">
-                    <a
-                      href={STUDIO_CONTACT.instagramUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-[#FAF7F2]/85 hover:text-[#FAF7F2]"
-                    >
-                      <Instagram className="w-3.5 h-3.5 stroke-[1.4] text-[#C5AF90]" />
-                      <span>{STUDIO_CONTACT.instagramHandle}</span>
-                    </a>
-                    <a
-                      href={STUDIO_CONTACT.facebookUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-[#FAF7F2]/85 hover:text-[#FAF7F2]"
-                    >
-                      <Facebook className="w-3.5 h-3.5 stroke-[1.4] text-[#C5AF90]" />
-                      <span>Facebook</span>
-                    </a>
-                  </li>
                 </ul>
               )}
             </div>
@@ -271,26 +251,6 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
                         {i < STUDIO_CONTACT.addressLines.length - 1 && <br />}
                       </React.Fragment>
                     ))}
-                  </a>
-                </li>
-                <li className="pt-1.5 flex flex-wrap items-center gap-5">
-                  <a
-                    href={STUDIO_CONTACT.instagramUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 editorial-link hover:text-[#FAF7F2]"
-                  >
-                    <Instagram className="w-3.5 h-3.5 stroke-[1.4] text-[#C5AF90]" />
-                    <span>{STUDIO_CONTACT.instagramHandle}</span>
-                  </a>
-                  <a
-                    href={STUDIO_CONTACT.facebookUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 editorial-link hover:text-[#FAF7F2]"
-                  >
-                    <Facebook className="w-3.5 h-3.5 stroke-[1.4] text-[#C5AF90]" />
-                    <span>Facebook</span>
                   </a>
                 </li>
               </ul>
