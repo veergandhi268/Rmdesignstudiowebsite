@@ -1,24 +1,40 @@
 import React from 'react';
 import { HeroSection } from '../components/HeroSection';
-import { PROJECTS } from '../data/studioData';
 import type { ProjectItem } from '../types';
 
 interface HomePageProps {
   isMuted: boolean;
   isHeroPlaying: boolean;
   onLightFrameChange: (isLight: boolean) => void;
-  onSelectProject: (project: ProjectItem) => void;
+  onSelectCategory: (category: ProjectItem['category']) => void;
 }
+
+const HOME_DISCIPLINES: Array<{
+  category: ProjectItem['category'];
+  title: string;
+  subtitle: string;
+  image: string;
+}> = [
+  {
+    category: 'RESIDENTIAL',
+    title: 'RESIDENTIAL',
+    subtitle: 'Private Residences & Bespoke Living',
+    image: '/images/home-residential.jpg',
+  },
+  {
+    category: 'COMMERCIAL',
+    title: 'COMMERCIAL',
+    subtitle: 'Executive Offices & Modern Workplaces',
+    image: '/images/home-commercial.jpg',
+  },
+];
 
 export const HomePage: React.FC<HomePageProps> = ({
   isMuted,
   isHeroPlaying,
   onLightFrameChange,
-  onSelectProject,
+  onSelectCategory,
 }) => {
-  // Home showcases only highlighted projects; full archive sits inside Portfolio
-  const highlightedProjects = PROJECTS.slice(0, 2);
-
   return (
     <>
       <HeroSection
@@ -44,20 +60,20 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
-      {/* Featured Interiors — Full-Bleed 50/50 Editorial Split directly above Footer */}
+      {/* Residential & Commercial — Full-Bleed 50/50 Editorial Split directly above Footer */}
       <section
-        aria-label="Featured Interiors"
+        aria-label="Residential and Commercial Portfolio"
         className="w-full grid grid-cols-1 md:grid-cols-2"
       >
-        {highlightedProjects.map((project) => (
+        {HOME_DISCIPLINES.map((item) => (
           <article
-            key={project.id}
-            onClick={() => onSelectProject(project)}
+            key={item.category}
+            onClick={() => onSelectCategory(item.category)}
             className="group relative overflow-hidden cursor-pointer aspect-[4/5] sm:aspect-[4/3] md:aspect-auto md:h-[78vh] lg:h-[84vh] bg-[#161412]"
           >
             <img
-              src={project.coverImage}
-              alt={project.title}
+              src={item.image}
+              alt={item.title}
               loading="lazy"
               decoding="async"
               className="w-full h-full object-cover object-center transition-transform duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
@@ -65,18 +81,18 @@ export const HomePage: React.FC<HomePageProps> = ({
 
             {/* Soft dark bottom scrim so crisp white editorial titles remain legible */}
             <div
-              className="pointer-events-none absolute inset-x-0 bottom-0 h-[55%] bg-gradient-to-t from-[#0D0C0B]/75 via-[#0D0C0B]/28 to-transparent"
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-[55%] bg-gradient-to-t from-[#0D0C0B]/78 via-[#0D0C0B]/30 to-transparent"
               aria-hidden="true"
             />
 
             <div className="absolute inset-x-0 bottom-8 sm:bottom-14 px-5 sm:px-6 flex flex-col items-center text-center">
               <div className="max-w-[82%] mx-auto">
-                <h2 className="kelly-wordmark uppercase text-[#FAF7F2] text-[15px] sm:text-[22px] lg:text-[26px] leading-[1.08] tracking-[0.015em] drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]">
-                  {project.title}
+                <h2 className="kelly-wordmark uppercase text-[#FAF7F2] text-[18px] sm:text-[26px] lg:text-[30px] leading-[1.08] tracking-[0.02em] drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]">
+                  {item.title}
                 </h2>
               </div>
               <p className="font-editorial italic text-[17px] sm:text-[20px] leading-snug text-[#FAF7F2]/95 mt-1.5 drop-shadow-[0_1px_8px_rgba(0,0,0,0.35)]">
-                {project.subtitle}
+                {item.subtitle}
               </p>
               <span className="font-editorial italic text-[13px] tracking-[0.02em] text-[#FAF7F2]/90 border-b border-[#FAF7F2]/75 pb-0.5 mt-4 group-hover:text-white group-hover:border-white transition-colors">
                 Discover More

@@ -1,9 +1,11 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ArrowRight, ArrowUp } from 'lucide-react';
 import { PROJECTS } from '../data/studioData';
 import type { PageRoute, ProjectItem } from '../types';
 
 interface PortfolioPageProps {
+  initialCategory?: 'ALL' | ProjectItem['category'];
+  scrollToArchiveOnMount?: boolean;
   onNavigate: (page: PageRoute) => void;
   onSelectProject: (project: ProjectItem) => void;
 }
@@ -34,10 +36,27 @@ const CATEGORY_SECTIONS: Array<{
 ];
 
 export const PortfolioPage: React.FC<PortfolioPageProps> = ({
+  initialCategory = 'ALL',
+  scrollToArchiveOnMount = false,
   onNavigate,
   onSelectProject,
 }) => {
-  const [activeCategory, setActiveCategory] = useState<'ALL' | ProjectItem['category']>('ALL');
+  const [activeCategory, setActiveCategory] = useState<'ALL' | ProjectItem['category']>(
+    initialCategory
+  );
+
+  useEffect(() => {
+    setActiveCategory(initialCategory);
+    if (scrollToArchiveOnMount) {
+      const rafId = requestAnimationFrame(() => {
+        const el = document.getElementById('projects-archive');
+        if (el) {
+          el.scrollIntoView({ behavior: 'auto' });
+        }
+      });
+      return () => cancelAnimationFrame(rafId);
+    }
+  }, [initialCategory, scrollToArchiveOnMount]);
 
   const visibleSections =
     activeCategory === 'ALL'
@@ -147,20 +166,41 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
         </div>
       </div>
 
-      {/* Kelly-style Category Header + Horizontal 2-Photo Project Rows */}
+      {/* Residential (Warm Limestone) & Commercial (Obsidian Black) Sections */}
       {visibleSections.map((section) => {
         const sectionProjects = PROJECTS.filter(
           (project) => project.category === section.key
         );
+        const isCommercial = section.key === 'COMMERCIAL';
 
         return (
-          <section key={section.key} aria-label={section.title}>
+          <section
+            key={section.key}
+            aria-label={section.title}
+            className={
+              isCommercial
+                ? 'bg-[#151311] text-[#FAF7F2]'
+                : 'bg-[#F5F1EB] text-[#161412]'
+            }
+          >
             {/* Centered Category Banner */}
-            <div className="py-16 sm:py-24 px-5 sm:px-8 border-b border-[#161412]/12 text-center">
-              <h2 className="kelly-wordmark uppercase text-[24px] sm:text-[30px] lg:text-[34px] leading-none tracking-[0.02em] text-[#161412]">
+            <div
+              className={`py-16 sm:py-24 px-5 sm:px-8 border-b text-center ${
+                isCommercial ? 'border-[#FAF7F2]/14' : 'border-[#161412]/12'
+              }`}
+            >
+              <h2
+                className={`kelly-wordmark uppercase text-[24px] sm:text-[30px] lg:text-[34px] leading-none tracking-[0.02em] ${
+                  isCommercial ? 'text-[#FAF7F2]' : 'text-[#161412]'
+                }`}
+              >
                 {section.title}
               </h2>
-              <p className="font-editorial text-[15px] sm:text-[18px] leading-[1.48] text-[#161412]/85 max-w-[540px] mx-auto mt-3.5">
+              <p
+                className={`font-editorial text-[15px] sm:text-[18px] leading-[1.48] max-w-[540px] mx-auto mt-3.5 ${
+                  isCommercial ? 'text-[#FAF7F2]/80' : 'text-[#161412]/85'
+                }`}
+              >
                 {section.statement}
               </p>
             </div>
@@ -171,15 +211,29 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
                 <article
                   key={project.id}
                   onClick={() => onSelectProject(project)}
-                  className="group cursor-pointer border-b border-[#161412]/12 py-6 sm:py-8 transition-colors hover:bg-[#EAE3D7]/35"
+                  className={`group cursor-pointer border-b py-6 sm:py-8 transition-colors ${
+                    isCommercial
+                      ? 'border-[#FAF7F2]/14 hover:bg-[#FAF7F2]/[0.04]'
+                      : 'border-[#161412]/12 hover:bg-[#EAE3D7]/35'
+                  }`}
                 >
                   <div className="mx-auto max-w-[1600px] px-4 sm:px-8 lg:px-10 grid grid-cols-1 lg:grid-cols-[22%_25%_1fr] gap-3 sm:gap-4 items-start">
                     {/* Left Column: Bold Extended Title + Underlined Italic CTA */}
                     <div className="pt-0.5 lg:pt-1 pr-4 flex flex-col items-start">
-                      <h3 className="kelly-wordmark-left uppercase text-[13px] sm:text-[16px] lg:text-[17px] leading-[1.15] tracking-[0.02em] text-[#161412] max-w-[84%]">
+                      <h3
+                        className={`kelly-wordmark-left uppercase text-[13px] sm:text-[16px] lg:text-[17px] leading-[1.15] tracking-[0.02em] max-w-[84%] ${
+                          isCommercial ? 'text-[#FAF7F2]' : 'text-[#161412]'
+                        }`}
+                      >
                         {project.title}
                       </h3>
-                      <span className="font-editorial italic text-[13px] tracking-[0.02em] text-[#161412]/85 border-b border-[#161412]/65 pb-0.5 mt-2 sm:mt-2.5 inline-block group-hover:text-[#161412] group-hover:border-[#161412] transition-colors">
+                      <span
+                        className={`font-editorial italic text-[13px] tracking-[0.02em] border-b pb-0.5 mt-2 sm:mt-2.5 inline-block transition-colors ${
+                          isCommercial
+                            ? 'text-[#FAF7F2]/82 border-[#FAF7F2]/60 group-hover:text-white group-hover:border-white'
+                            : 'text-[#161412]/85 border-[#161412]/65 group-hover:text-[#161412] group-hover:border-[#161412]'
+                        }`}
+                      >
                         Explore the Project
                       </span>
                     </div>
@@ -187,7 +241,11 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
                     {/* Side-by-Side Diptych Frames across ALL viewports */}
                     <div className="grid grid-cols-[40%_1fr] gap-2 sm:gap-3 lg:contents">
                       {/* Middle Frame: Secondary Detail / Interior Plate */}
-                      <div className="overflow-hidden bg-[#EAE3D7] h-[205px] sm:h-[340px] lg:h-[430px] xl:h-[490px]">
+                      <div
+                        className={`overflow-hidden h-[205px] sm:h-[340px] lg:h-[430px] xl:h-[490px] ${
+                          isCommercial ? 'bg-[#221F1C]' : 'bg-[#EAE3D7]'
+                        }`}
+                      >
                         <img
                           src={project.secondaryImage}
                           alt={`${project.title} detail`}
@@ -196,7 +254,11 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
                       </div>
 
                       {/* Right Frame: Wide Interior Photograph */}
-                      <div className="overflow-hidden bg-[#EAE3D7] h-[205px] sm:h-[340px] lg:h-[430px] xl:h-[490px]">
+                      <div
+                        className={`overflow-hidden h-[205px] sm:h-[340px] lg:h-[430px] xl:h-[490px] ${
+                          isCommercial ? 'bg-[#221F1C]' : 'bg-[#EAE3D7]'
+                        }`}
+                      >
                         <img
                           src={
                             project.id === 'deval-ben-office'

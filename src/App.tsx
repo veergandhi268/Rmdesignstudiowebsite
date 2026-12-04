@@ -52,6 +52,8 @@ export function App() {
   const [locationState, setLocationState] = useState<ParsedLocation>(() =>
     parseLocation(window.location.pathname)
   );
+  const [portfolioCategory, setPortfolioCategory] = useState<'ALL' | ProjectItem['category']>('ALL');
+  const [scrollToPortfolioArchive, setScrollToPortfolioArchive] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [isLightFrame, setIsLightFrame] = useState(false);
   const [isMuted, setIsMuted] = useState(true);
@@ -118,6 +120,10 @@ export function App() {
   const handleNavigate = (page: PageRoute) => {
     setIsMenuOpen(false);
     setIsIntroActive(false);
+    if (page === 'portfolio') {
+      setPortfolioCategory('ALL');
+      setScrollToPortfolioArchive(false);
+    }
     const nextPath = pathnameFor(page);
     if (window.location.pathname !== nextPath) {
       window.history.pushState({}, '', nextPath);
@@ -126,6 +132,20 @@ export function App() {
     setIsLightFrame(false);
     setIsHeroPlaying(true);
     window.scrollTo(0, 0);
+  };
+
+  const handleOpenPortfolioCategory = (category: ProjectItem['category']) => {
+    setIsMenuOpen(false);
+    setIsIntroActive(false);
+    setPortfolioCategory(category);
+    setScrollToPortfolioArchive(true);
+    const nextPath = pathnameFor('portfolio');
+    if (window.location.pathname !== nextPath) {
+      window.history.pushState({}, '', nextPath);
+    }
+    setLocationState({ page: 'portfolio', projectSlug: null });
+    setIsLightFrame(false);
+    setIsHeroPlaying(true);
   };
 
   const handleSelectProject = (project: ProjectItem) => {
@@ -172,12 +192,14 @@ export function App() {
             isMuted={isMuted}
             isHeroPlaying={isHeroPlaying}
             onLightFrameChange={setIsLightFrame}
-            onSelectProject={handleSelectProject}
+            onSelectCategory={handleOpenPortfolioCategory}
           />
         )}
         {locationState.page === 'about' && <AboutPage onNavigate={handleNavigate} />}
         {locationState.page === 'portfolio' && (
           <PortfolioPage
+            initialCategory={portfolioCategory}
+            scrollToArchiveOnMount={scrollToPortfolioArchive}
             onNavigate={handleNavigate}
             onSelectProject={handleSelectProject}
           />
