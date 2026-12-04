@@ -1,14 +1,12 @@
 import React from 'react';
-import { ArrowRight } from 'lucide-react';
 import { HeroSection } from '../components/HeroSection';
 import { PROJECTS } from '../data/studioData';
-import type { PageRoute, ProjectItem } from '../types';
+import type { ProjectItem } from '../types';
 
 interface HomePageProps {
   isMuted: boolean;
   isHeroPlaying: boolean;
   onLightFrameChange: (isLight: boolean) => void;
-  onNavigate: (page: PageRoute) => void;
   onSelectProject: (project: ProjectItem) => void;
 }
 
@@ -16,7 +14,6 @@ export const HomePage: React.FC<HomePageProps> = ({
   isMuted,
   isHeroPlaying,
   onLightFrameChange,
-  onNavigate,
   onSelectProject,
 }) => {
   // Home showcases only highlighted projects; full archive sits inside Portfolio
@@ -33,38 +30,16 @@ export const HomePage: React.FC<HomePageProps> = ({
       {/* Quiet Practice Invitation */}
       <section className="bg-[#F5F1EB] text-[#161412] py-16 sm:py-28">
         <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
-            <div className="lg:col-span-7 space-y-5">
-              <span className="font-display-wide text-[10px] tracking-[0.3em] uppercase text-[#6E655B] block">
-                RM DESIGN STUDIO · BY RISHA MEHTA
+          <div className="max-w-4xl space-y-5">
+            <span className="font-display-wide text-[13px] sm:text-[15px] tracking-[0.14em] uppercase text-[#6E655B] block">
+              RM DESIGN STUDIO · BY AR. RISHA MEHTA
+            </span>
+            <p className="font-display-serif text-[30px] sm:text-[44px] leading-[1.1] tracking-[-0.015em]">
+              Bespoke residential interiors and modern commercial spaces,{' '}
+              <span className="italic font-normal text-[#6E655B]">
+                designed from concept through turnkey execution.
               </span>
-              <p className="font-display-serif text-[30px] sm:text-[44px] leading-[1.08] tracking-[-0.015em]">
-                Tailored residential &amp; commercial interiors anchored in{' '}
-                <span className="italic font-normal text-[#6E655B]">
-                  spatial clarity, natural materials &amp; light.
-                </span>
-              </p>
-            </div>
-
-            <div className="lg:col-span-5 flex flex-wrap lg:justify-end gap-8 pt-2">
-              <button
-                type="button"
-                onClick={() => onNavigate('about')}
-                className="group inline-flex items-center gap-3 font-editorial text-[11px] font-normal tracking-[0.26em] uppercase cursor-pointer"
-              >
-                <span className="editorial-link pb-0.5">ABOUT US</span>
-                <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] transition-transform duration-500 group-hover:translate-x-1.5" />
-              </button>
-
-              <button
-                type="button"
-                onClick={() => onNavigate('portfolio')}
-                className="group inline-flex items-center gap-3 font-editorial text-[11px] font-normal tracking-[0.26em] uppercase cursor-pointer"
-              >
-                <span className="editorial-link pb-0.5">FULL PORTFOLIO</span>
-                <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] transition-transform duration-500 group-hover:translate-x-1.5" />
-              </button>
-            </div>
+            </p>
           </div>
         </div>
       </section>

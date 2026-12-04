@@ -172,7 +172,6 @@ export function App() {
             isMuted={isMuted}
             isHeroPlaying={isHeroPlaying}
             onLightFrameChange={setIsLightFrame}
-            onNavigate={handleNavigate}
             onSelectProject={handleSelectProject}
           />
         )}
