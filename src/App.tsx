@@ -3,6 +3,7 @@ import { HeaderNav } from './components/HeaderNav';
 import { OpeningWordmarkIntro } from './components/OpeningWordmarkIntro';
 import { NavigationDrawer } from './components/NavigationDrawer';
 import { FooterSection } from './components/FooterSection';
+import { FloatingSocialBar } from './components/FloatingSocialBar';
 import { VideoPrewarmer } from './components/VideoPrewarmer';
 import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
@@ -212,6 +213,7 @@ export function App() {
         onNavigate={handleNavigate}
       />
 
+      <FloatingSocialBar visible={!isMenuOpen} />
       <VideoPrewarmer activePage={locationState.page} />
     </div>
   );

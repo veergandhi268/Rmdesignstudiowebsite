@@ -28,8 +28,6 @@ export const HomePage: React.FC<HomePageProps> = ({
         isMuted={isMuted}
         isPlaying={isHeroPlaying}
         onLightFrameChange={onLightFrameChange}
-        onExploreClick={() => onNavigate('portfolio')}
-        onInquireClick={() => onNavigate('contact')}
       />
 
       {/* Quiet Practice Invitation */}

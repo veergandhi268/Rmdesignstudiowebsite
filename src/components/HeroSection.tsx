@@ -1,20 +1,15 @@
 import React, { useRef, useState, useEffect } from 'react';
-import { ArrowDownRight, ArrowRight } from 'lucide-react';
 
 interface HeroSectionProps {
   isMuted: boolean;
   isPlaying: boolean;
   onLightFrameChange: (isLight: boolean) => void;
-  onExploreClick: () => void;
-  onInquireClick: () => void;
 }
 
 export const HeroSection: React.FC<HeroSectionProps> = ({
   isMuted,
   isPlaying,
   onLightFrameChange,
-  onExploreClick,
-  onInquireClick,
 }) => {
   const sectionRef = useRef<HTMLElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -176,26 +171,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 Becomes Living Art
               </span>
             </h1>
-          </div>
-
-          <div className="flex flex-col sm:flex-row md:flex-col items-start sm:items-center md:items-end gap-4 sm:gap-7 md:gap-4 animate-fade-up-delayed">
-            <button
-              type="button"
-              onClick={onExploreClick}
-              className="group inline-flex items-center gap-3 text-[#FAF7F2] text-[10.5px] sm:text-[11px] font-medium tracking-[0.26em] uppercase cursor-pointer"
-            >
-              <span className="editorial-link pb-0.5">EXPLORE PORTFOLIO</span>
-              <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] transition-transform duration-500 group-hover:translate-x-1.5" />
-            </button>
-
-            <button
-              type="button"
-              onClick={onInquireClick}
-              className="group inline-flex items-center gap-2.5 text-[#FAF7F2]/80 hover:text-[#FAF7F2] text-[10px] tracking-[0.26em] uppercase transition-colors cursor-pointer"
-            >
-              <span className="editorial-link pb-0.5">CONTACT US</span>
-              <ArrowDownRight className="w-3 h-3 stroke-[1.3] transition-transform duration-500 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
-            </button>
           </div>
         </div>
       </div>

@@ -80,12 +80,12 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
               <span className="hidden sm:inline">{isMenuOpen ? 'Close' : 'Menu'}</span>
             </button>
 
-            <div className="hidden lg:flex items-center gap-8 xl:gap-10">
+            <div className="hidden lg:flex items-center gap-8 xl:gap-11">
               <button
                 type="button"
                 onClick={() => onNavigate('home')}
                 data-active={activePage === 'home'}
-                className="inline-flex whitespace-nowrap editorial-link font-editorial text-[14px] tracking-[0.01em] cursor-pointer"
+                className="inline-flex whitespace-nowrap editorial-link font-editorial text-[16.5px] xl:text-[18px] tracking-[0.015em] cursor-pointer"
               >
                 Home
               </button>
@@ -93,7 +93,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                 type="button"
                 onClick={() => onNavigate('about')}
                 data-active={activePage === 'about'}
-                className="inline-flex whitespace-nowrap editorial-link font-editorial text-[14px] tracking-[0.01em] cursor-pointer"
+                className="inline-flex whitespace-nowrap editorial-link font-editorial text-[16.5px] xl:text-[18px] tracking-[0.015em] cursor-pointer"
               >
                 About Us
               </button>
@@ -157,12 +157,12 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
             }`}
             style={playIntro ? { '--entry-delay': '0.22s' } as React.CSSProperties : undefined}
           >
-            <div className="hidden lg:flex items-center gap-8 xl:gap-10">
+            <div className="hidden lg:flex items-center gap-8 xl:gap-11">
               <button
                 type="button"
                 onClick={() => onNavigate('portfolio')}
                 data-active={activePage === 'portfolio' || activePage === 'project'}
-                className="inline-flex whitespace-nowrap editorial-link font-editorial text-[14px] tracking-[0.01em] cursor-pointer"
+                className="inline-flex whitespace-nowrap editorial-link font-editorial text-[16.5px] xl:text-[18px] tracking-[0.015em] cursor-pointer"
               >
                 Projects
               </button>
@@ -170,7 +170,7 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
                 type="button"
                 onClick={() => onNavigate('contact')}
                 data-active={activePage === 'contact'}
-                className="inline-flex whitespace-nowrap editorial-link font-editorial text-[14px] tracking-[0.01em] cursor-pointer"
+                className="inline-flex whitespace-nowrap editorial-link font-editorial text-[16.5px] xl:text-[18px] tracking-[0.015em] cursor-pointer"
               >
                 Contact Us
               </button>

@@ -238,3 +238,133 @@
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(22, 20, 18, 0.45);
 }
+
+/* Floating Right-Side Social Bar (inspired by snehaenterprises.in) */
+.floating-social {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: opacity 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: opacity;
+}
+
+@media (min-width: 640px) {
+  .floating-social {
+    gap: 12px;
+  }
+}
+
+.social-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 11px;
+  border-top-left-radius: 50px;
+  border-bottom-left-radius: 50px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  text-decoration: none;
+  overflow: hidden;
+  transition: padding-left 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.4s ease;
+}
+
+@media (min-width: 640px) {
+  .social-btn {
+    height: 48px;
+    padding: 0 14px;
+  }
+}
+
+.social-btn.facebook {
+  background: linear-gradient(135deg, #1877f2, #0a58ca);
+  box-shadow: -4px 0 25px rgba(24, 119, 242, 0.35);
+}
+
+.social-btn.instagram {
+  background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af, #515bd4);
+  box-shadow: -4px 0 25px rgba(221, 42, 123, 0.4);
+}
+
+.social-btn::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  background: inherit;
+  opacity: 0.3;
+  filter: blur(10px);
+  animation: socialPulse 2.5s ease-in-out infinite alternate;
+  z-index: -1;
+}
+
+@keyframes socialPulse {
+  0% {
+    opacity: 0.25;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.6;
+    transform: scale(1.15);
+  }
+}
+
+.social-btn .social-icon {
+  width: 19px;
+  height: 19px;
+  fill: #fff;
+  flex-shrink: 0;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 640px) {
+  .social-btn .social-icon {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+.social-btn .social-label {
+  color: #fff;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  margin-left: 0;
+  transition: max-width 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.3s ease,
+    margin-left 0.4s ease;
+}
+
+.social-btn:hover .social-label {
+  max-width: 100px;
+  opacity: 1;
+  margin-left: 10px;
+}
+
+.social-btn:hover .social-icon {
+  transform: rotate(-10deg) scale(1.1);
+}
+
+.social-btn:hover {
+  padding-left: 18px;
+}
+
+.social-btn.facebook:hover {
+  box-shadow: -6px 0 30px rgba(24, 119, 242, 0.7);
+}
+
+.social-btn.instagram:hover {
+  box-shadow: -6px 0 30px rgba(221, 42, 123, 0.7);
+}
