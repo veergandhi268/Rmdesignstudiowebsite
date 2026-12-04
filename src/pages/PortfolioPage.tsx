@@ -142,18 +142,18 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
         className="border-b border-[#161412]/12 py-4 sm:py-5"
       >
         <div className="mx-auto max-w-[1600px] px-4 sm:px-8 lg:px-10 flex items-center justify-center sm:justify-between gap-4">
-          <span className="hidden sm:inline font-editorial italic text-[13px] text-[#6E655B]">
+          <span className="hidden sm:inline font-editorial italic text-[14.5px] text-[#6E655B]">
             Interior Design Archive
           </span>
 
-          <div className="flex flex-wrap items-center justify-center gap-5 sm:gap-9">
+          <div className="flex flex-wrap items-center justify-center gap-6 sm:gap-9">
             {CATEGORIES.map((category) => (
               <button
                 key={category}
                 type="button"
                 onClick={() => setActiveCategory(category)}
                 data-active={activeCategory === category}
-                className={`editorial-link font-editorial text-[11px] font-normal tracking-[0.24em] uppercase cursor-pointer transition-colors ${
+                className={`editorial-link font-editorial text-[13px] font-normal tracking-[0.18em] uppercase cursor-pointer transition-colors ${
                   activeCategory === category
                     ? 'text-[#161412]'
                     : 'text-[#6E655B] hover:text-[#161412]'
@@ -221,16 +221,16 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
                     {/* Left Column: Bold Extended Title + Underlined Italic CTA */}
                     <div className="pt-0.5 lg:pt-1 pr-4 flex flex-col items-start">
                       <h3
-                        className={`kelly-wordmark-left uppercase text-[13px] sm:text-[16px] lg:text-[17px] leading-[1.15] tracking-[0.02em] max-w-[84%] ${
+                        className={`kelly-wordmark-left uppercase text-[15px] sm:text-[17px] lg:text-[18px] leading-[1.16] tracking-[0.02em] max-w-[88%] ${
                           isCommercial ? 'text-[#FAF7F2]' : 'text-[#161412]'
                         }`}
                       >
                         {project.title}
                       </h3>
                       <span
-                        className={`font-editorial italic text-[13px] tracking-[0.02em] border-b pb-0.5 mt-2 sm:mt-2.5 inline-block transition-colors ${
+                        className={`font-editorial italic text-[14.5px] tracking-[0.02em] border-b pb-0.5 mt-2.5 inline-block transition-colors ${
                           isCommercial
-                            ? 'text-[#FAF7F2]/82 border-[#FAF7F2]/60 group-hover:text-white group-hover:border-white'
+                            ? 'text-[#FAF7F2]/85 border-[#FAF7F2]/65 group-hover:text-white group-hover:border-white'
                             : 'text-[#161412]/85 border-[#161412]/65 group-hover:text-[#161412] group-hover:border-[#161412]'
                         }`}
                       >
@@ -283,10 +283,10 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="inline-flex items-center gap-2 bg-[#0D0C0B] text-[#FAF7F2] px-5 py-2.5 font-editorial italic text-[12px] tracking-[0.03em] hover:bg-[#2A2622] transition-colors cursor-pointer"
+          className="inline-flex items-center gap-2 bg-[#0D0C0B] text-[#FAF7F2] px-5 py-2.5 font-editorial italic text-[13.5px] tracking-[0.03em] hover:bg-[#2A2622] transition-colors cursor-pointer"
         >
           <span>Back to Top</span>
-          <ArrowUp className="w-3 h-3 stroke-[1.4]" />
+          <ArrowUp className="w-3.5 h-3.5 stroke-[1.4]" />
         </button>
       </div>
 
@@ -294,10 +294,10 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
       <section className="bg-[#EAE3D7] text-[#161412] py-16 sm:py-20 border-t border-[#161412]/12">
         <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div>
-            <p className="text-[10px] tracking-[0.26em] uppercase text-[#6E655B]">
+            <p className="kelly-wordmark-left text-[12px] sm:text-[12.5px] tracking-[0.06em] uppercase text-[#6E655B]">
               INQUIRIES &amp; CONSULTATIONS
             </p>
-            <p className="font-display-serif text-[28px] sm:text-[34px] mt-1">
+            <p className="font-display-serif text-[28px] sm:text-[34px] mt-1.5">
               Have an interior project in mind?
             </p>
           </div>
@@ -305,7 +305,7 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
           <button
             type="button"
             onClick={() => onNavigate('contact')}
-            className="group inline-flex items-center gap-3 font-editorial text-[11px] font-normal tracking-[0.26em] uppercase cursor-pointer"
+            className="group inline-flex items-center gap-3 font-editorial text-[13px] font-normal tracking-[0.18em] uppercase cursor-pointer"
           >
             <span className="editorial-link pb-0.5">CONTACT US</span>
             <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] transition-transform group-hover:translate-x-1" />

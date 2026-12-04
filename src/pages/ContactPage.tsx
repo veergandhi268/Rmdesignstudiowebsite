@@ -363,7 +363,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                       <div className="mb-1.5">
                         <label
                           htmlFor="contact-name"
-                          className="kelly-wordmark-left uppercase text-[11px] sm:text-[11.5px] tracking-[0.03em] text-[#161412]/80"
+                          className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.03em] text-[#161412]/80"
                         >
                           FULL NAME *
                         </label>
@@ -383,7 +383,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                       <div className="mb-1.5">
                         <label
                           htmlFor="contact-email"
-                          className="kelly-wordmark-left uppercase text-[11px] sm:text-[11.5px] tracking-[0.03em] text-[#161412]/80"
+                          className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.03em] text-[#161412]/80"
                         >
                           EMAIL ADDRESS *
                         </label>
@@ -406,7 +406,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                       <div className="mb-1.5">
                         <label
                           htmlFor="contact-phone"
-                          className="kelly-wordmark-left uppercase text-[11px] sm:text-[11.5px] tracking-[0.03em] text-[#161412]/80"
+                          className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.03em] text-[#161412]/80"
                         >
                           PHONE NUMBER *
                         </label>
@@ -426,7 +426,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                       <div className="mb-1.5">
                         <label
                           htmlFor="contact-city"
-                          className="kelly-wordmark-left uppercase text-[11px] sm:text-[11.5px] tracking-[0.03em] text-[#161412]/80"
+                          className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.03em] text-[#161412]/80"
                         >
                           LOCATION
                         </label>
@@ -447,7 +447,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                     <div className="mb-1.5">
                       <label
                         htmlFor="contact-brief"
-                        className="kelly-wordmark-left uppercase text-[11px] sm:text-[11.5px] tracking-[0.03em] text-[#161412]/80"
+                        className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.03em] text-[#161412]/80"
                       >
                         PROJECT BRIEF *
                       </label>

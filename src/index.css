@@ -28,11 +28,13 @@
     background-color: var(--bg-limestone);
     color: var(--ink-obsidian);
     font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+    font-variant-numeric: lining-nums tabular-nums;
   }
 
   body {
     overflow-x: clip;
     font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+    font-variant-numeric: lining-nums tabular-nums;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }

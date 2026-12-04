@@ -79,22 +79,22 @@ export const HomePage: React.FC<HomePageProps> = ({
               className="w-full h-full object-cover object-center transition-transform duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
             />
 
-            {/* Soft dark bottom scrim so crisp white editorial titles remain legible */}
+            {/* Rich bottom scrim so crisp white typography pops cleanly on bright interiors */}
             <div
-              className="pointer-events-none absolute inset-x-0 bottom-0 h-[55%] bg-gradient-to-t from-[#0D0C0B]/78 via-[#0D0C0B]/30 to-transparent"
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-[62%] bg-gradient-to-t from-[#0D0C0B]/88 via-[#0D0C0B]/48 to-transparent"
               aria-hidden="true"
             />
 
             <div className="absolute inset-x-0 bottom-8 sm:bottom-14 px-5 sm:px-6 flex flex-col items-center text-center">
-              <div className="max-w-[82%] mx-auto">
-                <h2 className="kelly-wordmark uppercase text-[#FAF7F2] text-[18px] sm:text-[26px] lg:text-[30px] leading-[1.08] tracking-[0.02em] drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)]">
+              <div className="max-w-[85%] mx-auto">
+                <h2 className="kelly-wordmark uppercase text-[#FAF7F2] text-[24px] sm:text-[32px] lg:text-[36px] leading-[1.06] tracking-[0.02em] drop-shadow-[0_2px_14px_rgba(0,0,0,0.45)]">
                   {item.title}
                 </h2>
               </div>
-              <p className="font-editorial italic text-[17px] sm:text-[20px] leading-snug text-[#FAF7F2]/95 mt-1.5 drop-shadow-[0_1px_8px_rgba(0,0,0,0.35)]">
+              <p className="font-editorial italic text-[17px] sm:text-[21px] leading-snug text-[#FAF7F2] mt-2 drop-shadow-[0_1px_10px_rgba(0,0,0,0.45)]">
                 {item.subtitle}
               </p>
-              <span className="font-editorial italic text-[13px] tracking-[0.02em] text-[#FAF7F2]/90 border-b border-[#FAF7F2]/75 pb-0.5 mt-4 group-hover:text-white group-hover:border-white transition-colors">
+              <span className="font-editorial italic text-[14px] sm:text-[15px] tracking-[0.02em] text-[#FAF7F2]/95 border-b border-[#FAF7F2]/80 pb-0.5 mt-4 group-hover:text-white group-hover:border-white transition-colors">
                 Discover More
               </span>
             </div>

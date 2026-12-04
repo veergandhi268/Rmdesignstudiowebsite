@@ -31,11 +31,11 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
     <footer className="bg-[#0D0C0B] text-[#FAF7F2] pt-14 sm:pt-24 pb-8">
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 pb-12 sm:pb-24">
-          <div className="lg:col-span-5 space-y-3.5 max-w-md">
-            <p className="kelly-wordmark-left uppercase text-[10px] tracking-[0.04em] text-[#C5AF90]">
+          <div className="lg:col-span-5 space-y-4 max-w-md">
+            <p className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.05em] text-[#C5AF90]">
               INTERIOR DESIGN STUDIO
             </p>
-            <p className="font-editorial text-[20px] sm:text-[25px] leading-[1.38] text-[#FAF7F2]/90">
+            <p className="font-editorial text-[21px] sm:text-[25px] leading-[1.42] text-[#FAF7F2]/92">
               Thoughtful spatial planning, architectural interiors and enduring material craft.
             </p>
           </div>
@@ -49,17 +49,17 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
                 className="w-full py-4 flex items-center justify-between text-left cursor-pointer"
                 aria-expanded={openMobileGroup === 'NAVIGATION'}
               >
-                <span className="kelly-wordmark-left uppercase text-[11px] tracking-[0.03em] text-[#FAF7F2]">
+                <span className="kelly-wordmark-left uppercase text-[12.5px] tracking-[0.04em] text-[#FAF7F2]">
                   NAVIGATION
                 </span>
                 {openMobileGroup === 'NAVIGATION' ? (
-                  <Minus className="w-3.5 h-3.5 text-[#FAF7F2]/75" />
+                  <Minus className="w-4 h-4 text-[#FAF7F2]/75" />
                 ) : (
-                  <Plus className="w-3.5 h-3.5 text-[#FAF7F2]/75" />
+                  <Plus className="w-4 h-4 text-[#FAF7F2]/75" />
                 )}
               </button>
               {openMobileGroup === 'NAVIGATION' && (
-                <ul className="pb-5 space-y-2.5 font-editorial text-[14.5px] text-[#FAF7F2]/80">
+                <ul className="pb-5 space-y-3 font-editorial text-[15.5px] text-[#FAF7F2]/85">
                   <li>
                     <button type="button" onClick={() => onNavigate('home')} className="hover:text-[#FAF7F2]">
                       Home
@@ -86,17 +86,17 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
                 className="w-full py-4 flex items-center justify-between text-left cursor-pointer"
                 aria-expanded={openMobileGroup === 'PROJECTS'}
               >
-                <span className="kelly-wordmark-left uppercase text-[11px] tracking-[0.03em] text-[#FAF7F2]">
+                <span className="kelly-wordmark-left uppercase text-[12.5px] tracking-[0.04em] text-[#FAF7F2]">
                   PROJECTS
                 </span>
                 {openMobileGroup === 'PROJECTS' ? (
-                  <Minus className="w-3.5 h-3.5 text-[#FAF7F2]/75" />
+                  <Minus className="w-4 h-4 text-[#FAF7F2]/75" />
                 ) : (
-                  <Plus className="w-3.5 h-3.5 text-[#FAF7F2]/75" />
+                  <Plus className="w-4 h-4 text-[#FAF7F2]/75" />
                 )}
               </button>
               {openMobileGroup === 'PROJECTS' && (
-                <ul className="pb-5 space-y-2.5 font-editorial text-[14.5px] text-[#FAF7F2]/80">
+                <ul className="pb-5 space-y-3 font-editorial text-[15.5px] text-[#FAF7F2]/85">
                   {PROJECTS.map((proj) => (
                     <li key={proj.id}>
                       <button
@@ -119,17 +119,17 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
                 className="w-full py-4 flex items-center justify-between text-left cursor-pointer"
                 aria-expanded={openMobileGroup === 'CONTACT DETAILS'}
               >
-                <span className="kelly-wordmark-left uppercase text-[11px] tracking-[0.03em] text-[#FAF7F2]">
+                <span className="kelly-wordmark-left uppercase text-[12.5px] tracking-[0.04em] text-[#FAF7F2]">
                   CONTACT DETAILS
                 </span>
                 {openMobileGroup === 'CONTACT DETAILS' ? (
-                  <Minus className="w-3.5 h-3.5 text-[#FAF7F2]/75" />
+                  <Minus className="w-4 h-4 text-[#FAF7F2]/75" />
                 ) : (
-                  <Plus className="w-3.5 h-3.5 text-[#FAF7F2]/75" />
+                  <Plus className="w-4 h-4 text-[#FAF7F2]/75" />
                 )}
               </button>
               {openMobileGroup === 'CONTACT DETAILS' && (
-                <ul className="pb-5 space-y-3 font-editorial text-[14px] leading-[1.55] text-[#FAF7F2]/80">
+                <ul className="pb-5 space-y-3 font-editorial text-[15.5px] leading-[1.6] text-[#FAF7F2]/85">
                   <li>
                     <a href={STUDIO_CONTACT.phoneHref} className="hover:text-[#FAF7F2]">
                       {STUDIO_CONTACT.phone}
@@ -163,10 +163,10 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
           {/* Tablet / Desktop 3-Column Layout */}
           <div className="hidden sm:grid lg:col-span-7 sm:grid-cols-3 gap-10 lg:pl-12">
             <div className="space-y-4">
-              <p className="kelly-wordmark-left uppercase text-[10px] tracking-[0.04em] text-[#FAF7F2]">
+              <p className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#FAF7F2]">
                 NAVIGATION
               </p>
-              <ul className="space-y-2.5 font-editorial text-[14px] text-[#FAF7F2]/80">
+              <ul className="space-y-3 font-editorial text-[15.5px] leading-[1.55] text-[#FAF7F2]/85">
                 <li>
                   <button
                     type="button"
@@ -198,10 +198,10 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
             </div>
 
             <div className="space-y-4">
-              <p className="kelly-wordmark-left uppercase text-[10px] tracking-[0.04em] text-[#FAF7F2]">
+              <p className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#FAF7F2]">
                 PROJECTS
               </p>
-              <ul className="space-y-2.5 font-editorial text-[14px] text-[#FAF7F2]/80">
+              <ul className="space-y-3 font-editorial text-[15.5px] leading-[1.55] text-[#FAF7F2]/85">
                 {PROJECTS.map((proj) => (
                   <li key={proj.id}>
                     <button
@@ -217,10 +217,10 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
             </div>
 
             <div className="space-y-4">
-              <p className="kelly-wordmark-left uppercase text-[10px] tracking-[0.04em] text-[#FAF7F2]">
+              <p className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#FAF7F2]">
                 CONTACT DETAILS
               </p>
-              <ul className="space-y-3 font-editorial text-[13.5px] leading-[1.55] text-[#FAF7F2]/80">
+              <ul className="space-y-3 font-editorial text-[15.5px] leading-[1.6] text-[#FAF7F2]/85">
                 <li>
                   <a
                     href={STUDIO_CONTACT.phoneHref}
@@ -280,7 +280,7 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
       </div>
 
       {/* Extreme Bottom Legal & Agency Attribution Row */}
-      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 pt-4 border-t border-[#FAF7F2]/12 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#FAF7F2]/65 font-editorial">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 pt-5 border-t border-[#FAF7F2]/12 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13px] sm:text-[13.5px] text-[#FAF7F2]/75 font-editorial">
         <button
           type="button"
           onClick={scrollToTop}
@@ -289,7 +289,7 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
           Back to Top ↑
         </button>
 
-        <span className="italic text-[12px] text-[#FAF7F2]/80">
+        <span className="italic text-[13px] sm:text-[13.5px] text-[#FAF7F2]/85">
           RM Design Studio {new Date().getFullYear()} © All Rights Reserved
         </span>
 
@@ -297,9 +297,9 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
           href="https://www.snehaenterprises.in"
           target="_blank"
           rel="noopener noreferrer"
-          className="group inline-flex items-center gap-2.5 text-[#FAF7F2]/80 hover:text-[#FAF7F2] transition-colors"
+          className="group inline-flex items-center gap-2.5 text-[#FAF7F2]/85 hover:text-[#FAF7F2] transition-colors"
         >
-          <span className="italic text-[12px]">Designed by Sneha Enterprises</span>
+          <span className="italic text-[13px] sm:text-[13.5px]">Designed by Sneha Enterprises</span>
           <img
             src="/images/sneha-enterprises-logo.png"
             alt="Sneha Enterprises"

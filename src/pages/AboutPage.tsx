@@ -108,7 +108,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           <div className="max-w-2xl">
             <div className="flex items-center gap-3 mb-3 sm:mb-4">
               <span className="inline-block w-7 h-px bg-[#FAF7F2]/65" />
-              <p className="font-sans-ui text-[9.5px] sm:text-[10.5px] tracking-[0.26em] uppercase text-[#FAF7F2]/85">
+              <p className="font-sans-ui text-[11.5px] sm:text-[13.5px] tracking-[0.14em] uppercase text-[#FAF7F2]/90">
                 FOUNDER &amp; PRINCIPAL ARCHITECT
               </p>
             </div>
@@ -174,7 +174,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 items-start">
             <div className="lg:col-span-5 space-y-8">
               <div>
-                <span className="font-display-wide text-[10px] tracking-[0.3em] uppercase text-[#6E655B]">
+                <span className="font-display-wide text-[12.5px] sm:text-[13px] tracking-[0.08em] uppercase text-[#6E655B]">
                   01 / HOW WE WORK
                 </span>
                 <h2 className="font-display-serif text-[36px] sm:text-[48px] leading-[1.05] mt-3">
@@ -200,14 +200,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                   key={stage.step}
                   className="py-8 sm:py-10 grid grid-cols-1 sm:grid-cols-12 gap-4"
                 >
-                  <span className="sm:col-span-2 font-sans-ui text-[10.5px] tracking-[0.28em] text-[#8E7961]">
+                  <span className="sm:col-span-2 kelly-wordmark-left text-[13px] sm:text-[14px] tracking-[0.08em] text-[#8E7961]">
                     {stage.step}
                   </span>
                   <div className="sm:col-span-10 space-y-2.5">
                     <h3 className="font-display-serif text-[26px] leading-snug text-[#161412]">
                       {stage.title}
                     </h3>
-                    <p className="text-[13.5px] leading-[1.75] text-[#6E655B] max-w-xl">
+                    <p className="font-editorial text-[15px] sm:text-[15.5px] leading-[1.72] text-[#6E655B] max-w-xl">
                       {stage.description}
                     </p>
                   </div>
@@ -220,7 +220,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             <button
               type="button"
               onClick={() => onNavigate('portfolio')}
-              className="group inline-flex items-center gap-3 text-[11px] tracking-[0.26em] uppercase text-[#161412] cursor-pointer"
+              className="group inline-flex items-center gap-3 font-editorial text-[13px] tracking-[0.18em] uppercase text-[#161412] cursor-pointer"
             >
               <span className="editorial-link pb-0.5">EXPLORE FULL PORTFOLIO</span>
               <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] group-hover:translate-x-1 transition-transform" />
@@ -229,7 +229,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             <button
               type="button"
               onClick={() => onNavigate('contact')}
-              className="group inline-flex items-center gap-3 text-[11px] tracking-[0.26em] uppercase text-[#6E655B] hover:text-[#161412] cursor-pointer"
+              className="group inline-flex items-center gap-3 font-editorial text-[13px] tracking-[0.18em] uppercase text-[#6E655B] hover:text-[#161412] cursor-pointer"
             >
               <span className="editorial-link pb-0.5">CONTACT THE STUDIO</span>
               <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] group-hover:translate-x-1 transition-transform" />
