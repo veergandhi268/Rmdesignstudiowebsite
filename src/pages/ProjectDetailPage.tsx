@@ -164,7 +164,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
   const tabs: Array<{ id: ChapterFilter; label: string }> = [
     { id: 'ALL', label: 'All Media' },
     ...(assets.videos.length > 0
-      ? [{ id: 'VIDEOS' as const, label: 'Walkthrough Films' }]
+      ? [{ id: 'VIDEOS' as const, label: 'Walkthrough' }]
       : []),
     ...(assets.sitePhotos.length > 0
       ? [{ id: 'SITE_PHOTOS' as const, label: 'Executed Interiors' }]
@@ -407,11 +407,12 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                   MOVING ARCHITECTURE
                 </span>
                 <h2 className="font-display-serif text-[32px] sm:text-[42px] leading-tight mt-2">
-                  Walkthrough &amp; Site Films
+                  Walkthrough
                 </h2>
               </div>
 
               {(() => {
+                const isSingle = walkthroughVideos.length === 1;
                 const hasLeadFeatured =
                   walkthroughVideos.length > 3 && walkthroughVideos.length % 3 === 1;
                 const featuredVid = hasLeadFeatured ? walkthroughVideos[0] : null;
@@ -457,6 +458,16 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                     )}
                   </div>
                 );
+
+                if (isSingle) {
+                  const singleVid = walkthroughVideos[0];
+                  return renderVideoCard(
+                    singleVid,
+                    singleVid.orientation === 'portrait'
+                      ? 'aspect-[9/16] max-w-[380px] mx-auto'
+                      : 'aspect-video w-full'
+                  );
+                }
 
                 return (
                   <div className="space-y-10">
