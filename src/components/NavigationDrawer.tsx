@@ -25,9 +25,9 @@ const DIRECTORY_ITEMS: NavDirectoryItem[] = [
   },
   {
     label: 'About Us',
-    subtitle: 'Risha Mehta — Philosophy & Spatial Craft',
+    subtitle: 'Ar. Risha Mehta — Philosophy & Practice',
     target: 'about',
-    image: '/projects/divya-jyoti/renders/parent-s-bedroom.jpg',
+    image: '/projects/deval-ben-office/sitePhotos/kcp-4797.jpg',
   },
   {
     label: 'Projects',
@@ -79,13 +79,13 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
               >
                 <div>
                   <div
-                    className={`kelly-wordmark-left uppercase text-[18px] sm:text-[26px] leading-none tracking-[0.02em] group-hover:opacity-70 transition-opacity duration-300 ${
-                      isCurrent ? 'opacity-65' : ''
+                    className={`font-editorial text-[26px] sm:text-[32px] leading-tight tracking-[0.01em] group-hover:opacity-70 transition-opacity duration-300 ${
+                      isCurrent ? 'opacity-65 underline underline-offset-4' : ''
                     }`}
                   >
                     {item.label}
                   </div>
-                  <p className="font-editorial italic text-[14px] sm:text-[15px] text-[#6E655B] mt-2">
+                  <p className="font-editorial text-[14.5px] sm:text-[15.5px] text-[#6E655B] mt-1.5">
                     {item.subtitle}
                   </p>
                 </div>
@@ -103,15 +103,15 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
               className="w-full h-full object-cover"
             />
           </div>
-          <div className="max-w-[440px] ml-auto w-full flex items-center justify-between font-editorial italic text-[13px] text-[#6E655B]">
+          <div className="max-w-[440px] ml-auto w-full flex items-center justify-between font-editorial text-[14px] text-[#6E655B]">
             <span>Selected Work</span>
             <span>{activeItem.label}</span>
           </div>
         </div>
       </div>
 
-      <div className="mx-auto w-full max-w-[1600px] pt-8 flex flex-wrap items-center justify-between gap-4 font-editorial italic text-[13px] text-[#6E655B]">
-        <span>RM Design Studio — Risha Mehta</span>
+      <div className="mx-auto w-full max-w-[1600px] pt-8 flex flex-wrap items-center justify-between gap-4 font-editorial text-[14px] text-[#6E655B]">
+        <span>RM Design Studio — Ar. Risha Mehta</span>
         <span>Interior Architecture</span>
       </div>
     </div>

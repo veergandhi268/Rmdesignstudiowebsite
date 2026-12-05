@@ -269,7 +269,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                         href={doc.src}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-3 px-6 py-3 border border-[#161412]/25 hover:border-[#161412] hover:bg-[#161412] hover:text-[#FAF7F2] transition-colors font-editorial italic text-[13px]"
+                        className="inline-flex items-center gap-3 px-6 py-3 border border-[#161412]/25 hover:border-[#161412] hover:bg-[#161412] hover:text-[#FAF7F2] transition-colors font-editorial text-[13px]"
                       >
                         <FileText className="w-3.5 h-3.5 stroke-[1.3]" />
                         <span>Open {doc.label} (PDF)</span>
@@ -299,7 +299,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
           <p className="font-editorial text-[15.5px] sm:text-[17px] leading-[1.55] text-[#161412]/88">
             {project.architecturalNote}
           </p>
-          <p className="font-editorial italic text-[13px] text-[#6E655B] mt-3.5">
+          <p className="font-editorial text-[13px] text-[#6E655B] mt-3.5">
             {project.scope}
           </p>
         </div>
@@ -338,7 +338,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
           <button
             type="button"
             onClick={() => onNavigate('portfolio')}
-            className="inline-flex items-center gap-2 font-editorial italic text-[14.5px] text-[#6E655B] hover:text-[#161412] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 font-editorial text-[14.5px] text-[#6E655B] hover:text-[#161412] transition-colors cursor-pointer"
           >
             <ArrowLeft className="w-3.5 h-3.5 stroke-[1.3]" />
             <span>Back to Projects</span>
@@ -544,11 +544,11 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                 onClick={() => onSelectProject(prevProject)}
                 className="group text-left cursor-pointer space-y-1.5"
               >
-                <span className="inline-flex items-center gap-2 font-editorial italic text-[13px] text-[#6E655B]">
+                <span className="inline-flex items-center gap-2 font-editorial text-[13px] text-[#6E655B]">
                   <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-1" />
                   Previous Project
                 </span>
-                <p className="font-display-serif text-[28px] sm:text-[34px] group-hover:italic transition-all">
+                <p className="font-display-serif text-[28px] sm:text-[34px] transition-all">
                   {prevProject.title}
                 </p>
               </button>
@@ -559,7 +559,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
             <button
               type="button"
               onClick={() => onNavigate('portfolio')}
-              className="editorial-link font-editorial italic text-[14px] cursor-pointer"
+              className="editorial-link font-editorial text-[14px] cursor-pointer"
             >
               All Projects
             </button>
@@ -572,11 +572,11 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                 onClick={() => onSelectProject(nextProject)}
                 className="group md:text-right cursor-pointer space-y-1.5"
               >
-                <span className="inline-flex items-center gap-2 font-editorial italic text-[13px] text-[#6E655B]">
+                <span className="inline-flex items-center gap-2 font-editorial text-[13px] text-[#6E655B]">
                   Next Project
                   <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                 </span>
-                <p className="font-display-serif text-[28px] sm:text-[34px] group-hover:italic transition-all">
+                <p className="font-display-serif text-[28px] sm:text-[34px] transition-all">
                   {nextProject.title}
                 </p>
               </button>
@@ -602,7 +602,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
               <p className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#C5AF90]">
                 {project.title}
               </p>
-              <p className="font-editorial italic text-[16px] sm:text-[18px]">
+              <p className="font-editorial text-[16px] sm:text-[18px]">
                 {project.subtitle}
               </p>
             </div>

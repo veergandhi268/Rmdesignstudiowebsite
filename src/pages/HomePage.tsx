@@ -52,7 +52,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             </span>
             <p className="font-display-serif text-[30px] sm:text-[44px] leading-[1.1] tracking-[-0.015em]">
               Bespoke residential interiors and modern commercial spaces,{' '}
-              <span className="italic font-normal text-[#6E655B]">
+              <span className="font-normal text-[#6E655B]">
                 designed from concept through turnkey execution.
               </span>
             </p>
@@ -91,10 +91,10 @@ export const HomePage: React.FC<HomePageProps> = ({
                   {item.title}
                 </h2>
               </div>
-              <p className="font-editorial italic text-[17px] sm:text-[21px] leading-snug text-[#FAF7F2] mt-2 drop-shadow-[0_1px_10px_rgba(0,0,0,0.45)]">
+              <p className="font-editorial text-[17px] sm:text-[21px] leading-snug text-[#FAF7F2] mt-2 drop-shadow-[0_1px_10px_rgba(0,0,0,0.45)]">
                 {item.subtitle}
               </p>
-              <span className="font-editorial italic text-[14px] sm:text-[15px] tracking-[0.02em] text-[#FAF7F2]/95 border-b border-[#FAF7F2]/80 pb-0.5 mt-4 group-hover:text-white group-hover:border-white transition-colors">
+              <span className="font-editorial text-[14px] sm:text-[15px] tracking-[0.02em] text-[#FAF7F2]/95 border-b border-[#FAF7F2]/80 pb-0.5 mt-4 group-hover:text-white group-hover:border-white transition-colors">
                 Discover More
               </span>
             </div>

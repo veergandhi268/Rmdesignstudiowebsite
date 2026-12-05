@@ -179,7 +179,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 </span>
                 <h2 className="font-display-serif text-[36px] sm:text-[48px] leading-[1.05] mt-3">
                   From Spatial Concept to{' '}
-                  <span className="italic font-normal text-[#6E655B]">Execution</span>
+                  <span className="font-normal text-[#6E655B]">Execution</span>
                 </h2>
               </div>
 

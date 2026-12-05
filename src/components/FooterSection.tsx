@@ -289,7 +289,7 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
           Back to Top ↑
         </button>
 
-        <span className="italic text-[13px] sm:text-[13.5px] text-[#FAF7F2]/85">
+        <span className="text-[13px] sm:text-[13.5px] text-[#FAF7F2]/85">
           RM Design Studio {new Date().getFullYear()} © All Rights Reserved
         </span>
 
@@ -299,7 +299,7 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
           rel="noopener noreferrer"
           className="group inline-flex items-center gap-2.5 text-[#FAF7F2]/85 hover:text-[#FAF7F2] transition-colors"
         >
-          <span className="italic text-[13px] sm:text-[13.5px]">Designed by Sneha Enterprises</span>
+          <span className="text-[13px] sm:text-[13.5px]">Designed by Sneha Enterprises</span>
           <img
             src="/images/sneha-enterprises-logo.png"
             alt="Sneha Enterprises"

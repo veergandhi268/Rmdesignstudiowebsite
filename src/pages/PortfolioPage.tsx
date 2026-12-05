@@ -101,35 +101,35 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
           <button
             type="button"
             onClick={() => selectAndScroll('ALL')}
-            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:italic hover:text-[#EAE3D7] transition-all cursor-pointer"
+            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:text-[#EAE3D7] transition-all cursor-pointer"
           >
             All Projects
           </button>
           <button
             type="button"
             onClick={() => selectAndScroll('RESIDENTIAL')}
-            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:italic hover:text-[#EAE3D7] transition-all cursor-pointer"
+            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:text-[#EAE3D7] transition-all cursor-pointer"
           >
             Residential
           </button>
           <button
             type="button"
             onClick={() => selectAndScroll('COMMERCIAL')}
-            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:italic hover:text-[#EAE3D7] transition-all cursor-pointer"
+            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:text-[#EAE3D7] transition-all cursor-pointer"
           >
             Commercial
           </button>
           <button
             type="button"
             onClick={() => onNavigate('about')}
-            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:italic hover:text-[#EAE3D7] transition-all cursor-pointer"
+            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:text-[#EAE3D7] transition-all cursor-pointer"
           >
             Studio Philosophy
           </button>
           <button
             type="button"
             onClick={() => onNavigate('contact')}
-            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:italic hover:text-[#EAE3D7] transition-all cursor-pointer"
+            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:text-[#EAE3D7] transition-all cursor-pointer"
           >
             Book a Consultation
           </button>
@@ -142,7 +142,7 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
         className="border-b border-[#161412]/12 py-4 sm:py-5"
       >
         <div className="mx-auto max-w-[1600px] px-4 sm:px-8 lg:px-10 flex items-center justify-center sm:justify-between gap-4">
-          <span className="hidden sm:inline font-editorial italic text-[14.5px] text-[#6E655B]">
+          <span className="hidden sm:inline font-editorial text-[14.5px] text-[#6E655B]">
             Interior Design Archive
           </span>
 
@@ -228,7 +228,7 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
                         {project.title}
                       </h3>
                       <span
-                        className={`font-editorial italic text-[14.5px] tracking-[0.02em] border-b pb-0.5 mt-2.5 inline-block transition-colors ${
+                        className={`font-editorial text-[14.5px] tracking-[0.02em] border-b pb-0.5 mt-2.5 inline-block transition-colors ${
                           isCommercial
                             ? 'text-[#FAF7F2]/85 border-[#FAF7F2]/65 group-hover:text-white group-hover:border-white'
                             : 'text-[#161412]/85 border-[#161412]/65 group-hover:text-[#161412] group-hover:border-[#161412]'
@@ -283,7 +283,7 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="inline-flex items-center gap-2 bg-[#0D0C0B] text-[#FAF7F2] px-5 py-2.5 font-editorial italic text-[13.5px] tracking-[0.03em] hover:bg-[#2A2622] transition-colors cursor-pointer"
+          className="inline-flex items-center gap-2 bg-[#0D0C0B] text-[#FAF7F2] px-5 py-2.5 font-editorial text-[13.5px] tracking-[0.03em] hover:bg-[#2A2622] transition-colors cursor-pointer"
         >
           <span>Back to Top</span>
           <ArrowUp className="w-3.5 h-3.5 stroke-[1.4]" />
