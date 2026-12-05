@@ -121,7 +121,7 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
         const sectionProjects = PROJECTS.filter(
           (project) => project.category === section.key
         );
-        const isCommercial = section.key === 'COMMERCIAL';
+        const isCommercial = section.key === 'RESIDENTIAL';
 
         return (
           <section
