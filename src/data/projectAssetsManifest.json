@@ -294,46 +294,16 @@
     "siteProcess": [],
     "videos": [
       {
-        "src": "/projects/three-solutions/videos/client-testimonial.mp4",
+        "src": "/projects/three-solutions/videos/client-testimonial.m4v",
         "label": "Client Testimonial",
         "poster": "/projects/three-solutions/videos/client-testimonial-thumb.jpg",
         "orientation": "portrait"
       },
       {
-        "src": "/projects/three-solutions/videos/full-office.mp4",
-        "label": "Full Office Walkthrough",
-        "poster": "/projects/three-solutions/videos/full-office-thumb.jpg",
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/three-solutions/videos/reception-workstations.mp4",
-        "label": "Reception & Workstations",
-        "poster": "/projects/three-solutions/videos/reception-workstations-thumb.jpg",
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/three-solutions/videos/boss-cabin.mp4",
-        "label": "Principal Cabin",
-        "poster": "/projects/three-solutions/videos/boss-cabin-thumb.jpg",
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/three-solutions/videos/cabin.mp4",
-        "label": "Executive Cabin",
-        "poster": "/projects/three-solutions/videos/cabin-thumb.jpg",
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/three-solutions/videos/office-walkthrough.mp4",
-        "label": "Horizontal Spatial Tour",
+        "src": "/projects/three-solutions/videos/office-walkthrough.m4v",
+        "label": "Walkthrough",
         "poster": "/projects/three-solutions/videos/office-walkthrough-thumb.jpg",
         "orientation": "landscape"
-      },
-      {
-        "src": "/projects/three-solutions/videos/initial-video.mp4",
-        "label": "Site Handover Preview",
-        "poster": "/projects/three-solutions/videos/initial-video-thumb.jpg",
-        "orientation": "portrait"
       }
     ],
     "documents": []
@@ -936,45 +906,9 @@
     "videos": [
       {
         "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-img_5107.m4v",
-        "label": "Residence Walkthrough Film",
+        "label": "Walkthrough",
         "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-img_5107-poster.jpg",
         "orientation": "portrait"
-      },
-      {
-        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9375.m4v",
-        "label": "Wardrobe Joinery Detail",
-        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9375-poster.jpg",
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9376.m4v",
-        "label": "Custom Wardrobe Panelling",
-        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9376-poster.jpg",
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9377.m4v",
-        "label": "Bedroom Closet Finish",
-        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9377-poster.jpg",
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9378.m4v",
-        "label": "Master Suite Headboard",
-        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9378-poster.jpg",
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9379.m4v",
-        "label": "Bed & Botanical Blind Detail",
-        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9379-poster.jpg",
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9380.m4v",
-        "label": "Bedroom Ceiling & Lighting",
-        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9380-poster.jpg",
-        "orientation": "landscape"
       }
     ],
     "documents": [],

@@ -338,60 +338,42 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
               </div>
 
               {testimonialVideos.map((vid) => (
-                <div
-                  key={vid.src}
-                  className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center"
-                >
-                  <div className="md:col-span-5 flex justify-center md:justify-start">
-                    <div className="relative w-full max-w-[320px] aspect-[9/16] bg-[#151311] overflow-hidden">
-                      {activeVideoSrc === vid.src ? (
-                        <video
-                          ref={activeVideoRef}
-                          src={vid.src}
-                          poster={vid.poster}
-                          controls
-                          autoPlay
-                          playsInline
-                          preload="auto"
-                          className="w-full h-full object-cover"
-                        />
-                      ) : (
-                        <button
-                          type="button"
-                          onClick={() => setActiveVideoSrc(vid.src)}
-                          aria-label={`Play ${vid.label}`}
-                          className="group relative w-full h-full cursor-pointer text-left"
-                        >
-                          {vid.poster && (
-                            <img
-                              src={vid.poster}
-                              alt={vid.label}
-                              loading="lazy"
-                              decoding="async"
-                              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-                            />
-                          )}
-                          <div className="absolute inset-0 bg-[#12100E]/25 group-hover:bg-[#12100E]/35 transition-colors flex items-center justify-center">
-                            <span className="w-14 h-14 rounded-full bg-[#FAF7F2]/92 text-[#161412] flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-105">
-                              <Play className="w-5 h-5 fill-current ml-0.5" />
-                            </span>
-                          </div>
-                        </button>
-                      )}
-                    </div>
-                  </div>
-                  <div className="md:col-span-7 space-y-4">
-                    <span className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.04em] text-[#8E7961]">
-                      IN THE CLIENT&apos;S WORDS
-                    </span>
-                    <h3 className="font-display-serif text-[28px] sm:text-[34px] leading-tight">
-                      {vid.label}
-                    </h3>
-                    <p className="font-editorial text-[16px] leading-[1.68] text-[#161412]/80 max-w-xl">
-                      Hear directly from the leadership team at {project.title} on collaborating
-                      with Ar. Risha Mehta from concept visualization through completed workplace
-                      handover.
-                    </p>
+                <div key={vid.src} className="flex justify-center">
+                  <div className="relative w-full max-w-[380px] aspect-[9/16] bg-[#151311] overflow-hidden">
+                    {activeVideoSrc === vid.src ? (
+                      <video
+                        ref={activeVideoRef}
+                        src={vid.src}
+                        poster={vid.poster}
+                        controls
+                        autoPlay
+                        playsInline
+                        preload="auto"
+                        className="w-full h-full object-cover"
+                      />
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => setActiveVideoSrc(vid.src)}
+                        aria-label={`Play ${vid.label}`}
+                        className="group relative w-full h-full cursor-pointer text-left"
+                      >
+                        {vid.poster && (
+                          <img
+                            src={vid.poster}
+                            alt={vid.label}
+                            loading="lazy"
+                            decoding="async"
+                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                          />
+                        )}
+                        <div className="absolute inset-0 bg-[#12100E]/25 group-hover:bg-[#12100E]/35 transition-colors flex items-center justify-center">
+                          <span className="w-14 h-14 rounded-full bg-[#FAF7F2]/92 text-[#161412] flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-105">
+                            <Play className="w-5 h-5 fill-current ml-0.5" />
+                          </span>
+                        </div>
+                      </button>
+                    )}
                   </div>
                 </div>
               ))}
