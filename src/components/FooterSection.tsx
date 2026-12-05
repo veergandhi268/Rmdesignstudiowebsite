@@ -1,6 +1,5 @@
-import React, { useState } from 'react';
-import { Minus, Plus } from 'lucide-react';
-import { PROJECTS, STUDIO_CONTACT } from '../data/studioData';
+import React from 'react';
+import { STUDIO_CONTACT } from '../data/studioData';
 import type { PageRoute, ProjectItem } from '../types';
 
 interface FooterSectionProps {
@@ -9,19 +8,11 @@ interface FooterSectionProps {
   onSelectProject: (project: ProjectItem) => void;
 }
 
-type FooterGroupKey = 'NAVIGATION' | 'PROJECTS' | 'CONTACT DETAILS';
-
 export const FooterSection: React.FC<FooterSectionProps> = ({
   activePage,
   onNavigate,
-  onSelectProject,
 }) => {
   const isHome = activePage === 'home';
-  const [openMobileGroup, setOpenMobileGroup] = useState<FooterGroupKey | null>(null);
-
-  const toggleGroup = (group: FooterGroupKey) => {
-    setOpenMobileGroup((prev) => (prev === group ? null : group));
-  };
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -40,128 +31,8 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
             </p>
           </div>
 
-          {/* Mobile Accordion Columns matching Kelly Wearstler (+ / -) */}
-          <div className="sm:hidden border-t border-b border-[#FAF7F2]/16 divide-y divide-[#FAF7F2]/16">
-            <div>
-              <button
-                type="button"
-                onClick={() => toggleGroup('NAVIGATION')}
-                className="w-full py-4 flex items-center justify-between text-left cursor-pointer"
-                aria-expanded={openMobileGroup === 'NAVIGATION'}
-              >
-                <span className="kelly-wordmark-left uppercase text-[12.5px] tracking-[0.04em] text-[#FAF7F2]">
-                  NAVIGATION
-                </span>
-                {openMobileGroup === 'NAVIGATION' ? (
-                  <Minus className="w-4 h-4 text-[#FAF7F2]/75" />
-                ) : (
-                  <Plus className="w-4 h-4 text-[#FAF7F2]/75" />
-                )}
-              </button>
-              {openMobileGroup === 'NAVIGATION' && (
-                <ul className="pb-5 space-y-3 font-editorial text-[15.5px] text-[#FAF7F2]/85">
-                  <li>
-                    <button type="button" onClick={() => onNavigate('home')} className="hover:text-[#FAF7F2]">
-                      Home
-                    </button>
-                  </li>
-                  <li>
-                    <button type="button" onClick={() => onNavigate('about')} className="hover:text-[#FAF7F2]">
-                      About Us
-                    </button>
-                  </li>
-                  <li>
-                    <button type="button" onClick={() => onNavigate('contact')} className="hover:text-[#FAF7F2]">
-                      Contact Us
-                    </button>
-                  </li>
-                </ul>
-              )}
-            </div>
-
-            <div>
-              <button
-                type="button"
-                onClick={() => toggleGroup('PROJECTS')}
-                className="w-full py-4 flex items-center justify-between text-left cursor-pointer"
-                aria-expanded={openMobileGroup === 'PROJECTS'}
-              >
-                <span className="kelly-wordmark-left uppercase text-[12.5px] tracking-[0.04em] text-[#FAF7F2]">
-                  PROJECTS
-                </span>
-                {openMobileGroup === 'PROJECTS' ? (
-                  <Minus className="w-4 h-4 text-[#FAF7F2]/75" />
-                ) : (
-                  <Plus className="w-4 h-4 text-[#FAF7F2]/75" />
-                )}
-              </button>
-              {openMobileGroup === 'PROJECTS' && (
-                <ul className="pb-5 space-y-3 font-editorial text-[15.5px] text-[#FAF7F2]/85">
-                  {PROJECTS.map((proj) => (
-                    <li key={proj.id}>
-                      <button
-                        type="button"
-                        onClick={() => onSelectProject(proj)}
-                        className="hover:text-[#FAF7F2] text-left"
-                      >
-                        {proj.title}
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-
-            <div>
-              <button
-                type="button"
-                onClick={() => toggleGroup('CONTACT DETAILS')}
-                className="w-full py-4 flex items-center justify-between text-left cursor-pointer"
-                aria-expanded={openMobileGroup === 'CONTACT DETAILS'}
-              >
-                <span className="kelly-wordmark-left uppercase text-[12.5px] tracking-[0.04em] text-[#FAF7F2]">
-                  CONTACT DETAILS
-                </span>
-                {openMobileGroup === 'CONTACT DETAILS' ? (
-                  <Minus className="w-4 h-4 text-[#FAF7F2]/75" />
-                ) : (
-                  <Plus className="w-4 h-4 text-[#FAF7F2]/75" />
-                )}
-              </button>
-              {openMobileGroup === 'CONTACT DETAILS' && (
-                <ul className="pb-5 space-y-3 font-editorial text-[15.5px] leading-[1.6] text-[#FAF7F2]/85">
-                  <li>
-                    <a href={STUDIO_CONTACT.phoneHref} className="hover:text-[#FAF7F2]">
-                      {STUDIO_CONTACT.phone}
-                    </a>
-                  </li>
-                  <li>
-                    <a href={STUDIO_CONTACT.emailHref} className="hover:text-[#FAF7F2] break-all">
-                      {STUDIO_CONTACT.email}
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href={STUDIO_CONTACT.googleMapsUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="block text-[#FAF7F2]/75 hover:text-[#FAF7F2]"
-                    >
-                      {STUDIO_CONTACT.addressLines.map((line, i) => (
-                        <React.Fragment key={line}>
-                          {line}
-                          {i < STUDIO_CONTACT.addressLines.length - 1 && <br />}
-                        </React.Fragment>
-                      ))}
-                    </a>
-                  </li>
-                </ul>
-              )}
-            </div>
-          </div>
-
-          {/* Tablet / Desktop 3-Column Layout */}
-          <div className="hidden sm:grid lg:col-span-7 sm:grid-cols-3 gap-10 lg:pl-12">
+          {/* Direct 2-Column Layout across Mobile & Desktop (No Mobile Dropdowns) */}
+          <div className="grid lg:col-span-7 grid-cols-1 sm:grid-cols-2 gap-10 lg:pl-16">
             <div className="space-y-4">
               <p className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#FAF7F2]">
                 NAVIGATION
@@ -188,31 +59,21 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
                 <li>
                   <button
                     type="button"
+                    onClick={() => onNavigate('portfolio')}
+                    className="editorial-link hover:text-[#FAF7F2] cursor-pointer"
+                  >
+                    Projects
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
                     onClick={() => onNavigate('contact')}
                     className="editorial-link hover:text-[#FAF7F2] cursor-pointer"
                   >
                     Contact Us
                   </button>
                 </li>
-              </ul>
-            </div>
-
-            <div className="space-y-4">
-              <p className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#FAF7F2]">
-                PROJECTS
-              </p>
-              <ul className="space-y-3 font-editorial text-[15.5px] leading-[1.55] text-[#FAF7F2]/85">
-                {PROJECTS.map((proj) => (
-                  <li key={proj.id}>
-                    <button
-                      type="button"
-                      onClick={() => onSelectProject(proj)}
-                      className="editorial-link hover:text-[#FAF7F2] cursor-pointer text-left"
-                    >
-                      {proj.title}
-                    </button>
-                  </li>
-                ))}
               </ul>
             </div>
 

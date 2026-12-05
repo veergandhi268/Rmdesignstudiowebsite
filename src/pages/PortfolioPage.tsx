@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowRight, ArrowUp } from 'lucide-react';
+import { ArrowUp } from 'lucide-react';
 import { PROJECTS } from '../data/studioData';
 import type { PageRoute, ProjectItem } from '../types';
 
@@ -32,7 +32,6 @@ const CATEGORY_SECTIONS: Array<{
 export const PortfolioPage: React.FC<PortfolioPageProps> = ({
   initialCategory = 'ALL',
   scrollToArchiveOnMount = false,
-  onNavigate,
   onSelectProject,
 }) => {
   const [activeCategory, setActiveCategory] = useState<'ALL' | ProjectItem['category']>(
@@ -141,19 +140,12 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
               }`}
             >
               <h2
-                className={`kelly-wordmark uppercase text-[24px] sm:text-[30px] lg:text-[34px] leading-none tracking-[0.02em] ${
+                className={`kelly-wordmark uppercase text-[32px] sm:text-[48px] lg:text-[62px] leading-none tracking-[0.06em] ${
                   isCommercial ? 'text-[#FAF7F2]' : 'text-[#161412]'
                 }`}
               >
                 {section.title}
               </h2>
-              <p
-                className={`font-editorial text-[15px] sm:text-[18px] leading-[1.48] max-w-[540px] mx-auto mt-3.5 ${
-                  isCommercial ? 'text-[#FAF7F2]/80' : 'text-[#161412]/85'
-                }`}
-              >
-                {section.statement}
-              </p>
             </div>
 
             {/* Even Full-Row Project Strips (Left Title/Link + Side-by-Side Diptych) */}
@@ -241,29 +233,6 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
         </button>
       </div>
       </div>
-
-      {/* Studio Consultation Invitation */}
-      <section className="bg-[#EAE3D7] text-[#161412] py-16 sm:py-20 border-t border-[#161412]/12">
-        <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <div>
-            <p className="kelly-wordmark-left text-[12px] sm:text-[12.5px] tracking-[0.06em] uppercase text-[#6E655B]">
-              INQUIRIES &amp; CONSULTATIONS
-            </p>
-            <p className="font-display-serif text-[28px] sm:text-[34px] mt-1.5">
-              Have an interior project in mind?
-            </p>
-          </div>
-
-          <button
-            type="button"
-            onClick={() => onNavigate('contact')}
-            className="group inline-flex items-center gap-3 font-editorial text-[15px] sm:text-[16px] tracking-[0.015em] cursor-pointer"
-          >
-            <span className="editorial-link pb-0.5">Contact Us</span>
-            <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] transition-transform group-hover:translate-x-1" />
-          </button>
-        </div>
-      </section>
     </div>
   );
 };
