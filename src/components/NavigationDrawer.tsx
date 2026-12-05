@@ -109,11 +109,6 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
           </div>
         </div>
       </div>
-
-      <div className="mx-auto w-full max-w-[1600px] pt-8 flex flex-wrap items-center justify-between gap-4 font-editorial text-[14px] text-[#6E655B]">
-        <span>RM Design Studio — Ar. Risha Mehta</span>
-        <span>Interior Architecture</span>
-      </div>
     </div>
   );
 };
