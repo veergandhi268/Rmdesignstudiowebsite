@@ -4,7 +4,6 @@ import {
   ArrowRight,
   ChevronLeft,
   ChevronRight,
-  FileText,
   Play,
   X,
 } from 'lucide-react';
@@ -184,9 +183,6 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
       ? project.heroImage
       : project.gallery[1]?.image ?? project.heroImage;
 
-  const typeLabel =
-    project.category.charAt(0) + project.category.slice(1).toLowerCase();
-
   return (
     <div className="bg-[#F5F1EB] text-[#161412]">
       {/* 1. Edge-to-Edge Full-Bleed Architectural Hero Photograph (Kelly Project Monograph Style) */}
@@ -207,7 +203,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
 
       {/* 2. Kelly-Style Monograph Info Strip & Right-Offset Editorial Narrative */}
       <section className="py-12 sm:py-16 border-b border-[#161412]/12">
-        <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
+        <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 space-y-12 sm:space-y-16">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             {/* Left Column: Bold Extended Project Title */}
             <div className="lg:col-span-4">
@@ -216,8 +212,8 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
               </h1>
             </div>
 
-            {/* Right Column: Horizontal Metadata Columns + Editorial Opening Summary */}
-            <div className="lg:col-span-8 space-y-14 sm:space-y-18">
+            {/* Right Column: Horizontal Metadata Columns */}
+            <div className="lg:col-span-8">
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8">
                 <div>
                   <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
@@ -230,10 +226,19 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
 
                 <div>
                   <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
-                    TYPE
+                    AREA
                   </span>
                   <p className="font-editorial text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
-                    {typeLabel}
+                    {project.area}
+                  </p>
+                </div>
+
+                <div>
+                  <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
+                    TIMELINE
+                  </span>
+                  <p className="font-editorial text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
+                    {project.timeline}
                   </p>
                 </div>
 
@@ -245,38 +250,22 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                     {project.year}
                   </p>
                 </div>
-
-                <div>
-                  <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
-                    PALETTE
-                  </span>
-                  <p className="font-editorial text-[14.5px] sm:text-[15px] text-[#161412]/80 mt-1 line-clamp-2">
-                    {project.materialFocus}
-                  </p>
-                </div>
               </div>
+            </div>
+          </div>
 
-              <div className="max-w-[740px] space-y-6">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-start">
+            <div className="lg:col-span-4">
+              <h2 className="kelly-wordmark-left uppercase text-[14px] sm:text-[15px] tracking-[0.04em] text-[#161412]">
+                ABOUT THE PROJECT
+              </h2>
+            </div>
+
+            <div className="lg:col-span-8">
+              <div className="max-w-[740px]">
                 <p className="font-editorial text-[19px] sm:text-[23px] leading-[1.48] text-[#161412]">
                   {project.summary}
                 </p>
-
-                {assets.documents.length > 0 && (
-                  <div className="pt-2">
-                    {assets.documents.map((doc) => (
-                      <a
-                        key={doc.src}
-                        href={doc.src}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-3 px-6 py-3 border border-[#161412]/25 hover:border-[#161412] hover:bg-[#161412] hover:text-[#FAF7F2] transition-colors font-editorial text-[13px]"
-                      >
-                        <FileText className="w-3.5 h-3.5 stroke-[1.3]" />
-                        <span>Open {doc.label} (PDF)</span>
-                      </a>
-                    ))}
-                  </div>
-                )}
               </div>
             </div>
           </div>

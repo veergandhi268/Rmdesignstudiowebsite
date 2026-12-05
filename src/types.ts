@@ -42,6 +42,8 @@ export interface ProjectItem {
   subtitle: string;
   category: 'RESIDENTIAL' | 'COMMERCIAL';
   location: string;
+  area: string;
+  timeline: string;
   year: string;
   scope: string;
   materialFocus: string;
