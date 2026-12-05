@@ -184,8 +184,8 @@ export const AboutPage: React.FC<AboutPageProps> = () => {
 
               <div className="aspect-[4/3] border border-[#161412]/14 overflow-hidden">
                 <img
-                  src="/projects/deval-ben-office/sitePhotos/kcp-4797.jpg"
-                  alt="RM Design Studio executed interior architecture"
+                  src="/images/about-workflow.jpg"
+                  alt="RM Design Studio architectural interior craft"
                   loading="lazy"
                   decoding="async"
                   className="w-full h-full object-cover"
@@ -193,25 +193,38 @@ export const AboutPage: React.FC<AboutPageProps> = () => {
               </div>
             </div>
 
-            <div className="lg:col-span-7 divide-y divide-[#161412]/14 border-t border-b border-[#161412]/14">
-              {DESIGN_PROCESS.map((stage) => (
-                <div
-                  key={stage.step}
-                  className="py-8 sm:py-10 grid grid-cols-1 sm:grid-cols-12 gap-4"
-                >
-                  <span className="sm:col-span-2 kelly-wordmark-left text-[13px] sm:text-[14px] tracking-[0.08em] text-[#8E7961]">
-                    {stage.step}
-                  </span>
-                  <div className="sm:col-span-10 space-y-2.5">
-                    <h3 className="font-display-serif text-[26px] leading-snug text-[#161412]">
+            <div className="lg:col-span-7 relative pl-10 sm:pl-14">
+              {/* Continuous curved timeline SVG flowing from stage 1 to stage 4 */}
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 40 400"
+                preserveAspectRatio="none"
+                className="pointer-events-none absolute left-1 sm:left-2 top-6 bottom-6 w-7 h-[calc(100%-3rem)] text-[#8E7961]/55"
+              >
+                <path
+                  d="M 20 8 C 34 55, 6 95, 20 138 C 34 180, 6 220, 20 264 C 34 308, 6 350, 20 392"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.4"
+                />
+              </svg>
+
+              <div className="space-y-10 sm:space-y-12">
+                {DESIGN_PROCESS.map((stage) => (
+                  <div key={stage.step} className="relative space-y-2">
+                    <span
+                      aria-hidden="true"
+                      className="absolute -left-[30px] sm:-left-[42px] top-2.5 w-2.5 h-2.5 rounded-full bg-[#161412] ring-4 ring-[#EAE3D7]"
+                    />
+                    <h3 className="font-display-serif text-[25px] sm:text-[27px] leading-snug text-[#161412]">
                       {stage.title}
                     </h3>
                     <p className="font-editorial text-[15px] sm:text-[15.5px] leading-[1.72] text-[#6E655B] max-w-xl">
                       {stage.description}
                     </p>
                   </div>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
         </div>
