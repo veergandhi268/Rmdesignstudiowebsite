@@ -216,7 +216,6 @@ export function App() {
           <ContactPage
             isMuted={isMuted}
             isHeroPlaying={isHeroPlaying}
-            onNavigate={handleNavigate}
           />
         )}
       </main>
