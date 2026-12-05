@@ -47,14 +47,11 @@ export const HomePage: React.FC<HomePageProps> = ({
       <section className="bg-[#F5F1EB] text-[#161412] py-16 sm:py-28">
         <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
           <div className="max-w-4xl space-y-5">
-            <span className="kelly-wordmark-left text-[13px] sm:text-[15px] tracking-[0.05em] uppercase text-[#6E655B] block">
+            <span className="kelly-wordmark-left text-[11px] sm:text-[14px] tracking-[0.05em] uppercase text-[#6E655B] block max-w-[85%] sm:max-w-none leading-[1.4]">
               RM DESIGN STUDIO · BY AR. RISHA MEHTA
             </span>
-            <p className="font-display-serif text-[30px] sm:text-[44px] leading-[1.1] tracking-[-0.015em]">
-              Bespoke residential interiors and modern commercial spaces,{' '}
-              <span className="font-normal text-[#6E655B]">
-                designed from concept through turnkey execution.
-              </span>
+            <p className="font-display-serif text-[26px] sm:text-[42px] leading-[1.15] tracking-[-0.015em]">
+              Bespoke residential interiors and modern commercial spaces.
             </p>
           </div>
         </div>

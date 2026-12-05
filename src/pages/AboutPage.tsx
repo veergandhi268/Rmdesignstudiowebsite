@@ -107,8 +107,8 @@ export const AboutPage: React.FC<AboutPageProps> = () => {
           <div className="max-w-2xl">
             <div className="flex items-center gap-3 mb-3 sm:mb-4">
               <span className="inline-block w-7 h-px bg-[#FAF7F2]/65" />
-              <p className="kelly-wordmark-left text-[12px] sm:text-[13.5px] lg:text-[14.5px] tracking-[0.06em] uppercase text-[#FAF7F2]/90">
-                FOUNDER &amp; PRINCIPAL INTERIOR DESIGNER
+              <p className="kelly-wordmark-left text-[11px] sm:text-[13.5px] lg:text-[14.5px] tracking-[0.06em] uppercase text-[#FAF7F2]/90 max-w-[85%] sm:max-w-none">
+                FOUNDER &amp; PRINCIPAL ARCHITECT
               </p>
             </div>
             <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[38px] sm:text-[56px] lg:text-[72px] leading-[1.01] tracking-[-0.015em]">
