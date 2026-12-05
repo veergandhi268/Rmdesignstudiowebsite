@@ -283,15 +283,6 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
             />
           </div>
         </div>
-
-        <div className="mx-auto max-w-[540px] px-5 sm:px-8 pt-16 sm:pt-24 text-center">
-          <p className="font-editorial text-[15.5px] sm:text-[17px] leading-[1.55] text-[#161412]/88">
-            {project.architecturalNote}
-          </p>
-          <p className="font-editorial text-[13px] text-[#6E655B] mt-3.5">
-            {project.scope}
-          </p>
-        </div>
       </section>
 
       {/* 4. Second Full-Bleed Edge-to-Edge Showcase Photograph */}
@@ -323,15 +314,6 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
               </button>
             ))}
           </div>
-
-          <button
-            type="button"
-            onClick={() => onNavigate('portfolio')}
-            className="inline-flex items-center gap-2 font-editorial text-[14.5px] text-[#6E655B] hover:text-[#161412] transition-colors cursor-pointer"
-          >
-            <ArrowLeft className="w-3.5 h-3.5 stroke-[1.3]" />
-            <span>Back to Projects</span>
-          </button>
         </div>
       </section>
 
