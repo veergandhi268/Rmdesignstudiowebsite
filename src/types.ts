@@ -53,7 +53,13 @@ export interface ProjectItem {
   secondaryImage: string;
   heroImage: string;
   gallery: ProjectGalleryPlate[];
-  manifestKey: 'divya-jyoti' | 'three-solutions' | 'deval-ben-office';
+  manifestKey:
+    | 'divya-jyoti'
+    | 'three-solutions'
+    | 'deval-ben-office'
+    | 'ekta-terrace'
+    | 'hubtown-shikhar-lobby'
+    | 'nikunj-bhai-ahmedabad';
 }
 
 export interface InteriorCraftPlate {
