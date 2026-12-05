@@ -253,20 +253,6 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                     </a>
                   </div>
                 </div>
-
-                <div className="py-5 sm:py-6 space-y-2.5">
-                  <div>
-                    <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#161412]">
-                      CONSULTATION HOURS
-                    </span>
-                  </div>
-                  <p className="font-editorial text-[18px] sm:text-[19px] leading-[1.5] text-[#161412]">
-                    Monday – Saturday · 10:30 AM – 6:30 PM IST
-                  </p>
-                  <p className="font-editorial text-[15px] text-[#6E655B]">
-                    Private studio appointments upon request
-                  </p>
-                </div>
               </div>
             </div>
 

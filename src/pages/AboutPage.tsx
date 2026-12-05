@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowRight } from 'lucide-react';
 import { DESIGN_PROCESS } from '../data/studioData';
 import type { PageRoute } from '../types';
 
@@ -7,7 +6,7 @@ interface AboutPageProps {
   onNavigate: (page: PageRoute) => void;
 }
 
-export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
+export const AboutPage: React.FC<AboutPageProps> = () => {
   const heroSectionRef = useRef<HTMLElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [hasVideoStarted, setHasVideoStarted] = useState(false);
@@ -214,26 +213,6 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 </div>
               ))}
             </div>
-          </div>
-
-          <div className="mt-16 pt-10 border-t border-[#161412]/14 flex flex-wrap items-center justify-between gap-6">
-            <button
-              type="button"
-              onClick={() => onNavigate('portfolio')}
-              className="group inline-flex items-center gap-3 font-editorial text-[15px] sm:text-[16px] tracking-[0.015em] text-[#161412] cursor-pointer"
-            >
-              <span className="editorial-link pb-0.5">Explore Full Portfolio</span>
-              <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] group-hover:translate-x-1 transition-transform" />
-            </button>
-
-            <button
-              type="button"
-              onClick={() => onNavigate('contact')}
-              className="group inline-flex items-center gap-3 font-editorial text-[15px] sm:text-[16px] tracking-[0.015em] text-[#6E655B] hover:text-[#161412] cursor-pointer"
-            >
-              <span className="editorial-link pb-0.5">Contact the Studio</span>
-              <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] group-hover:translate-x-1 transition-transform" />
-            </button>
           </div>
         </div>
       </section>

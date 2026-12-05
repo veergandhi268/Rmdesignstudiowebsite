@@ -10,12 +10,6 @@ interface PortfolioPageProps {
   onSelectProject: (project: ProjectItem) => void;
 }
 
-const CATEGORIES: Array<'ALL' | ProjectItem['category']> = [
-  'ALL',
-  'RESIDENTIAL',
-  'COMMERCIAL',
-];
-
 const CATEGORY_SECTIONS: Array<{
   key: ProjectItem['category'];
   title: string;
@@ -119,54 +113,11 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
           >
             Commercial
           </button>
-          <button
-            type="button"
-            onClick={() => onNavigate('about')}
-            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:text-[#EAE3D7] transition-all cursor-pointer"
-          >
-            Studio Philosophy
-          </button>
-          <button
-            type="button"
-            onClick={() => onNavigate('contact')}
-            className="font-editorial text-[24px] sm:text-[34px] lg:text-[40px] leading-[1.28] text-[#FAF7F2] hover:text-[#EAE3D7] transition-all cursor-pointer"
-          >
-            Book a Consultation
-          </button>
         </nav>
       </section>
 
-      {/* Filter Strip matching the Editorial Projects Index */}
-      <div
-        id="projects-archive"
-        className="border-b border-[#161412]/12 py-4 sm:py-5"
-      >
-        <div className="mx-auto max-w-[1600px] px-4 sm:px-8 lg:px-10 flex items-center justify-center sm:justify-between gap-4">
-          <span className="hidden sm:inline font-editorial text-[14.5px] text-[#6E655B]">
-            Interior Design Archive
-          </span>
-
-          <div className="flex flex-wrap items-center justify-center gap-6 sm:gap-9">
-            {CATEGORIES.map((category) => (
-              <button
-                key={category}
-                type="button"
-                onClick={() => setActiveCategory(category)}
-                data-active={activeCategory === category}
-                className={`editorial-link font-editorial text-[15px] sm:text-[16px] tracking-[0.015em] cursor-pointer transition-colors ${
-                  activeCategory === category
-                    ? 'text-[#161412]'
-                    : 'text-[#6E655B] hover:text-[#161412]'
-                }`}
-              >
-                {category}
-              </button>
-            ))}
-          </div>
-        </div>
-      </div>
-
       {/* Residential (Warm Limestone) & Commercial (Obsidian Black) Sections */}
+      <div id="projects-archive">
       {visibleSections.map((section) => {
         const sectionProjects = PROJECTS.filter(
           (project) => project.category === section.key
@@ -288,6 +239,7 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
           <span>Back to Top</span>
           <ArrowUp className="w-3.5 h-3.5 stroke-[1.4]" />
         </button>
+      </div>
       </div>
 
       {/* Studio Consultation Invitation */}
