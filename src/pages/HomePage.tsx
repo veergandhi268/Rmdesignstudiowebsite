@@ -47,7 +47,7 @@ export const HomePage: React.FC<HomePageProps> = ({
       <section className="bg-[#F5F1EB] text-[#161412] py-16 sm:py-28">
         <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
           <div className="max-w-4xl space-y-5">
-            <span className="font-display-wide text-[13px] sm:text-[15px] tracking-[0.14em] uppercase text-[#6E655B] block">
+            <span className="kelly-wordmark-left text-[13px] sm:text-[15px] tracking-[0.05em] uppercase text-[#6E655B] block">
               RM DESIGN STUDIO · BY AR. RISHA MEHTA
             </span>
             <p className="font-display-serif text-[30px] sm:text-[44px] leading-[1.1] tracking-[-0.015em]">

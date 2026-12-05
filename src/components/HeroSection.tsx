@@ -159,7 +159,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           <div className="max-w-2xl animate-fade-up">
             <div className="flex items-center gap-3 mb-3 sm:mb-4">
               <span className="inline-block w-7 h-px bg-[#FAF7F2]/65" />
-              <p className="font-sans-ui text-[11.5px] sm:text-[13.5px] lg:text-[14.5px] tracking-[0.22em] uppercase text-[#FAF7F2]/90">
+              <p className="kelly-wordmark-left text-[12px] sm:text-[13.5px] lg:text-[14.5px] tracking-[0.06em] uppercase text-[#FAF7F2]/90">
                 INTERIOR DESIGN STUDIO · RESIDENTIAL &amp; COMMERCIAL
               </p>
             </div>

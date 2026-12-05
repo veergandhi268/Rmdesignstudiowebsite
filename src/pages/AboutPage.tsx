@@ -108,8 +108,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           <div className="max-w-2xl">
             <div className="flex items-center gap-3 mb-3 sm:mb-4">
               <span className="inline-block w-7 h-px bg-[#FAF7F2]/65" />
-              <p className="font-sans-ui text-[11.5px] sm:text-[13.5px] tracking-[0.14em] uppercase text-[#FAF7F2]/90">
-                FOUNDER &amp; PRINCIPAL ARCHITECT
+              <p className="kelly-wordmark-left text-[12px] sm:text-[13.5px] lg:text-[14.5px] tracking-[0.06em] uppercase text-[#FAF7F2]/90">
+                FOUNDER &amp; PRINCIPAL INTERIOR DESIGNER
               </p>
             </div>
             <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[38px] sm:text-[56px] lg:text-[72px] leading-[1.01] tracking-[-0.015em]">
@@ -174,7 +174,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 items-start">
             <div className="lg:col-span-5 space-y-8">
               <div>
-                <span className="font-display-wide text-[12.5px] sm:text-[13px] tracking-[0.08em] uppercase text-[#6E655B]">
+                <span className="kelly-wordmark-left text-[12.5px] sm:text-[13px] tracking-[0.04em] uppercase text-[#6E655B]">
                   01 / HOW WE WORK
                 </span>
                 <h2 className="font-display-serif text-[36px] sm:text-[48px] leading-[1.05] mt-3">
@@ -220,18 +220,18 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             <button
               type="button"
               onClick={() => onNavigate('portfolio')}
-              className="group inline-flex items-center gap-3 font-editorial text-[13px] tracking-[0.18em] uppercase text-[#161412] cursor-pointer"
+              className="group inline-flex items-center gap-3 font-editorial text-[15px] sm:text-[16px] tracking-[0.015em] text-[#161412] cursor-pointer"
             >
-              <span className="editorial-link pb-0.5">EXPLORE FULL PORTFOLIO</span>
+              <span className="editorial-link pb-0.5">Explore Full Portfolio</span>
               <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] group-hover:translate-x-1 transition-transform" />
             </button>
 
             <button
               type="button"
               onClick={() => onNavigate('contact')}
-              className="group inline-flex items-center gap-3 font-editorial text-[13px] tracking-[0.18em] uppercase text-[#6E655B] hover:text-[#161412] cursor-pointer"
+              className="group inline-flex items-center gap-3 font-editorial text-[15px] sm:text-[16px] tracking-[0.015em] text-[#6E655B] hover:text-[#161412] cursor-pointer"
             >
-              <span className="editorial-link pb-0.5">CONTACT THE STUDIO</span>
+              <span className="editorial-link pb-0.5">Contact the Studio</span>
               <ArrowRight className="w-3.5 h-3.5 stroke-[1.3] group-hover:translate-x-1 transition-transform" />
             </button>
           </div>
