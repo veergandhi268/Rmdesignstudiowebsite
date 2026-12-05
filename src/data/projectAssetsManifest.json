@@ -336,6 +336,30 @@
         "orientation": "portrait"
       },
       {
+        "src": "/projects/three-solutions/sitePhotos/12.jpg",
+        "label": "12",
+        "category": "Completed Site",
+        "width": 1600,
+        "height": 1068,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/13.jpg",
+        "label": "13",
+        "category": "Completed Site",
+        "width": 1600,
+        "height": 1068,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/three-solutions/sitePhotos/22.jpg",
+        "label": "22",
+        "category": "Completed Site",
+        "width": 1600,
+        "height": 1068,
+        "orientation": "landscape"
+      },
+      {
         "src": "/projects/three-solutions/sitePhotos/2.jpg",
         "label": "2",
         "category": "Completed Site",
@@ -416,22 +440,6 @@
         "orientation": "portrait"
       },
       {
-        "src": "/projects/three-solutions/sitePhotos/12.jpg",
-        "label": "12",
-        "category": "Completed Site",
-        "width": 1600,
-        "height": 1068,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/three-solutions/sitePhotos/13.jpg",
-        "label": "13",
-        "category": "Completed Site",
-        "width": 1600,
-        "height": 1068,
-        "orientation": "landscape"
-      },
-      {
         "src": "/projects/three-solutions/sitePhotos/14.jpg",
         "label": "14",
         "category": "Completed Site",
@@ -494,14 +502,6 @@
         "width": 1069,
         "height": 1600,
         "orientation": "portrait"
-      },
-      {
-        "src": "/projects/three-solutions/sitePhotos/22.jpg",
-        "label": "22",
-        "category": "Completed Site",
-        "width": 1600,
-        "height": 1068,
-        "orientation": "landscape"
       },
       {
         "src": "/projects/three-solutions/sitePhotos/23.jpg",
@@ -1199,415 +1199,55 @@
     "sitePhotos": [
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-foyer-dsc00908.jpg",
-        "label": "DSC00908",
-        "category": "Foyer",
+        "label": "Entrance Foyer \u00b7 DSC00908",
+        "category": "Entrance Foyer",
         "width": 4240,
         "height": 2832,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-foyer-dsc00918.jpg",
-        "label": "DSC00918",
-        "category": "Foyer",
+        "label": "Entrance Foyer \u00b7 DSC00918",
+        "category": "Entrance Foyer",
         "width": 4240,
         "height": 2832,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-foyer-dsc00924.jpg",
-        "label": "DSC00924",
-        "category": "Foyer",
+        "label": "Entrance Foyer \u00b7 DSC00924",
+        "category": "Entrance Foyer",
         "width": 4240,
         "height": 2832,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-foyer-dsc00928-hdr.jpg",
-        "label": "DSC00928 HDR",
-        "category": "Foyer",
+        "label": "Entrance Foyer \u00b7 HDR",
+        "category": "Entrance Foyer",
         "width": 3224,
         "height": 2145,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-foyer-dsc00938.jpg",
-        "label": "DSC00938",
-        "category": "Foyer",
+        "label": "Entrance Foyer \u00b7 DSC00938",
+        "category": "Entrance Foyer",
         "width": 3993,
         "height": 2667,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-foyer-dsc00953-hdr.jpg",
-        "label": "DSC00953 HDR",
-        "category": "Foyer",
+        "label": "Entrance Foyer \u00b7 HDR",
+        "category": "Entrance Foyer",
         "width": 2207,
         "height": 3317,
         "orientation": "portrait"
       },
       {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00019-hdr01-1-.jpg",
-        "label": "DSC00019 HDR01 (1)",
-        "category": "Dada Dadi",
-        "width": 3472,
-        "height": 2319,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00057-1-.jpg",
-        "label": "DSC00057 (1)",
-        "category": "Dada Dadi",
-        "width": 4240,
-        "height": 2832,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00057.jpg",
-        "label": "DSC00057",
-        "category": "Dada Dadi",
-        "width": 4240,
-        "height": 2832,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00070.jpg",
-        "label": "DSC00070",
-        "category": "Dada Dadi",
-        "width": 4184,
-        "height": 2795,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00080.jpg",
-        "label": "DSC00080",
-        "category": "Dada Dadi",
-        "width": 4051,
-        "height": 2706,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00088.jpg",
-        "label": "DSC00088",
-        "category": "Dada Dadi",
-        "width": 4184,
-        "height": 2795,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00089-hdr.jpg",
-        "label": "DSC00089 HDR",
-        "category": "Dada Dadi",
-        "width": 4003,
-        "height": 2674,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00089.jpg",
-        "label": "DSC00089",
-        "category": "Dada Dadi",
-        "width": 4145,
-        "height": 2769,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00093.jpg",
-        "label": "DSC00093",
-        "category": "Dada Dadi",
-        "width": 2795,
-        "height": 4184,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00103.jpg",
-        "label": "DSC00103",
-        "category": "Dada Dadi",
-        "width": 4184,
-        "height": 2795,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00108.jpg",
-        "label": "DSC00108",
-        "category": "Dada Dadi",
-        "width": 4184,
-        "height": 2795,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00969.jpg",
-        "label": "DSC00969",
-        "category": "Provisional Bedroom",
-        "width": 4054,
-        "height": 2751,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00972.jpg",
-        "label": "DSC00972",
-        "category": "Provisional Bedroom",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00975.jpg",
-        "label": "DSC00975",
-        "category": "Provisional Bedroom",
-        "width": 2752,
-        "height": 4136,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00977.jpg",
-        "label": "DSC00977",
-        "category": "Provisional Bedroom",
-        "width": 2704,
-        "height": 4136,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00978.jpg",
-        "label": "DSC00978",
-        "category": "Provisional Bedroom",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00979.jpg",
-        "label": "DSC00979",
-        "category": "Provisional Bedroom",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00980.jpg",
-        "label": "DSC00980",
-        "category": "Provisional Bedroom",
-        "width": 2752,
-        "height": 4136,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00983.jpg",
-        "label": "DSC00983",
-        "category": "Provisional Bedroom",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00471.jpg",
-        "label": "DSC00471",
-        "category": "Mummy Papa Bedroom",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00472.jpg",
-        "label": "DSC00472",
-        "category": "Mummy Papa Bedroom",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00476.jpg",
-        "label": "DSC00476",
-        "category": "Mummy Papa Bedroom",
-        "width": 4039,
-        "height": 2695,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00483.jpg",
-        "label": "DSC00483",
-        "category": "Mummy Papa Bedroom",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00490.jpg",
-        "label": "DSC00490",
-        "category": "Mummy Papa Bedroom",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00500.jpg",
-        "label": "DSC00500",
-        "category": "Mummy Papa Bedroom",
-        "width": 3628,
-        "height": 2414,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00509.jpg",
-        "label": "DSC00509",
-        "category": "Mummy Papa Bedroom",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00516-hdr.jpg",
-        "label": "DSC00516 HDR",
-        "category": "Mummy Papa Bedroom",
-        "width": 3628,
-        "height": 2414,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00531.jpg",
-        "label": "DSC00531",
-        "category": "Mummy Papa Bedroom",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00167.jpg",
-        "label": "DSC00167",
-        "category": "Mandir",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00202.jpg",
-        "label": "DSC00202",
-        "category": "Mandir",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00207.jpg",
-        "label": "DSC00207",
-        "category": "Mandir",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00211.jpg",
-        "label": "DSC00211",
-        "category": "Mandir",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00223.jpg",
-        "label": "DSC00223",
-        "category": "Mandir",
-        "width": 2752,
-        "height": 4136,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00243.jpg",
-        "label": "DSC00243",
-        "category": "Mandir",
-        "width": 4116,
-        "height": 2739,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00620.jpg",
-        "label": "DSC00620",
-        "category": "Kitchen",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00623.jpg",
-        "label": "DSC00623",
-        "category": "Kitchen",
-        "width": 4023,
-        "height": 2677,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00624.jpg",
-        "label": "DSC00624",
-        "category": "Kitchen",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00632.jpg",
-        "label": "DSC00632",
-        "category": "Kitchen",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00650.jpg",
-        "label": "DSC00650",
-        "category": "Kitchen",
-        "width": 4136,
-        "height": 2752,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00695-hdr.jpg",
-        "label": "DSC00695 HDR",
-        "category": "Kitchen",
-        "width": 3256,
-        "height": 2151,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00710.jpg",
-        "label": "DSC00710",
-        "category": "Kitchen",
-        "width": 3791,
-        "height": 2532,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00723.jpg",
-        "label": "DSC00723",
-        "category": "Kitchen",
-        "width": 3080,
-        "height": 2058,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00725.jpg",
-        "label": "DSC00725",
-        "category": "Kitchen",
-        "width": 4240,
-        "height": 2832,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00793.jpg",
-        "label": "DSC00793",
-        "category": "Kitchen",
-        "width": 4240,
-        "height": 2832,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00800.jpg",
-        "label": "DSC00800",
-        "category": "Kitchen",
-        "width": 4240,
-        "height": 2832,
-        "orientation": "landscape"
-      },
-      {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00013.jpg",
-        "label": "DSC00013",
+        "label": "Living Room \u00b7 DSC00013",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1615,7 +1255,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00014.jpg",
-        "label": "DSC00014",
+        "label": "Living Room \u00b7 DSC00014",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1623,7 +1263,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00593-hdr.jpg",
-        "label": "DSC00593 HDR",
+        "label": "Living Room \u00b7 HDR",
         "category": "Living Room",
         "width": 3678,
         "height": 2457,
@@ -1631,7 +1271,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00606-hdr.jpg",
-        "label": "DSC00606 HDR",
+        "label": "Living Room \u00b7 HDR",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1639,7 +1279,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00608-hdr.jpg",
-        "label": "DSC00608 HDR",
+        "label": "Living Room \u00b7 HDR",
         "category": "Living Room",
         "width": 4135,
         "height": 2828,
@@ -1647,7 +1287,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00706.jpg",
-        "label": "DSC00706",
+        "label": "Living Room \u00b7 DSC00706",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1655,7 +1295,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00744.jpg",
-        "label": "DSC00744",
+        "label": "Living Room \u00b7 DSC00744",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1663,7 +1303,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00776.jpg",
-        "label": "DSC00776",
+        "label": "Living Room \u00b7 DSC00776",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1671,7 +1311,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00808.jpg",
-        "label": "DSC00808",
+        "label": "Living Room \u00b7 DSC00808",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1679,7 +1319,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00825.jpg",
-        "label": "DSC00825",
+        "label": "Living Room \u00b7 DSC00825",
         "category": "Living Room",
         "width": 3880,
         "height": 2582,
@@ -1687,7 +1327,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00838.jpg",
-        "label": "DSC00838",
+        "label": "Living Room \u00b7 DSC00838",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1695,7 +1335,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00853_01.jpg",
-        "label": "DSC00853 01",
+        "label": "Living Room \u00b7 DSC00853_01",
         "category": "Living Room",
         "width": 4007,
         "height": 2631,
@@ -1703,7 +1343,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00860-seperate.jpg",
-        "label": "DSC00860 Seperate",
+        "label": "Living Room \u00b7 SEPERATE",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1711,7 +1351,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00860.jpg",
-        "label": "DSC00860",
+        "label": "Living Room \u00b7 DSC00860",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1719,7 +1359,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00875-hdr.jpg",
-        "label": "DSC00875 HDR",
+        "label": "Living Room \u00b7 HDR",
         "category": "Living Room",
         "width": 4129,
         "height": 2747,
@@ -1727,7 +1367,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00880.jpg",
-        "label": "DSC00880",
+        "label": "Living Room \u00b7 DSC00880",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1735,7 +1375,7 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00886.jpg",
-        "label": "DSC00886",
+        "label": "Living Room \u00b7 DSC00886",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
@@ -1743,123 +1383,496 @@
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00892.jpg",
-        "label": "DSC00892",
+        "label": "Living Room \u00b7 DSC00892",
         "category": "Living Room",
         "width": 4136,
         "height": 2752,
         "orientation": "landscape"
       },
       {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00167.jpg",
+        "label": "Mandir Sanctuary \u00b7 DSC00167",
+        "category": "Mandir Sanctuary",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00202.jpg",
+        "label": "Mandir Sanctuary \u00b7 DSC00202",
+        "category": "Mandir Sanctuary",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00207.jpg",
+        "label": "Mandir Sanctuary \u00b7 DSC00207",
+        "category": "Mandir Sanctuary",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00211.jpg",
+        "label": "Mandir Sanctuary \u00b7 DSC00211",
+        "category": "Mandir Sanctuary",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00223.jpg",
+        "label": "Mandir Sanctuary \u00b7 DSC00223",
+        "category": "Mandir Sanctuary",
+        "width": 2752,
+        "height": 4136,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mandir-dsc00243.jpg",
+        "label": "Mandir Sanctuary \u00b7 DSC00243",
+        "category": "Mandir Sanctuary",
+        "width": 4116,
+        "height": 2739,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00620.jpg",
+        "label": "Kitchen \u00b7 DSC00620",
+        "category": "Kitchen",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00623.jpg",
+        "label": "Kitchen \u00b7 DSC00623",
+        "category": "Kitchen",
+        "width": 4023,
+        "height": 2677,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00624.jpg",
+        "label": "Kitchen \u00b7 DSC00624",
+        "category": "Kitchen",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00632.jpg",
+        "label": "Kitchen \u00b7 DSC00632",
+        "category": "Kitchen",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00650.jpg",
+        "label": "Kitchen \u00b7 DSC00650",
+        "category": "Kitchen",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00695-hdr.jpg",
+        "label": "Kitchen \u00b7 HDR",
+        "category": "Kitchen",
+        "width": 3256,
+        "height": 2151,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00710.jpg",
+        "label": "Kitchen \u00b7 DSC00710",
+        "category": "Kitchen",
+        "width": 3791,
+        "height": 2532,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00723.jpg",
+        "label": "Kitchen \u00b7 DSC00723",
+        "category": "Kitchen",
+        "width": 3080,
+        "height": 2058,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00725.jpg",
+        "label": "Kitchen \u00b7 DSC00725",
+        "category": "Kitchen",
+        "width": 4240,
+        "height": 2832,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00793.jpg",
+        "label": "Kitchen \u00b7 DSC00793",
+        "category": "Kitchen",
+        "width": 4240,
+        "height": 2832,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-kitchen-dsc00800.jpg",
+        "label": "Kitchen \u00b7 DSC00800",
+        "category": "Kitchen",
+        "width": 4240,
+        "height": 2832,
+        "orientation": "landscape"
+      },
+      {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00288.jpg",
-        "label": "DSC00288",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 DSC00288",
+        "category": "Master Bedroom",
         "width": 4136,
         "height": 2752,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00311-hdr.jpg",
-        "label": "DSC00311 HDR",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 HDR",
+        "category": "Master Bedroom",
         "width": 4056,
         "height": 2699,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00325.jpg",
-        "label": "DSC00325",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 DSC00325",
+        "category": "Master Bedroom",
         "width": 4136,
         "height": 2752,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00333.jpg",
-        "label": "DSC00333",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 DSC00333",
+        "category": "Master Bedroom",
         "width": 4136,
         "height": 2752,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00337-hdr.jpg",
-        "label": "DSC00337 HDR",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 HDR",
+        "category": "Master Bedroom",
         "width": 3990,
         "height": 2655,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00352-hdr.jpg",
-        "label": "DSC00352 HDR",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 HDR",
+        "category": "Master Bedroom",
         "width": 4054,
         "height": 2708,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00371-hdr.jpg",
-        "label": "DSC00371 HDR",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 HDR",
+        "category": "Master Bedroom",
         "width": 3825,
         "height": 2557,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00386-hdr.jpg",
-        "label": "DSC00386 HDR",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 HDR",
+        "category": "Master Bedroom",
         "width": 4054,
         "height": 2708,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00394-hdr.jpg",
-        "label": "DSC00394 HDR",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 HDR",
+        "category": "Master Bedroom",
         "width": 4054,
         "height": 2708,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00424-hdr.jpg",
-        "label": "DSC00424 HDR",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 HDR",
+        "category": "Master Bedroom",
         "width": 3542,
         "height": 2366,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00436-hdr.jpg",
-        "label": "DSC00436 HDR",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 HDR",
+        "category": "Master Bedroom",
         "width": 3846,
         "height": 2569,
         "orientation": "landscape"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00454.jpg",
-        "label": "DSC00454",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 DSC00454",
+        "category": "Master Bedroom",
         "width": 2708,
         "height": 4054,
         "orientation": "portrait"
       },
       {
         "src": "/projects/ekta-terrace/sitePhotos/final-images-risha-and-bhavik-room-dsc00459.jpg",
-        "label": "DSC00459",
-        "category": "Risha And Bhavik Room",
+        "label": "Master Bedroom \u00b7 DSC00459",
+        "category": "Master Bedroom",
         "width": 4054,
         "height": 2708,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00471.jpg",
+        "label": "Parent Suite \u00b7 DSC00471",
+        "category": "Parent Suite",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00472.jpg",
+        "label": "Parent Suite \u00b7 DSC00472",
+        "category": "Parent Suite",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00476.jpg",
+        "label": "Parent Suite \u00b7 DSC00476",
+        "category": "Parent Suite",
+        "width": 4039,
+        "height": 2695,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00483.jpg",
+        "label": "Parent Suite \u00b7 DSC00483",
+        "category": "Parent Suite",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00490.jpg",
+        "label": "Parent Suite \u00b7 DSC00490",
+        "category": "Parent Suite",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00500.jpg",
+        "label": "Parent Suite \u00b7 DSC00500",
+        "category": "Parent Suite",
+        "width": 3628,
+        "height": 2414,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00509.jpg",
+        "label": "Parent Suite \u00b7 DSC00509",
+        "category": "Parent Suite",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00516-hdr.jpg",
+        "label": "Parent Suite \u00b7 HDR",
+        "category": "Parent Suite",
+        "width": 3628,
+        "height": 2414,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-mummy-papa-bedroom-dsc00531.jpg",
+        "label": "Parent Suite \u00b7 DSC00531",
+        "category": "Parent Suite",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00019-hdr01-1-.jpg",
+        "label": "Elders Bedroom \u00b7 ",
+        "category": "Elders Bedroom",
+        "width": 3472,
+        "height": 2319,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00057-1-.jpg",
+        "label": "Elders Bedroom \u00b7 ",
+        "category": "Elders Bedroom",
+        "width": 4240,
+        "height": 2832,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00057.jpg",
+        "label": "Elders Bedroom \u00b7 DSC00057",
+        "category": "Elders Bedroom",
+        "width": 4240,
+        "height": 2832,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00070.jpg",
+        "label": "Elders Bedroom \u00b7 DSC00070",
+        "category": "Elders Bedroom",
+        "width": 4184,
+        "height": 2795,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00080.jpg",
+        "label": "Elders Bedroom \u00b7 DSC00080",
+        "category": "Elders Bedroom",
+        "width": 4051,
+        "height": 2706,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00088.jpg",
+        "label": "Elders Bedroom \u00b7 DSC00088",
+        "category": "Elders Bedroom",
+        "width": 4184,
+        "height": 2795,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00089-hdr.jpg",
+        "label": "Elders Bedroom \u00b7 HDR",
+        "category": "Elders Bedroom",
+        "width": 4003,
+        "height": 2674,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00089.jpg",
+        "label": "Elders Bedroom \u00b7 DSC00089",
+        "category": "Elders Bedroom",
+        "width": 4145,
+        "height": 2769,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00093.jpg",
+        "label": "Elders Bedroom \u00b7 DSC00093",
+        "category": "Elders Bedroom",
+        "width": 2795,
+        "height": 4184,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00103.jpg",
+        "label": "Elders Bedroom \u00b7 DSC00103",
+        "category": "Elders Bedroom",
+        "width": 4184,
+        "height": 2795,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-dada-dadi-dsc00108.jpg",
+        "label": "Elders Bedroom \u00b7 DSC00108",
+        "category": "Elders Bedroom",
+        "width": 4184,
+        "height": 2795,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00969.jpg",
+        "label": "Guest Bedroom \u00b7 DSC00969",
+        "category": "Guest Bedroom",
+        "width": 4054,
+        "height": 2751,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00972.jpg",
+        "label": "Guest Bedroom \u00b7 DSC00972",
+        "category": "Guest Bedroom",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00975.jpg",
+        "label": "Guest Bedroom \u00b7 DSC00975",
+        "category": "Guest Bedroom",
+        "width": 2752,
+        "height": 4136,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00977.jpg",
+        "label": "Guest Bedroom \u00b7 DSC00977",
+        "category": "Guest Bedroom",
+        "width": 2704,
+        "height": 4136,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00978.jpg",
+        "label": "Guest Bedroom \u00b7 DSC00978",
+        "category": "Guest Bedroom",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00979.jpg",
+        "label": "Guest Bedroom \u00b7 DSC00979",
+        "category": "Guest Bedroom",
+        "width": 4136,
+        "height": 2752,
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00980.jpg",
+        "label": "Guest Bedroom \u00b7 DSC00980",
+        "category": "Guest Bedroom",
+        "width": 2752,
+        "height": 4136,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/ekta-terrace/sitePhotos/final-images-provisional-bedroom-dsc00983.jpg",
+        "label": "Guest Bedroom \u00b7 DSC00983",
+        "category": "Guest Bedroom",
+        "width": 4136,
+        "height": 2752,
         "orientation": "landscape"
       }
     ],
     "renders": [],
     "videos": [
       {
+        "src": "/projects/ekta-terrace/videos/final-images-teaser-rm-project_1080p.m4v",
+        "label": "Residence Walkthrough Teaser",
+        "poster": "/projects/ekta-terrace/videos/final-images-teaser-rm-project_1080p-poster.jpg",
+        "orientation": "landscape"
+      },
+      {
         "src": "/projects/ekta-terrace/videos/final-images-reel-rm-project_reel_01.mp4",
-        "label": "RM Project Reel 01",
+        "label": "Project Highlights Reel",
+        "poster": "/projects/ekta-terrace/videos/final-images-reel-rm-project_reel_01-poster.jpg",
         "orientation": "portrait"
+      },
+      {
+        "src": "/projects/ekta-terrace/videos/final-images-final-video-rm-cinematic-film.m4v",
+        "label": "Complete Interior Architectural Film",
+        "poster": "/projects/ekta-terrace/videos/final-images-final-video-rm-cinematic-film-poster.jpg",
+        "orientation": "landscape"
       }
     ],
     "documents": [],
@@ -1868,217 +1881,33 @@
   "hubtown-shikhar-lobby": {
     "sitePhotos": [
       {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-1-.jpeg",
-        "label": "1 ",
-        "category": "Site Pics",
-        "width": 1200,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-1.jpg",
-        "label": "1",
-        "category": "Site Pics",
-        "width": 1200,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-2.jpeg",
-        "label": "2",
-        "category": "Site Pics",
-        "width": 1200,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-2.jpg",
-        "label": "2",
-        "category": "Site Pics",
-        "width": 900,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-3.jpeg",
-        "label": "3",
-        "category": "Site Pics",
-        "width": 1200,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-3.jpg",
-        "label": "3",
-        "category": "Site Pics",
-        "width": 900,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-4.jpeg",
-        "label": "4",
-        "category": "Site Pics",
-        "width": 1200,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-4.jpg",
-        "label": "4",
-        "category": "Site Pics",
-        "width": 900,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-5.jpeg",
-        "label": "5",
-        "category": "Site Pics",
-        "width": 1200,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-6.jpeg",
-        "label": "6",
-        "category": "Site Pics",
-        "width": 1200,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-7.jpeg",
-        "label": "7",
-        "category": "Site Pics",
-        "width": 1200,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-8.jpeg",
-        "label": "8",
-        "category": "Site Pics",
-        "width": 1200,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-9.jpeg",
-        "label": "9",
-        "category": "Site Pics",
-        "width": 1200,
-        "height": 1600,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20260513112152.jpg",
-        "label": "IMG20260513112152",
-        "category": "Site Pics",
-        "width": 1049,
-        "height": 1398,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20260716140146.jpg",
-        "label": "IMG20260716140146",
-        "category": "Site Pics",
-        "width": 1049,
-        "height": 1398,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20260716140339.jpg",
-        "label": "IMG20260716140339",
-        "category": "Site Pics",
-        "width": 1049,
-        "height": 1398,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20260722115922.jpg",
-        "label": "IMG20260722115922",
-        "category": "Site Pics",
-        "width": 1865,
-        "height": 1398,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20260819153732.jpg",
-        "label": "IMG20260819153732",
-        "category": "Site Pics",
-        "width": 1865,
-        "height": 1398,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20260819153736.jpg",
-        "label": "IMG20260819153736",
-        "category": "Site Pics",
-        "width": 1865,
-        "height": 1398,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20260819153743.jpg",
-        "label": "IMG20260819153743",
-        "category": "Site Pics",
-        "width": 1865,
-        "height": 1398,
-        "orientation": "landscape"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20260819153755.jpg",
-        "label": "IMG20260819153755",
-        "category": "Site Pics",
-        "width": 1049,
-        "height": 1398,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20260819153810.jpg",
-        "label": "IMG20260819153810",
-        "category": "Site Pics",
-        "width": 1049,
-        "height": 1398,
-        "orientation": "portrait"
-      },
-      {
         "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20261102171251.jpg",
-        "label": "IMG20261102171251",
-        "category": "Site Pics",
+        "label": "Main Entrance Lobby",
+        "category": "Lobby",
         "width": 1865,
         "height": 1398,
         "orientation": "landscape"
       },
       {
         "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20261102171307.jpg",
-        "label": "IMG20261102171307",
-        "category": "Site Pics",
+        "label": "Lift Foyer & Corridor",
+        "category": "Lobby",
         "width": 1049,
         "height": 1398,
         "orientation": "portrait"
       },
       {
         "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20261102171316.jpg",
-        "label": "IMG20261102171316",
-        "category": "Site Pics",
+        "label": "Wing A Entrance Lobby",
+        "category": "Lobby",
         "width": 1049,
         "height": 1398,
         "orientation": "portrait"
       },
       {
         "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20261102171325.jpg",
-        "label": "IMG20261102171325",
-        "category": "Site Pics",
-        "width": 1049,
-        "height": 1398,
-        "orientation": "portrait"
-      },
-      {
-        "src": "/projects/hubtown-shikhar-lobby/sitePhotos/site-pics-img20261102171331.jpg",
-        "label": "IMG20261102171331",
-        "category": "Site Pics",
+        "label": "Marble Gallery Corridor",
+        "category": "Lobby",
         "width": 1049,
         "height": 1398,
         "orientation": "portrait"
@@ -2092,41 +1921,57 @@
   "nikunj-bhai-ahmedabad": {
     "sitePhotos": [
       {
-        "src": "/projects/nikunj-bhai-ahmedabad/sitePhotos/reel-and-photoshoot-20250320_155354.jpg",
-        "label": "20250320 155354",
-        "category": "Reel And Photoshoot",
-        "width": 1049,
-        "height": 1398,
+        "src": "/projects/nikunj-bhai-ahmedabad/sitePhotos/dining-entrance.jpg",
+        "label": "Entrance & Dining Space",
+        "category": "Entrance & Dining",
+        "width": 1080,
+        "height": 1920,
         "orientation": "portrait"
       },
       {
-        "src": "/projects/nikunj-bhai-ahmedabad/sitePhotos/reel-and-photoshoot-20250320_155357.jpg",
-        "label": "20250320 155357",
-        "category": "Reel And Photoshoot",
-        "width": 1049,
-        "height": 1398,
+        "src": "/projects/nikunj-bhai-ahmedabad/sitePhotos/living-room-main.jpg",
+        "label": "Living Room Seating & Brass Table",
+        "category": "Living Room",
+        "width": 1080,
+        "height": 1920,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/nikunj-bhai-ahmedabad/sitePhotos/living-room-console.jpg",
+        "label": "Living Room Media Wall",
+        "category": "Living Room",
+        "width": 1080,
+        "height": 1920,
+        "orientation": "portrait"
+      },
+      {
+        "src": "/projects/nikunj-bhai-ahmedabad/sitePhotos/study-seating.jpg",
+        "label": "Study & Window Bay Lounge",
+        "category": "Lounge",
+        "width": 1080,
+        "height": 1920,
         "orientation": "portrait"
       },
       {
         "src": "/projects/nikunj-bhai-ahmedabad/sitePhotos/reel-and-photoshoot-thefilmatix-2337.jpg",
-        "label": "Thefilmatix 2337",
-        "category": "Reel And Photoshoot",
+        "label": "Master Bedroom Suite",
+        "category": "Bedroom",
         "width": 6829,
         "height": 4553,
         "orientation": "landscape"
       },
       {
         "src": "/projects/nikunj-bhai-ahmedabad/sitePhotos/reel-and-photoshoot-thefilmatix-2338.jpg",
-        "label": "Thefilmatix 2338",
-        "category": "Reel And Photoshoot",
+        "label": "Master Bedroom Detail",
+        "category": "Bedroom",
         "width": 6829,
         "height": 4553,
         "orientation": "landscape"
       },
       {
         "src": "/projects/nikunj-bhai-ahmedabad/sitePhotos/reel-and-photoshoot-thefilmatix-2344.jpg",
-        "label": "Thefilmatix 2344",
-        "category": "Reel And Photoshoot",
+        "label": "Master Bedroom Perspective",
+        "category": "Bedroom",
         "width": 6829,
         "height": 4553,
         "orientation": "landscape"
@@ -2135,14 +1980,46 @@
     "renders": [],
     "videos": [
       {
-        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-20250320_155412-1-.mp4",
-        "label": "20250320 155412 (1)",
+        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-img_5107.m4v",
+        "label": "Residence Walkthrough Film",
+        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-img_5107-poster.jpg",
         "orientation": "portrait"
       },
       {
-        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9375.mp4",
-        "label": "C9375",
-        "orientation": "portrait"
+        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9375.m4v",
+        "label": "Wardrobe Joinery Detail",
+        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9375-poster.jpg",
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9376.m4v",
+        "label": "Custom Wardrobe Panelling",
+        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9376-poster.jpg",
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9377.m4v",
+        "label": "Bedroom Closet Finish",
+        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9377-poster.jpg",
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9378.m4v",
+        "label": "Master Suite Headboard",
+        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9378-poster.jpg",
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9379.m4v",
+        "label": "Bed & Botanical Blind Detail",
+        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9379-poster.jpg",
+        "orientation": "landscape"
+      },
+      {
+        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9380.m4v",
+        "label": "Bedroom Ceiling & Lighting",
+        "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-c9380-poster.jpg",
+        "orientation": "landscape"
       }
     ],
     "documents": [],

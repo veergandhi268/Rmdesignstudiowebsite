@@ -18,60 +18,6 @@ interface ProjectDetailPageProps {
 
 type ChapterFilter = 'ALL' | 'SITE_PHOTOS' | 'VIDEOS';
 
-const CURATED_SITE_PHOTOS: Partial<Record<ProjectItem['manifestKey'], string[]>> = {
-  'three-solutions': [
-    '/projects/three-solutions/sitePhotos/13.jpg',
-    '/projects/three-solutions/sitePhotos/22.jpg',
-    '/projects/three-solutions/sitePhotos/12.jpg',
-    '/projects/three-solutions/sitePhotos/19.jpg',
-  ],
-  'deval-ben-office': [
-    '/projects/deval-ben-office/sitePhotos/kcp-4797.jpg',
-    '/projects/deval-ben-office/sitePhotos/kcp-4815.jpg',
-    '/projects/deval-ben-office/sitePhotos/kcp-4830.jpg',
-    '/projects/deval-ben-office/sitePhotos/kcp-4842.jpg',
-  ],
-};
-
-/** Selects explicit hand-picked plates first, falling back cleanly up to maxCount. */
-function pickCuratedMedia(
-  items: ProjectMediaItem[],
-  preferredSrcs: string[] = [],
-  maxCount = 4
-): ProjectMediaItem[] {
-  if (items.length <= maxCount && preferredSrcs.length === 0) return items;
-
-  const picked: ProjectMediaItem[] = [];
-  for (const src of preferredSrcs) {
-    const match = items.find((item) => item.src === src);
-    if (match && !picked.some((p) => p.src === match.src)) {
-      picked.push(match);
-      if (picked.length === maxCount) return picked;
-    }
-  }
-
-  const landscape = items.filter((item) => item.orientation === 'landscape');
-  const pool = landscape.length >= maxCount ? landscape : items;
-  const remainingNeeded = maxCount - picked.length;
-  const available = pool.filter(
-    (item) => !picked.some((p) => p.src === item.src)
-  );
-  if (available.length <= remainingNeeded) {
-    return [...picked, ...available];
-  }
-
-  for (let i = 0; i < remainingNeeded; i++) {
-    const idx = Math.round(
-      (i * (available.length - 1)) / Math.max(remainingNeeded - 1, 1)
-    );
-    const candidate = available[idx];
-    if (candidate && !picked.some((p) => p.src === candidate.src)) {
-      picked.push(candidate);
-    }
-  }
-  return picked;
-}
-
 export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
   project,
   onNavigate,
@@ -161,19 +107,16 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
       : []),
   ];
 
-  const preferredSitePhotos = CURATED_SITE_PHOTOS[project.manifestKey] ?? [];
-  const curatedSitePhotos = pickCuratedMedia(
-    assets.sitePhotos,
-    preferredSitePhotos,
-    4
-  );
-  const siteLandscape = curatedSitePhotos.filter(
+  const siteLandscape = assets.sitePhotos.filter(
     (item) => item.orientation === 'landscape'
   );
-  const sitePortrait = curatedSitePhotos.filter(
+  const sitePortrait = assets.sitePhotos.filter(
     (item) => item.orientation === 'portrait'
   );
-  const siteOrdered = [...siteLandscape, ...sitePortrait];
+  const portraitFirst = assets.sitePhotos[0]?.orientation === 'portrait';
+  const siteOrdered = portraitFirst
+    ? [...sitePortrait, ...siteLandscape]
+    : [...siteLandscape, ...sitePortrait];
 
   const activeLightboxItem =
     lightboxIndex !== null ? lightboxItems[lightboxIndex] : null;
@@ -332,45 +275,65 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                 </h2>
               </div>
 
-              {siteLandscape.length > 0 && (
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-                  {siteLandscape.map((item, idx) => (
-                    <figure
-                      key={item.src}
-                      onClick={() => openLightbox(siteOrdered, idx)}
-                      className="group cursor-pointer overflow-hidden bg-[#EAE3D7]"
-                    >
-                      <img
-                        src={item.src}
-                        alt={`${project.title} interior`}
-                        loading="lazy"
-                        className="w-full aspect-[3/2] object-cover object-center transition-transform duration-700 group-hover:scale-[1.025]"
-                      />
-                    </figure>
-                  ))}
-                </div>
-              )}
-
-              {sitePortrait.length > 0 && (
-                <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6 sm:gap-8">
-                  {sitePortrait.map((item, idx) => (
-                    <figure
-                      key={item.src}
-                      onClick={() =>
-                        openLightbox(siteOrdered, siteLandscape.length + idx)
-                      }
-                      className="group cursor-pointer overflow-hidden bg-[#EAE3D7]"
-                    >
-                      <img
-                        src={item.src}
-                        alt={`${project.title} interior`}
-                        loading="lazy"
-                        className="w-full aspect-[2/3] object-cover object-center transition-transform duration-700 group-hover:scale-[1.025]"
-                      />
-                    </figure>
-                  ))}
-                </div>
-              )}
+              {(() => {
+                const landscapeGrid = siteLandscape.length > 0 && (
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+                    {siteLandscape.map((item, idx) => (
+                      <figure
+                        key={item.src}
+                        onClick={() =>
+                          openLightbox(
+                            siteOrdered,
+                            portraitFirst ? sitePortrait.length + idx : idx
+                          )
+                        }
+                        className="group cursor-pointer overflow-hidden bg-[#EAE3D7]"
+                      >
+                        <img
+                          src={item.src}
+                          alt={`${project.title} interior`}
+                          loading="lazy"
+                          className="w-full aspect-[3/2] object-cover object-center transition-transform duration-700 group-hover:scale-[1.025]"
+                        />
+                      </figure>
+                    ))}
+                  </div>
+                );
+                const portraitGrid = sitePortrait.length > 0 && (
+                  <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6 sm:gap-8">
+                    {sitePortrait.map((item, idx) => (
+                      <figure
+                        key={item.src}
+                        onClick={() =>
+                          openLightbox(
+                            siteOrdered,
+                            portraitFirst ? idx : siteLandscape.length + idx
+                          )
+                        }
+                        className="group cursor-pointer overflow-hidden bg-[#EAE3D7]"
+                      >
+                        <img
+                          src={item.src}
+                          alt={`${project.title} interior`}
+                          loading="lazy"
+                          className="w-full aspect-[2/3] object-cover object-center transition-transform duration-700 group-hover:scale-[1.025]"
+                        />
+                      </figure>
+                    ))}
+                  </div>
+                );
+                return portraitFirst ? (
+                  <>
+                    {portraitGrid}
+                    {landscapeGrid}
+                  </>
+                ) : (
+                  <>
+                    {landscapeGrid}
+                    {portraitGrid}
+                  </>
+                );
+              })()}
             </section>
           )}
 
