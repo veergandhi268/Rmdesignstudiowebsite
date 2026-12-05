@@ -22,7 +22,7 @@ export function getProjectAssets(key: ProjectItem['manifestKey']): ProjectManife
   return MANIFEST[key];
 }
 
-export const PROJECTS: ProjectItem[] = [
+const RAW_PROJECTS: ProjectItem[] = [
   {
     id: 'divya-jyoti-santacruz',
     slug: 'divya-jyoti-residence',
@@ -42,8 +42,8 @@ export const PROJECTS: ProjectItem[] = [
     architecturalNote:
       'From the terracotta banquette in the dining alcove to the undulating backlit headboard wall in the primary suite, rooms flow through warm natural light and tailored joinery.',
     coverImage: '/projects/divya-jyoti/renders/living-room-1.jpg',
-    secondaryImage: '/projects/divya-jyoti/renders/parent-s-bedroom.jpg',
-    heroImage: '/projects/divya-jyoti/renders/living-room-2.jpg',
+    secondaryImage: '/projects/divya-jyoti/renders/living-room-2.jpg',
+    heroImage: '/projects/divya-jyoti/renders/parent-s-bedroom.jpg',
     gallery: [
       {
         image: '/projects/divya-jyoti/renders/living-room-1.jpg',
@@ -232,7 +232,7 @@ export const PROJECTS: ProjectItem[] = [
     architecturalNote:
       'Each room balances quiet warmth with practical daily storage, uniting fluted panelling, soft indirect lighting and natural stone.',
     coverImage: '/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00825.jpg',
-    secondaryImage: '/projects/ekta-terrace/sitePhotos/final-images-foyer-dsc00953-hdr.jpg',
+    secondaryImage: '/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00886.jpg',
     heroImage: '/projects/ekta-terrace/sitePhotos/final-images-living-room-dsc00860.jpg',
     manifestKey: 'ekta-terrace',
     gallery: [
@@ -323,6 +323,16 @@ export const PROJECTS: ProjectItem[] = [
     ],
   },
 ];
+
+// Always keep all Residential projects sequentially first, followed by Commercial projects.
+const CATEGORY_SEQUENCE: Array<ProjectItem['category']> = ['RESIDENTIAL', 'COMMERCIAL'];
+
+export const PROJECTS: ProjectItem[] = CATEGORY_SEQUENCE.flatMap((category) =>
+  RAW_PROJECTS.filter((project) => project.category === category)
+).map((project, idx) => ({
+  ...project,
+  index: String(idx + 1).padStart(2, '0'),
+}));
 
 export const INTERIOR_CRAFT_PLATES: InteriorCraftPlate[] = [
   {

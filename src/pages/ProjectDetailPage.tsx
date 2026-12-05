@@ -16,7 +16,71 @@ interface ProjectDetailPageProps {
   onSelectProject: (project: ProjectItem) => void;
 }
 
-type ChapterFilter = 'ALL' | 'SITE_PHOTOS' | 'VIDEOS';
+type ChapterFilter = 'ALL' | 'VIDEOS' | 'SITE_PHOTOS';
+
+interface PackedRow {
+  pattern: string;
+  entries: Array<{ item: ProjectMediaItem; index: number }>;
+}
+
+/**
+ * Packs executed interior photographs strictly in manifest order (Entrance -> Living Room -> Rooms)
+ * into full-width 12-column editorial rows with zero orphan half-empty rows.
+ */
+function packContinuationRows(items: ProjectMediaItem[]): PackedRow[] {
+  const n = items.length;
+  if (n === 0) return [];
+
+  const codes = items.map((item) => (item.orientation === 'portrait' ? 'P' : 'L')).join('');
+  const templates: Array<{ pattern: string; cost: number }> = [
+    { pattern: 'PPPP', cost: 0 },
+    { pattern: 'LL', cost: 0 },
+    { pattern: 'LPP', cost: 1 },
+    { pattern: 'PPL', cost: 1 },
+    { pattern: 'PLP', cost: 2 },
+    { pattern: 'LLL', cost: 2 },
+    { pattern: 'PPP', cost: 2 },
+    { pattern: 'LP', cost: 3 },
+    { pattern: 'PL', cost: 3 },
+    { pattern: 'PP', cost: 4 },
+    { pattern: 'L', cost: n <= 4 ? 3 : 50 },
+  ];
+
+  const dp: Array<{ cost: number; chunks: string[] } | null> = Array(n + 1).fill(null);
+  dp[n] = { cost: 0, chunks: [] };
+
+  for (let i = n - 1; i >= 0; i--) {
+    let best: { cost: number; chunks: string[] } | null = null;
+    for (const tpl of templates) {
+      const k = tpl.pattern.length;
+      if (i + k <= n && codes.slice(i, i + k) === tpl.pattern) {
+        const tail = dp[i + k];
+        if (tail) {
+          const total = tpl.cost + tail.cost;
+          if (!best || total < best.cost) {
+            best = { cost: total, chunks: [tpl.pattern, ...tail.chunks] };
+          }
+        }
+      }
+    }
+    if (!best) {
+      const tail = dp[i + 1]!;
+      best = { cost: 1000 + tail.cost, chunks: [codes[i], ...tail.chunks] };
+    }
+    dp[i] = best;
+  }
+
+  const rows: PackedRow[] = [];
+  let cursor = 0;
+  for (const chunk of dp[0]?.chunks ?? []) {
+    const entries = items
+      .slice(cursor, cursor + chunk.length)
+      .map((item, offset) => ({ item, index: cursor + offset }));
+    rows.push({ pattern: chunk, entries });
+    cursor += chunk.length;
+  }
+  return rows;
+}
 
 export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
   project,
@@ -99,24 +163,22 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
 
   const tabs: Array<{ id: ChapterFilter; label: string }> = [
     { id: 'ALL', label: 'All Media' },
-    ...(assets.sitePhotos.length > 0
-      ? [{ id: 'SITE_PHOTOS' as const, label: 'Executed Interiors' }]
-      : []),
     ...(assets.videos.length > 0
       ? [{ id: 'VIDEOS' as const, label: 'Walkthrough Films' }]
       : []),
+    ...(assets.sitePhotos.length > 0
+      ? [{ id: 'SITE_PHOTOS' as const, label: 'Executed Interiors' }]
+      : []),
   ];
 
-  const siteLandscape = assets.sitePhotos.filter(
-    (item) => item.orientation === 'landscape'
+  const testimonialVideos = assets.videos.filter(
+    (v) => v.label === 'Client Testimonial'
   );
-  const sitePortrait = assets.sitePhotos.filter(
-    (item) => item.orientation === 'portrait'
+  const walkthroughVideos = assets.videos.filter(
+    (v) => v.label !== 'Client Testimonial'
   );
-  const portraitFirst = assets.sitePhotos[0]?.orientation === 'portrait';
-  const siteOrdered = portraitFirst
-    ? [...sitePortrait, ...siteLandscape]
-    : [...siteLandscape, ...sitePortrait];
+  const siteOrdered = assets.sitePhotos;
+  const continuationRows = packContinuationRows(siteOrdered);
 
   const activeLightboxItem =
     lightboxIndex !== null ? lightboxItems[lightboxIndex] : null;
@@ -262,7 +324,182 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
 
       {/* Complete Unabridged Project Exhibition */}
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 py-16 sm:py-24 space-y-24 sm:space-y-32">
-        {/* 1. Completed Site Photography — Even Landscape & Portrait Bands */}
+        {/* 1. Client Testimonial (Above Walkthrough & Site Films when present) */}
+        {testimonialVideos.length > 0 &&
+          (activeTab === 'ALL' || activeTab === 'VIDEOS') && (
+            <section className="space-y-12">
+              <div className="pb-6 border-b border-[#161412]/12">
+                <span className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.04em] text-[#6E655B]">
+                  CLIENT PERSPECTIVE
+                </span>
+                <h2 className="font-display-serif text-[32px] sm:text-[42px] leading-tight mt-2">
+                  Client Testimonial
+                </h2>
+              </div>
+
+              {testimonialVideos.map((vid) => (
+                <div
+                  key={vid.src}
+                  className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center"
+                >
+                  <div className="md:col-span-5 flex justify-center md:justify-start">
+                    <div className="relative w-full max-w-[320px] aspect-[9/16] bg-[#151311] overflow-hidden">
+                      {activeVideoSrc === vid.src ? (
+                        <video
+                          ref={activeVideoRef}
+                          src={vid.src}
+                          poster={vid.poster}
+                          controls
+                          autoPlay
+                          playsInline
+                          preload="auto"
+                          className="w-full h-full object-cover"
+                        />
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() => setActiveVideoSrc(vid.src)}
+                          aria-label={`Play ${vid.label}`}
+                          className="group relative w-full h-full cursor-pointer text-left"
+                        >
+                          {vid.poster && (
+                            <img
+                              src={vid.poster}
+                              alt={vid.label}
+                              loading="lazy"
+                              decoding="async"
+                              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                            />
+                          )}
+                          <div className="absolute inset-0 bg-[#12100E]/25 group-hover:bg-[#12100E]/35 transition-colors flex items-center justify-center">
+                            <span className="w-14 h-14 rounded-full bg-[#FAF7F2]/92 text-[#161412] flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-105">
+                              <Play className="w-5 h-5 fill-current ml-0.5" />
+                            </span>
+                          </div>
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                  <div className="md:col-span-7 space-y-4">
+                    <span className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.04em] text-[#8E7961]">
+                      IN THE CLIENT&apos;S WORDS
+                    </span>
+                    <h3 className="font-display-serif text-[28px] sm:text-[34px] leading-tight">
+                      {vid.label}
+                    </h3>
+                    <p className="font-editorial text-[16px] leading-[1.68] text-[#161412]/80 max-w-xl">
+                      Hear directly from the leadership team at {project.title} on collaborating
+                      with Ar. Risha Mehta from concept visualization through completed workplace
+                      handover.
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </section>
+          )}
+
+        {/* 2. Walkthrough & Site Films (Just Above Executed Interiors) */}
+        {walkthroughVideos.length > 0 &&
+          (activeTab === 'ALL' || activeTab === 'VIDEOS') && (
+            <section className="space-y-12">
+              <div className="pb-6 border-b border-[#161412]/12">
+                <span className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.04em] text-[#6E655B]">
+                  MOVING ARCHITECTURE
+                </span>
+                <h2 className="font-display-serif text-[32px] sm:text-[42px] leading-tight mt-2">
+                  Walkthrough &amp; Site Films
+                </h2>
+              </div>
+
+              {(() => {
+                const hasLeadFeatured =
+                  walkthroughVideos.length > 3 && walkthroughVideos.length % 3 === 1;
+                const featuredVid = hasLeadFeatured ? walkthroughVideos[0] : null;
+                const gridVideos = hasLeadFeatured
+                  ? walkthroughVideos.slice(1)
+                  : walkthroughVideos;
+
+                const renderVideoCard = (vid: typeof walkthroughVideos[number], aspectCls: string) => (
+                  <div className={`relative bg-[#151311] overflow-hidden w-full ${aspectCls}`}>
+                    {activeVideoSrc === vid.src ? (
+                      <video
+                        ref={activeVideoRef}
+                        src={vid.src}
+                        poster={vid.poster}
+                        controls
+                        autoPlay
+                        playsInline
+                        preload="auto"
+                        className="w-full h-full object-contain"
+                      />
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => setActiveVideoSrc(vid.src)}
+                        aria-label={`Play ${vid.label}`}
+                        className="group relative w-full h-full cursor-pointer"
+                      >
+                        {vid.poster && (
+                          <img
+                            src={vid.poster}
+                            alt={vid.label}
+                            loading="lazy"
+                            decoding="async"
+                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                          />
+                        )}
+                        <div className="absolute inset-0 bg-[#12100E]/25 group-hover:bg-[#12100E]/35 transition-colors flex items-center justify-center">
+                          <span className="w-12 h-12 rounded-full bg-[#FAF7F2]/92 text-[#161412] flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-105">
+                            <Play className="w-4 h-4 fill-current ml-0.5" />
+                          </span>
+                        </div>
+                      </button>
+                    )}
+                  </div>
+                );
+
+                return (
+                  <div className="space-y-10">
+                    {featuredVid && (
+                      <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-8 border-b border-[#161412]/12">
+                        <div className="md:col-span-5 flex justify-center md:justify-start">
+                          {renderVideoCard(
+                            featuredVid,
+                            featuredVid.orientation === 'portrait'
+                              ? 'max-w-[320px] aspect-[9/16]'
+                              : 'aspect-video'
+                          )}
+                        </div>
+                        <div className="md:col-span-7 space-y-3">
+                          <span className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.04em] text-[#8E7961]">
+                            FEATURED WALKTHROUGH
+                          </span>
+                          <h3 className="font-display-serif text-[26px] sm:text-[32px] leading-tight">
+                            {featuredVid.label}
+                          </h3>
+                          <p className="font-editorial text-[16px] leading-[1.68] text-[#161412]/80 max-w-xl">
+                            Complete architectural tour of {project.title} showcasing completed room
+                            transitions, bespoke woodwork and ambient lighting.
+                          </p>
+                        </div>
+                      </div>
+                    )}
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                      {gridVideos.map((vid) => (
+                        <div key={vid.src} className="space-y-3">
+                          {renderVideoCard(vid, 'aspect-[4/3]')}
+                          <h3 className="font-display-serif text-[20px] sm:text-[22px]">{vid.label}</h3>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })()}
+            </section>
+          )}
+
+        {/* 3. Completed Site Photography — Continuous Balanced Editorial Grid */}
         {assets.sitePhotos.length > 0 &&
           (activeTab === 'ALL' || activeTab === 'SITE_PHOTOS') && (
             <section className="space-y-12">
@@ -275,194 +512,66 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                 </h2>
               </div>
 
-              {(() => {
-                const landscapeGrid = siteLandscape.length > 0 && (
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-                    {siteLandscape.map((item, idx) => (
-                      <figure
-                        key={item.src}
-                        onClick={() =>
-                          openLightbox(
-                            siteOrdered,
-                            portraitFirst ? sitePortrait.length + idx : idx
-                          )
+              <div className="space-y-5 sm:space-y-6">
+                {continuationRows.map((row, rowIdx) => {
+                  const p = row.pattern;
+                  const isMixed =
+                    p === 'LPP' || p === 'PPL' || p === 'PLP' || p === 'LP' || p === 'PL';
+                  return (
+                    <div
+                      key={`${rowIdx}-${p}`}
+                      className={`grid gap-5 sm:gap-6 ${
+                        p === 'PPP'
+                          ? 'grid-cols-1 sm:grid-cols-3 md:grid-cols-12'
+                          : 'grid-cols-2 md:grid-cols-12'
+                      }`}
+                    >
+                      {row.entries.map(({ item, index }) => {
+                        const isLand = item.orientation === 'landscape';
+                        let spanClass = 'col-span-2 md:col-span-6 aspect-[3/2]';
+                        if (p === 'L') {
+                          spanClass =
+                            'col-span-2 md:col-span-12 aspect-[16/9] sm:aspect-[2/1]';
+                        } else if (p === 'LL') {
+                          spanClass = 'col-span-2 md:col-span-6 aspect-[3/2]';
+                        } else if (p === 'LLL') {
+                          spanClass = 'col-span-2 md:col-span-4 aspect-[3/2]';
+                        } else if (p === 'PPPP') {
+                          spanClass = 'col-span-1 md:col-span-3 aspect-[2/3]';
+                        } else if (p === 'PPP') {
+                          spanClass = 'col-span-1 md:col-span-4 aspect-[2/3]';
+                        } else if (p === 'PP') {
+                          spanClass = 'col-span-1 md:col-span-6 aspect-[4/5]';
+                        } else if (isMixed) {
+                          if (p === 'LP' || p === 'PL') {
+                            spanClass = isLand
+                              ? 'col-span-2 md:col-span-8 aspect-[3/2] md:aspect-auto md:h-[420px] lg:h-[480px]'
+                              : 'col-span-2 md:col-span-4 aspect-[2/3] md:aspect-auto md:h-[420px] lg:h-[480px]';
+                          } else {
+                            spanClass = isLand
+                              ? 'col-span-2 md:col-span-6 aspect-[3/2] md:aspect-auto md:h-[400px] lg:h-[460px]'
+                              : 'col-span-1 md:col-span-3 aspect-[2/3] md:aspect-auto md:h-[400px] lg:h-[460px]';
+                          }
                         }
-                        className="group cursor-pointer overflow-hidden bg-[#EAE3D7]"
-                      >
-                        <img
-                          src={item.src}
-                          alt={`${project.title} interior`}
-                          loading="lazy"
-                          className="w-full aspect-[3/2] object-cover object-center transition-transform duration-700 group-hover:scale-[1.025]"
-                        />
-                      </figure>
-                    ))}
-                  </div>
-                );
-                const portraitGrid = sitePortrait.length > 0 && (
-                  <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6 sm:gap-8">
-                    {sitePortrait.map((item, idx) => (
-                      <figure
-                        key={item.src}
-                        onClick={() =>
-                          openLightbox(
-                            siteOrdered,
-                            portraitFirst ? idx : siteLandscape.length + idx
-                          )
-                        }
-                        className="group cursor-pointer overflow-hidden bg-[#EAE3D7]"
-                      >
-                        <img
-                          src={item.src}
-                          alt={`${project.title} interior`}
-                          loading="lazy"
-                          className="w-full aspect-[2/3] object-cover object-center transition-transform duration-700 group-hover:scale-[1.025]"
-                        />
-                      </figure>
-                    ))}
-                  </div>
-                );
-                return portraitFirst ? (
-                  <>
-                    {portraitGrid}
-                    {landscapeGrid}
-                  </>
-                ) : (
-                  <>
-                    {landscapeGrid}
-                    {portraitGrid}
-                  </>
-                );
-              })()}
-            </section>
-          )}
 
-        {/* 2. Site Walkthrough Films */}
-        {assets.videos.length > 0 &&
-          (activeTab === 'ALL' || activeTab === 'VIDEOS') && (
-            <section className="space-y-12">
-              <div className="pb-6 border-b border-[#161412]/12">
-                <span className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.04em] text-[#6E655B]">
-                  MOVING ARCHITECTURE
-                </span>
-                <h2 className="font-display-serif text-[32px] sm:text-[42px] leading-tight mt-2">
-                  Walkthrough &amp; Site Films
-                </h2>
-              </div>
-
-              {/* Featured Client Testimonial at the top of Walkthrough & Site Films */}
-              {assets.videos
-                .filter((v) => v.label === 'Client Testimonial')
-                .map((vid) => (
-                  <div
-                    key={vid.src}
-                    className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-10 border-b border-[#161412]/12"
-                  >
-                    <div className="md:col-span-5 flex justify-center md:justify-start">
-                      <div className="relative w-full max-w-[320px] aspect-[9/16] bg-[#151311] overflow-hidden">
-                        {activeVideoSrc === vid.src ? (
-                          <video
-                            ref={activeVideoRef}
-                            src={vid.src}
-                            poster={vid.poster}
-                            controls
-                            autoPlay
-                            playsInline
-                            preload="auto"
-                            className="w-full h-full object-cover"
-                          />
-                        ) : (
-                          <button
-                            type="button"
-                            onClick={() => setActiveVideoSrc(vid.src)}
-                            aria-label={`Play ${vid.label}`}
-                            className="group relative w-full h-full cursor-pointer text-left"
+                        return (
+                          <figure
+                            key={item.src}
+                            onClick={() => openLightbox(siteOrdered, index)}
+                            className={`group cursor-pointer overflow-hidden bg-[#EAE3D7] ${spanClass}`}
                           >
-                            {vid.poster && (
-                              <img
-                                src={vid.poster}
-                                alt={vid.label}
-                                loading="lazy"
-                                decoding="async"
-                                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-                              />
-                            )}
-                            <div className="absolute inset-0 bg-[#12100E]/25 group-hover:bg-[#12100E]/35 transition-colors flex items-center justify-center">
-                              <span className="w-14 h-14 rounded-full bg-[#FAF7F2]/92 text-[#161412] flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-105">
-                                <Play className="w-5 h-5 fill-current ml-0.5" />
-                              </span>
-                            </div>
-                          </button>
-                        )}
-                      </div>
-                    </div>
-                    <div className="md:col-span-7 space-y-4">
-                      <span className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.04em] text-[#8E7961]">
-                        CLIENT TESTIMONIAL
-                      </span>
-                      <h3 className="font-display-serif text-[28px] sm:text-[34px] leading-tight">
-                        {vid.label}
-                      </h3>
-                      <p className="font-editorial text-[16px] leading-[1.68] text-[#161412]/80 max-w-xl">
-                        Hear directly from the leadership team at {project.title} on collaborating
-                        with Ar. Risha Mehta from concept visualization through completed workplace
-                        handover.
-                      </p>
-                    </div>
-                  </div>
-                ))}
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                {assets.videos
-                  .filter((v) => v.label !== 'Client Testimonial')
-                  .map((vid) => {
-                    const isLandscape = vid.orientation === 'landscape';
-                    return (
-                      <div key={vid.src} className="space-y-3">
-                        <div
-                          className={`relative bg-[#151311] overflow-hidden ${
-                            isLandscape ? 'aspect-video' : 'aspect-[9/16] max-h-[520px] w-full'
-                          }`}
-                        >
-                          {activeVideoSrc === vid.src ? (
-                            <video
-                              ref={activeVideoRef}
-                              src={vid.src}
-                              poster={vid.poster}
-                              controls
-                              autoPlay
-                              playsInline
-                              preload="auto"
-                              className="w-full h-full object-contain"
+                            <img
+                              src={item.src}
+                              alt={item.label || `${project.title} interior`}
+                              loading="lazy"
+                              className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.025]"
                             />
-                          ) : (
-                            <button
-                              type="button"
-                              onClick={() => setActiveVideoSrc(vid.src)}
-                              aria-label={`Play ${vid.label}`}
-                              className="group relative w-full h-full cursor-pointer"
-                            >
-                              {vid.poster && (
-                                <img
-                                  src={vid.poster}
-                                  alt={vid.label}
-                                  loading="lazy"
-                                  decoding="async"
-                                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-                                />
-                              )}
-                              <div className="absolute inset-0 bg-[#12100E]/25 group-hover:bg-[#12100E]/35 transition-colors flex items-center justify-center">
-                                <span className="w-12 h-12 rounded-full bg-[#FAF7F2]/92 text-[#161412] flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-105">
-                                  <Play className="w-4 h-4 fill-current ml-0.5" />
-                                </span>
-                              </div>
-                            </button>
-                          )}
-                        </div>
-                        <h3 className="font-display-serif text-[20px] sm:text-[22px]">{vid.label}</h3>
-                      </div>
-                    );
-                  })}
+                          </figure>
+                        );
+                      })}
+                    </div>
+                  );
+                })}
               </div>
             </section>
           )}
