@@ -115,7 +115,7 @@ const RAW_PROJECTS: ProjectItem[] = [
     architecturalNote:
       'Documented from design renders through finished site realization, warm linear ceiling tracks and ribbed glass partitions bring quiet poise to open workstations and private cabins.',
     coverImage: '/projects/three-solutions/sitePhotos/22.jpg',
-    secondaryImage: '/projects/three-solutions/renders/main-cabin-2.jpg',
+    secondaryImage: '/projects/three-solutions/sitePhotos/12.jpg',
     heroImage: '/projects/three-solutions/sitePhotos/13.jpg',
     gallery: [
       {
