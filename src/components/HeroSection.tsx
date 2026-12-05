@@ -156,15 +156,15 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         }`}
       >
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 sm:gap-8">
-          <div className="max-w-2xl animate-fade-up">
-            <div className="flex items-center gap-3 mb-3 sm:mb-4">
-              <span className="inline-block w-7 h-px bg-[#FAF7F2]/65" />
-              <p className="kelly-wordmark-left text-[12px] sm:text-[13.5px] lg:text-[14.5px] tracking-[0.06em] uppercase text-[#FAF7F2]/90">
+          <div className="max-w-xl animate-fade-up">
+            <div className="flex items-center gap-2.5 sm:gap-3 mb-2.5 sm:mb-3.5">
+              <span className="inline-block w-5 sm:w-7 shrink-0 h-px bg-[#FAF7F2]/65" />
+              <p className="kelly-wordmark-left text-[9.5px] sm:text-[11.5px] lg:text-[12.5px] tracking-[0.04em] uppercase text-[#FAF7F2]/90 max-w-[82%] sm:max-w-none leading-[1.35]">
                 INTERIOR DESIGN STUDIO · RESIDENTIAL &amp; COMMERCIAL
               </p>
             </div>
 
-            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[34px] sm:text-[52px] lg:text-[68px] leading-[1.01] tracking-[-0.015em]">
+            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[28px] sm:text-[40px] lg:text-[50px] leading-[1.08] tracking-[-0.015em]">
               Where Space
               <br />
               <span className="font-normal tracking-[0.01em] text-[#EAE3D7]">
