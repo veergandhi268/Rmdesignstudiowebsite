@@ -124,17 +124,17 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
       <div className="w-full px-3 sm:px-6 lg:px-10 pt-2 pb-6 sm:pb-8 text-center select-none overflow-hidden">
         <div className="flex justify-center">
           <span
-            className={`kelly-wordmark uppercase leading-[0.88] text-[#FAF7F2] whitespace-nowrap tracking-[0.22em] ${
+            className={`kelly-wordmark uppercase leading-[0.88] text-[#FAF7F2] whitespace-nowrap tracking-[0.01em] ${
               isHome
-                ? 'text-[clamp(1.45rem,7.4vw,2.2rem)] sm:text-[clamp(1.9rem,7.6vw,8.2rem)]'
-                : 'text-[clamp(2.1rem,10.8vw,3.1rem)] sm:text-[clamp(2.8rem,10.8vw,10.6rem)]'
+                ? 'text-[clamp(1.25rem,5.9vw,1.8rem)] sm:text-[clamp(1.65rem,6.55vw,6.8rem)]'
+                : 'text-[clamp(1.7rem,8.4vw,2.6rem)] sm:text-[clamp(2.2rem,9.1vw,9.2rem)]'
             }`}
           >
             {isHome ? 'RM DESIGN STUDIO' : 'RISHA MEHTA'}
           </span>
         </div>
         <div className="flex justify-center mt-2.5 sm:mt-4">
-          <span className="kelly-wordmark uppercase leading-none text-[#FAF7F2]/90 whitespace-nowrap tracking-[0.32em] text-[clamp(0.75rem,3vw,0.98rem)] sm:text-[clamp(0.9rem,1.75vw,1.65rem)]">
+          <span className="kelly-wordmark uppercase leading-none text-[#FAF7F2]/90 whitespace-nowrap tracking-[0.18em] text-[clamp(0.68rem,2.6vw,0.85rem)] sm:text-[clamp(0.78rem,1.45vw,1.35rem)]">
             {isHome ? 'RISHA MEHTA' : 'RM DESIGN STUDIO'}
           </span>
         </div>

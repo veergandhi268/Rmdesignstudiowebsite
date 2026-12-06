@@ -115,23 +115,23 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
               <span
                 className={`kelly-wordmark uppercase leading-none whitespace-nowrap transition-transform duration-300 ${
                   isScrolled
-                    ? 'text-[13.5px] sm:text-[17px] md:text-[19px] tracking-[0.18em] sm:tracking-[0.24em]'
-                    : 'text-[14px] sm:text-[18px] md:text-[20px] lg:text-[23px] tracking-[0.18em] sm:tracking-[0.24em]'
+                    ? 'text-[13.5px] sm:text-[16px] md:text-[17px] tracking-[0.03em]'
+                    : 'text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] tracking-[0.03em]'
                 }`}
               >
                 RM DESIGN STUDIO
               </span>
             ) : (
               <>
-                <span className="sm:hidden kelly-wordmark uppercase leading-[0.94] tracking-[0.2em] text-[17.5px]">
+                <span className="sm:hidden kelly-wordmark uppercase leading-[0.92] tracking-[0.03em] text-[16.5px]">
                   <span className="block">RISHA</span>
                   <span className="block">MEHTA</span>
                 </span>
                 <span
                   className={`hidden sm:inline-block kelly-wordmark uppercase leading-none whitespace-nowrap transition-transform duration-300 ${
                     isScrolled
-                      ? 'text-[17.5px] md:text-[19.5px] tracking-[0.26em]'
-                      : 'text-[18px] md:text-[20px] lg:text-[23px] tracking-[0.28em]'
+                      ? 'text-[16px] md:text-[17px] tracking-[0.03em]'
+                      : 'text-[16px] md:text-[18px] lg:text-[20px] tracking-[0.03em]'
                   }`}
                 >
                   RISHA MEHTA
@@ -139,10 +139,10 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
               </>
             )}
             <span
-              className={`kelly-wordmark uppercase leading-none whitespace-nowrap mt-1.5 transition-colors duration-300 ${subTextClass} ${
+              className={`kelly-wordmark uppercase leading-none whitespace-nowrap mt-1 transition-colors duration-300 ${subTextClass} ${
                 isScrolled
-                  ? 'text-[9.5px] sm:text-[10.5px] md:text-[11px] tracking-[0.22em] sm:tracking-[0.28em]'
-                  : 'text-[10px] sm:text-[11px] md:text-[12px] tracking-[0.22em] sm:tracking-[0.28em]'
+                  ? 'text-[9px] sm:text-[9.5px] md:text-[10px] tracking-[0.14em]'
+                  : 'text-[9.5px] sm:text-[10px] md:text-[11px] tracking-[0.15em]'
               }`}
             >
               {isSubPage ? 'RISHA MEHTA' : 'RM DESIGN STUDIO'}

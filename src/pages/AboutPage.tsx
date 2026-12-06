@@ -111,7 +111,7 @@ export const AboutPage: React.FC<AboutPageProps> = () => {
                 FOUNDER &amp; PRINCIPAL ARCHITECT
               </p>
             </div>
-            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[38px] sm:text-[56px] lg:text-[72px] leading-[1.01] tracking-[0.015em]">
+            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[38px] sm:text-[56px] lg:text-[72px] leading-[1.01] tracking-[0.005em]">
               Ar. Risha Mehta
             </h1>
           </div>
@@ -127,7 +127,7 @@ export const AboutPage: React.FC<AboutPageProps> = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             {/* Left Column: Title Heading */}
             <div className="lg:col-span-2 pt-1">
-              <h2 className="font-display-serif uppercase text-[18px] sm:text-[21px] tracking-[0.22em] text-[#161412]">
+              <h2 className="font-display-serif font-bold uppercase text-[17px] sm:text-[19px] tracking-[0.08em] text-[#161412]">
                 ABOUT
               </h2>
             </div>

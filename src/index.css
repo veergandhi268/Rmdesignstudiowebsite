@@ -58,23 +58,37 @@
     letter-spacing: 0.022em;
   }
 
-  /* Title: Sirenik (regular) calibrated to previous headline cap-height & measure */
+  /* Title: Sirenik / Bodoni Moda (lining figures so numerals align evenly with capitals) */
   .font-display-serif {
-    font-family: 'Sirenik', 'Italiana', Georgia, serif;
+    font-family: 'Sirenik', 'Bodoni Moda', 'Libre Caslon Text', Georgia, serif;
     font-weight: 400;
-    font-size-adjust: 0.545;
-    letter-spacing: 0.018em;
+    font-size-adjust: 0.483;
+    font-optical-sizing: auto;
+    font-variant-numeric: lining-nums tabular-nums;
+    letter-spacing: 0.005em;
   }
 
+  /* Brand Wordmarks (Header, Opening Intro, Banners, Footer): Bold Extended Archivo */
   .kelly-wordmark {
-    font-family: 'Sirenik', 'Italiana', Georgia, serif;
-    font-weight: 400;
+    font-family: 'Archivo', 'Inter', sans-serif;
+    font-variation-settings: 'wdth' 125, 'wght' 900;
+    font-stretch: 125%;
+    font-weight: 900;
     font-size-adjust: none;
     display: inline-block;
+    transform: scaleX(1.18);
+    transform-origin: center center;
+    -webkit-text-stroke: 0.016em currentColor;
+    paint-order: stroke fill;
   }
 
-  /* Secondary: Inter (regular) calibrated for labels, eyebrows, metadata & controls */
-  .kelly-wordmark-left,
+  /* Secondary: Inter for labels, eyebrows, metadata & controls */
+  .kelly-wordmark-left {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 500;
+    font-size-adjust: none;
+  }
+
   .font-secondary {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     font-weight: 400;

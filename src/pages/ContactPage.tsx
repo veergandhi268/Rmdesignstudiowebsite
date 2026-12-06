@@ -164,7 +164,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
               </p>
             </div>
 
-            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[34px] sm:text-[52px] lg:text-[68px] leading-[1.01] tracking-[0.015em]">
+            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[34px] sm:text-[52px] lg:text-[68px] leading-[1.01] tracking-[0.005em]">
               Design Starts
               <br />
               With a Conversation

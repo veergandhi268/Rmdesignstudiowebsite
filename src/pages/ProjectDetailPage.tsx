@@ -212,7 +212,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             {/* Left Column: Project Title */}
             <div className="lg:col-span-4">
-              <h1 className="font-display-serif uppercase text-[19px] sm:text-[22px] lg:text-[25px] leading-[1.14] tracking-[0.16em] sm:tracking-[0.20em] text-[#161412] max-w-[90%]">
+              <h1 className="font-display-serif font-bold uppercase text-[18px] sm:text-[21px] lg:text-[24px] leading-[1.16] tracking-[0.06em] text-[#161412] max-w-[90%]">
                 {project.title}
               </h1>
             </div>
@@ -584,7 +584,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                   <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-1" />
                   Previous Project
                 </span>
-                <p className="font-display-serif text-[28px] sm:text-[34px] transition-all">
+                <p className="font-display-serif font-medium text-[28px] sm:text-[34px] transition-all">
                   {prevProject.title}
                 </p>
               </button>
@@ -612,7 +612,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                   Next Project
                   <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                 </span>
-                <p className="font-display-serif text-[28px] sm:text-[34px] transition-all">
+                <p className="font-display-serif font-medium text-[28px] sm:text-[34px] transition-all">
                   {nextProject.title}
                 </p>
               </button>

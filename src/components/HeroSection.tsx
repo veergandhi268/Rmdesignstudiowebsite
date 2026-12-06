@@ -164,10 +164,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </p>
             </div>
 
-            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[28px] sm:text-[40px] lg:text-[50px] leading-[1.08] tracking-[0.015em]">
+            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[28px] sm:text-[40px] lg:text-[50px] leading-[1.08] tracking-[0.005em]">
               Where Space
               <br />
-              <span className="font-normal tracking-[0.018em] text-[#EAE3D7]">
+              <span className="font-normal tracking-[0.008em] text-[#EAE3D7]">
                 Becomes Living Art
               </span>
             </h1>
