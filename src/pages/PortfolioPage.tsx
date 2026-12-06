@@ -161,17 +161,17 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
                   }`}
                 >
                   <div className="mx-auto max-w-[1600px] px-4 sm:px-8 lg:px-10 grid grid-cols-1 lg:grid-cols-[22%_25%_1fr] gap-3 sm:gap-4 items-start">
-                    {/* Left Column: Bold Extended Title + Underlined Italic CTA */}
+                    {/* Left Column: Title + Explore CTA */}
                     <div className="pt-0.5 lg:pt-1 pr-4 flex flex-col items-start">
                       <h3
-                        className={`kelly-wordmark-left uppercase text-[15px] sm:text-[17px] lg:text-[18px] leading-[1.16] tracking-[0.02em] max-w-[88%] ${
+                        className={`font-display-serif uppercase text-[15px] sm:text-[17px] lg:text-[18px] leading-[1.16] tracking-[0.02em] max-w-[88%] ${
                           isCommercial ? 'text-[#FAF7F2]' : 'text-[#161412]'
                         }`}
                       >
                         {project.title}
                       </h3>
                       <span
-                        className={`font-editorial text-[14.5px] tracking-[0.02em] border-b pb-0.5 mt-2.5 inline-block transition-colors ${
+                        className={`font-secondary text-[14.5px] tracking-[0.02em] border-b pb-0.5 mt-2.5 inline-block transition-colors ${
                           isCommercial
                             ? 'text-[#FAF7F2]/85 border-[#FAF7F2]/65 group-hover:text-white group-hover:border-white'
                             : 'text-[#161412]/85 border-[#161412]/65 group-hover:text-[#161412] group-hover:border-[#161412]'

@@ -210,9 +210,9 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
       <section className="py-12 sm:py-16 border-b border-[#161412]/12">
         <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 space-y-12 sm:space-y-16">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-            {/* Left Column: Bold Extended Project Title */}
+            {/* Left Column: Project Title */}
             <div className="lg:col-span-4">
-              <h1 className="kelly-wordmark-left uppercase text-[16px] sm:text-[18px] lg:text-[20px] leading-[1.12] tracking-[0.02em] text-[#161412] max-w-[85%]">
+              <h1 className="font-display-serif uppercase text-[16px] sm:text-[18px] lg:text-[20px] leading-[1.12] tracking-[0.02em] text-[#161412] max-w-[85%]">
                 {project.title}
               </h1>
             </div>
@@ -224,7 +224,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                   <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
                     LOCATION
                   </span>
-                  <p className="font-editorial text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
+                  <p className="font-secondary text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
                     {project.location}
                   </p>
                 </div>
@@ -233,7 +233,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                   <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
                     AREA
                   </span>
-                  <p className="font-editorial text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
+                  <p className="font-secondary text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
                     {project.area}
                   </p>
                 </div>
@@ -242,7 +242,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                   <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
                     TIMELINE
                   </span>
-                  <p className="font-editorial text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
+                  <p className="font-secondary text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
                     {project.timeline}
                   </p>
                 </div>
@@ -251,7 +251,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                   <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
                     YEAR
                   </span>
-                  <p className="font-editorial text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
+                  <p className="font-secondary text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
                     {project.year}
                   </p>
                 </div>

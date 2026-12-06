@@ -141,7 +141,7 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
       </div>
 
       {/* Extreme Bottom Legal & Agency Attribution Row */}
-      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 pt-5 border-t border-[#FAF7F2]/12 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13px] sm:text-[13.5px] text-[#FAF7F2]/75 font-editorial">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 pt-5 border-t border-[#FAF7F2]/12 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13px] sm:text-[13.5px] text-[#FAF7F2]/75 font-secondary">
         <button
           type="button"
           onClick={scrollToTop}

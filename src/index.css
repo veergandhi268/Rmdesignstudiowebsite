@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
-  --font-serif: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
-  --font-mono: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Big Caslon', 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
+  --font-mono: 'Inter', monospace;
 }
 
 :root {
-  --font-sans: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
-  --font-serif: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Big Caslon', 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
   --bg-limestone: #f5f1eb;
   --bg-travertine: #eae3d7;
   --bg-obsidian: #151311;
@@ -27,13 +27,14 @@
     overflow-x: clip;
     background-color: var(--bg-limestone);
     color: var(--ink-obsidian);
-    font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+    font-family: 'Big Caslon', 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
     font-variant-numeric: lining-nums tabular-nums;
   }
 
   body {
     overflow-x: clip;
-    font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+    font-family: 'Big Caslon', 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
+    font-weight: 500;
     font-variant-numeric: lining-nums tabular-nums;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -49,58 +50,35 @@
 }
 
 @layer components {
+  /* Primary: Big Caslon (medium) */
   .font-editorial {
-    font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
+    font-family: 'Big Caslon', 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
+    font-weight: 500;
   }
 
+  /* Title: Sirenik (regular) */
   .font-display-serif {
-    font-family: 'Libre Caslon Text', Georgia, 'Times New Roman', serif;
-  }
-
-  .font-display-wide {
-    font-family: 'Archivo', 'Libre Caslon Text', serif;
-    font-variation-settings: 'wdth' 125, 'wght' 900;
-    font-stretch: 125%;
-    font-weight: 900;
-    display: inline-block;
-    transform: scaleX(1.16);
-    transform-origin: left center;
-    -webkit-text-stroke: 0.012em currentColor;
-    paint-order: stroke fill;
+    font-family: 'Sirenik', 'Italiana', Georgia, serif;
+    font-weight: 400;
   }
 
   .kelly-wordmark {
-    font-family: 'Archivo', 'Libre Caslon Text', serif;
-    font-variation-settings: 'wdth' 125, 'wght' 900;
-    font-stretch: 125%;
-    font-weight: 900;
+    font-family: 'Sirenik', 'Italiana', Georgia, serif;
+    font-weight: 400;
     display: inline-block;
-    transform: scaleX(1.18);
-    transform-origin: center center;
-    -webkit-text-stroke: 0.016em currentColor;
-    paint-order: stroke fill;
   }
 
-  .kelly-wordmark-left {
-    font-family: 'Archivo', 'Libre Caslon Text', serif;
-    font-variation-settings: 'wdth' 125, 'wght' 900;
-    font-stretch: 125%;
-    font-weight: 900;
-    display: inline-block;
-    transform: scaleX(1.16);
-    transform-origin: left center;
-    -webkit-text-stroke: 0.012em currentColor;
-    paint-order: stroke fill;
+  /* Secondary: Inter (regular) for small UI labels, captions & controls */
+  .kelly-wordmark-left,
+  .font-secondary {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400;
   }
 
+  .font-display-wide,
   .font-sans-ui {
-    font-family: 'Archivo', 'Libre Caslon Text', serif;
-    font-variation-settings: 'wdth' 125, 'wght' 900;
-    font-stretch: 125%;
-    font-weight: 900;
-    display: inline-block;
-    transform: scaleX(1.14);
-    transform-origin: left center;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400;
   }
 
   /* Gallery hairline hover underline */
@@ -363,11 +341,9 @@
 
 .social-btn .social-label {
   color: #fff;
-  font-family: 'Archivo', 'Libre Caslon Text', serif;
-  font-variation-settings: 'wdth' 125, 'wght' 900;
-  font-stretch: 125%;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 0.72rem;
-  font-weight: 900;
+  font-weight: 400;
   letter-spacing: 0.5px;
   text-transform: uppercase;
   white-space: nowrap;

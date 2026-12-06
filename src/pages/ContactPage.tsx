@@ -323,7 +323,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                         value={fullName}
                         onChange={(e) => setFullName(e.target.value)}
                         placeholder="Your name"
-                        className="w-full bg-transparent border-b border-[#161412]/28 focus:border-[#161412] outline-none py-2.5 font-editorial text-[16px] placeholder:text-[#6E655B]/55 transition-colors"
+                        className="w-full bg-transparent border-b border-[#161412]/28 focus:border-[#161412] outline-none py-2.5 font-secondary text-[16px] placeholder:text-[#6E655B]/55 transition-colors"
                       />
                     </div>
 
@@ -343,7 +343,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="name@domain.com"
-                        className="w-full bg-transparent border-b border-[#161412]/28 focus:border-[#161412] outline-none py-2.5 font-editorial text-[16px] placeholder:text-[#6E655B]/55 transition-colors"
+                        className="w-full bg-transparent border-b border-[#161412]/28 focus:border-[#161412] outline-none py-2.5 font-secondary text-[16px] placeholder:text-[#6E655B]/55 transition-colors"
                       />
                     </div>
                   </div>
@@ -366,7 +366,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="+91 98200 00000"
-                        className="w-full bg-transparent border-b border-[#161412]/28 focus:border-[#161412] outline-none py-2.5 font-editorial text-[16px] placeholder:text-[#6E655B]/55 transition-colors"
+                        className="w-full bg-transparent border-b border-[#161412]/28 focus:border-[#161412] outline-none py-2.5 font-secondary text-[16px] placeholder:text-[#6E655B]/55 transition-colors"
                       />
                     </div>
 
@@ -385,7 +385,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                         value={city}
                         onChange={(e) => setCity(e.target.value)}
                         placeholder="City / Area"
-                        className="w-full bg-transparent border-b border-[#161412]/28 focus:border-[#161412] outline-none py-2.5 font-editorial text-[16px] placeholder:text-[#6E655B]/55 transition-colors"
+                        className="w-full bg-transparent border-b border-[#161412]/28 focus:border-[#161412] outline-none py-2.5 font-secondary text-[16px] placeholder:text-[#6E655B]/55 transition-colors"
                       />
                     </div>
                   </div>
@@ -407,13 +407,13 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="Tell us about the residence or commercial space, approximate sq. ft. and preferred timeline..."
-                      className="w-full bg-transparent border-b border-[#161412]/28 focus:border-[#161412] outline-none py-2.5 font-editorial text-[16px] resize-none placeholder:text-[#6E655B]/55 transition-colors"
+                      className="w-full bg-transparent border-b border-[#161412]/28 focus:border-[#161412] outline-none py-2.5 font-secondary text-[16px] resize-none placeholder:text-[#6E655B]/55 transition-colors"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="w-full flex items-center justify-between px-7 py-4 bg-[#161412] text-[#FAF7F2] hover:bg-[#24352C] transition-colors font-editorial text-[16px] cursor-pointer"
+                    className="w-full flex items-center justify-between px-7 py-4 bg-[#161412] text-[#FAF7F2] hover:bg-[#24352C] transition-colors font-secondary text-[16px] cursor-pointer"
                   >
                     <span>Submit Inquiry</span>
                     <ArrowRight className="w-4 h-4 stroke-[1.3]" />

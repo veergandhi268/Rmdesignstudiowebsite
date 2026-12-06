@@ -125,9 +125,9 @@ export const AboutPage: React.FC<AboutPageProps> = () => {
       >
         <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-            {/* Left Column: Bold Extended ABOUT Heading */}
+            {/* Left Column: Title Heading */}
             <div className="lg:col-span-2 pt-1">
-              <h2 className="kelly-wordmark-left uppercase text-[15px] sm:text-[17px] tracking-[0.03em] text-[#161412]">
+              <h2 className="font-display-serif uppercase text-[15px] sm:text-[17px] tracking-[0.03em] text-[#161412]">
                 ABOUT
               </h2>
             </div>
