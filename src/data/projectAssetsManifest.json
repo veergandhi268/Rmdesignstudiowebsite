@@ -294,13 +294,13 @@
     "siteProcess": [],
     "videos": [
       {
-        "src": "/projects/three-solutions/videos/client-testimonial.m4v",
+        "src": "/projects/three-solutions/videos/client-testimonial.mp4",
         "label": "Client Testimonial",
         "poster": "/projects/three-solutions/videos/client-testimonial-thumb.jpg",
         "orientation": "portrait"
       },
       {
-        "src": "/projects/three-solutions/videos/office-walkthrough.m4v",
+        "src": "/projects/three-solutions/videos/office-walkthrough.mp4",
         "label": "Walkthrough",
         "poster": "/projects/three-solutions/videos/office-walkthrough-thumb.jpg",
         "orientation": "landscape"
@@ -794,7 +794,7 @@
     "renders": [],
     "videos": [
       {
-        "src": "/projects/ekta-terrace/videos/final-images-final-video-rm-cinematic-film.m4v",
+        "src": "/projects/ekta-terrace/videos/final-images-final-video-rm-cinematic-film.mp4",
         "label": "Walkthrough",
         "poster": "/projects/ekta-terrace/videos/final-images-final-video-rm-cinematic-film-poster.jpg",
         "orientation": "landscape"
@@ -905,7 +905,7 @@
     "renders": [],
     "videos": [
       {
-        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-img_5107.m4v",
+        "src": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-img_5107.mp4",
         "label": "Walkthrough",
         "poster": "/projects/nikunj-bhai-ahmedabad/videos/reel-and-photoshoot-img_5107-poster.jpg",
         "orientation": "portrait"
