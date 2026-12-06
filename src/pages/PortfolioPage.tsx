@@ -140,7 +140,7 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
               }`}
             >
               <h2
-                className={`kelly-wordmark uppercase text-[32px] sm:text-[48px] lg:text-[62px] leading-none tracking-[0.06em] ${
+                className={`kelly-wordmark uppercase text-[36px] sm:text-[54px] lg:text-[72px] leading-none tracking-[0.24em] sm:tracking-[0.30em] ${
                   isCommercial ? 'text-[#FAF7F2]' : 'text-[#161412]'
                 }`}
               >
@@ -164,7 +164,7 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({
                     {/* Left Column: Title + Explore CTA */}
                     <div className="pt-0.5 lg:pt-1 pr-4 flex flex-col items-start">
                       <h3
-                        className={`font-display-serif uppercase text-[15px] sm:text-[17px] lg:text-[18px] leading-[1.16] tracking-[0.02em] max-w-[88%] ${
+                        className={`font-display-serif uppercase text-[18px] sm:text-[20px] lg:text-[22px] leading-[1.18] tracking-[0.16em] sm:tracking-[0.20em] max-w-[92%] ${
                           isCommercial ? 'text-[#FAF7F2]' : 'text-[#161412]'
                         }`}
                       >

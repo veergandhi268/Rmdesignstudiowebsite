@@ -159,15 +159,15 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           <div className="max-w-xl animate-fade-up">
             <div className="flex items-center gap-2.5 sm:gap-3 mb-2.5 sm:mb-3.5">
               <span className="inline-block w-5 sm:w-7 shrink-0 h-px bg-[#FAF7F2]/65" />
-              <p className="kelly-wordmark-left text-[9.5px] sm:text-[11.5px] lg:text-[12.5px] tracking-[0.04em] uppercase text-[#FAF7F2]/90 max-w-[82%] sm:max-w-none leading-[1.35]">
+              <p className="kelly-wordmark-left text-[10.5px] sm:text-[12.5px] lg:text-[13.5px] tracking-[0.14em] sm:tracking-[0.22em] uppercase text-[#FAF7F2]/90 max-w-[82%] sm:max-w-none leading-[1.35]">
                 INTERIOR DESIGN STUDIO · RESIDENTIAL &amp; COMMERCIAL
               </p>
             </div>
 
-            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[28px] sm:text-[40px] lg:text-[50px] leading-[1.08] tracking-[-0.015em]">
+            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[28px] sm:text-[40px] lg:text-[50px] leading-[1.08] tracking-[0.015em]">
               Where Space
               <br />
-              <span className="font-normal tracking-[0.01em] text-[#EAE3D7]">
+              <span className="font-normal tracking-[0.018em] text-[#EAE3D7]">
                 Becomes Living Art
               </span>
             </h1>

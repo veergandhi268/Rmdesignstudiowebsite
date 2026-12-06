@@ -23,7 +23,7 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 pb-12 sm:pb-24">
           <div className="lg:col-span-5 space-y-4 max-w-md">
-            <p className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.05em] text-[#C5AF90]">
+            <p className="kelly-wordmark-left uppercase text-[13px] sm:text-[14px] tracking-[0.22em] text-[#C5AF90]">
               INTERIOR DESIGN STUDIO
             </p>
             <p className="font-editorial text-[21px] sm:text-[25px] leading-[1.42] text-[#FAF7F2]/92">
@@ -34,7 +34,7 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
           {/* Direct 2-Column Layout across Mobile & Desktop (No Mobile Dropdowns) */}
           <div className="grid lg:col-span-7 grid-cols-1 sm:grid-cols-2 gap-10 lg:pl-16">
             <div className="space-y-4">
-              <p className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#FAF7F2]">
+              <p className="kelly-wordmark-left uppercase text-[13px] sm:text-[14px] tracking-[0.22em] text-[#FAF7F2]">
                 NAVIGATION
               </p>
               <ul className="space-y-3 font-editorial text-[15.5px] leading-[1.55] text-[#FAF7F2]/85">
@@ -78,7 +78,7 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
             </div>
 
             <div className="space-y-4">
-              <p className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#FAF7F2]">
+              <p className="kelly-wordmark-left uppercase text-[13px] sm:text-[14px] tracking-[0.22em] text-[#FAF7F2]">
                 CONTACT DETAILS
               </p>
               <ul className="space-y-3 font-editorial text-[15.5px] leading-[1.6] text-[#FAF7F2]/85">
@@ -124,17 +124,17 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
       <div className="w-full px-3 sm:px-6 lg:px-10 pt-2 pb-6 sm:pb-8 text-center select-none overflow-hidden">
         <div className="flex justify-center">
           <span
-            className={`kelly-wordmark uppercase leading-[0.88] text-[#FAF7F2] whitespace-nowrap tracking-[0.01em] ${
+            className={`kelly-wordmark uppercase leading-[0.88] text-[#FAF7F2] whitespace-nowrap tracking-[0.22em] ${
               isHome
-                ? 'text-[clamp(1.25rem,5.9vw,1.8rem)] sm:text-[clamp(1.65rem,6.55vw,6.8rem)]'
-                : 'text-[clamp(1.7rem,8.4vw,2.6rem)] sm:text-[clamp(2.2rem,9.1vw,9.2rem)]'
+                ? 'text-[clamp(1.45rem,7.4vw,2.2rem)] sm:text-[clamp(1.9rem,7.6vw,8.2rem)]'
+                : 'text-[clamp(2.1rem,10.8vw,3.1rem)] sm:text-[clamp(2.8rem,10.8vw,10.6rem)]'
             }`}
           >
             {isHome ? 'RM DESIGN STUDIO' : 'RISHA MEHTA'}
           </span>
         </div>
         <div className="flex justify-center mt-2.5 sm:mt-4">
-          <span className="kelly-wordmark uppercase leading-none text-[#FAF7F2]/90 whitespace-nowrap tracking-[0.18em] text-[clamp(0.68rem,2.6vw,0.85rem)] sm:text-[clamp(0.78rem,1.45vw,1.35rem)]">
+          <span className="kelly-wordmark uppercase leading-none text-[#FAF7F2]/90 whitespace-nowrap tracking-[0.32em] text-[clamp(0.75rem,3vw,0.98rem)] sm:text-[clamp(0.9rem,1.75vw,1.65rem)]">
             {isHome ? 'RISHA MEHTA' : 'RM DESIGN STUDIO'}
           </span>
         </div>

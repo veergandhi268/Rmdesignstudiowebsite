@@ -107,11 +107,11 @@ export const AboutPage: React.FC<AboutPageProps> = () => {
           <div className="max-w-2xl">
             <div className="flex items-center gap-3 mb-3 sm:mb-4">
               <span className="inline-block w-7 h-px bg-[#FAF7F2]/65" />
-              <p className="kelly-wordmark-left text-[11px] sm:text-[13.5px] lg:text-[14.5px] tracking-[0.06em] uppercase text-[#FAF7F2]/90 max-w-[85%] sm:max-w-none">
+              <p className="kelly-wordmark-left text-[11.5px] sm:text-[14px] lg:text-[15.5px] tracking-[0.16em] sm:tracking-[0.22em] uppercase text-[#FAF7F2]/90 max-w-[85%] sm:max-w-none">
                 FOUNDER &amp; PRINCIPAL ARCHITECT
               </p>
             </div>
-            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[38px] sm:text-[56px] lg:text-[72px] leading-[1.01] tracking-[-0.015em]">
+            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[38px] sm:text-[56px] lg:text-[72px] leading-[1.01] tracking-[0.015em]">
               Ar. Risha Mehta
             </h1>
           </div>
@@ -127,7 +127,7 @@ export const AboutPage: React.FC<AboutPageProps> = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             {/* Left Column: Title Heading */}
             <div className="lg:col-span-2 pt-1">
-              <h2 className="font-display-serif uppercase text-[15px] sm:text-[17px] tracking-[0.03em] text-[#161412]">
+              <h2 className="font-display-serif uppercase text-[18px] sm:text-[21px] tracking-[0.22em] text-[#161412]">
                 ABOUT
               </h2>
             </div>
@@ -173,7 +173,7 @@ export const AboutPage: React.FC<AboutPageProps> = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 items-start">
             <div className="lg:col-span-5 space-y-8">
               <div>
-                <span className="kelly-wordmark-left text-[12.5px] sm:text-[13px] tracking-[0.04em] uppercase text-[#6E655B]">
+                <span className="kelly-wordmark-left text-[13px] sm:text-[14px] tracking-[0.22em] uppercase text-[#6E655B]">
                   01 / HOW WE WORK
                 </span>
                 <h2 className="font-display-serif text-[36px] sm:text-[48px] leading-[1.05] mt-3">

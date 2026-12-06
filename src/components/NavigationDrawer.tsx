@@ -79,7 +79,7 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
               >
                 <div>
                   <div
-                    className={`font-editorial text-[26px] sm:text-[32px] leading-tight tracking-[0.01em] group-hover:opacity-70 transition-opacity duration-300 ${
+                    className={`font-editorial text-[26px] sm:text-[32px] leading-tight tracking-[0.022em] group-hover:opacity-70 transition-opacity duration-300 ${
                       isCurrent ? 'opacity-65 underline underline-offset-4' : ''
                     }`}
                   >

@@ -212,7 +212,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             {/* Left Column: Project Title */}
             <div className="lg:col-span-4">
-              <h1 className="font-display-serif uppercase text-[16px] sm:text-[18px] lg:text-[20px] leading-[1.12] tracking-[0.02em] text-[#161412] max-w-[85%]">
+              <h1 className="font-display-serif uppercase text-[19px] sm:text-[22px] lg:text-[25px] leading-[1.14] tracking-[0.16em] sm:tracking-[0.20em] text-[#161412] max-w-[90%]">
                 {project.title}
               </h1>
             </div>
@@ -221,7 +221,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
             <div className="lg:col-span-8">
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8">
                 <div>
-                  <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
+                  <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.22em] text-[#161412] block">
                     LOCATION
                   </span>
                   <p className="font-secondary text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
@@ -230,7 +230,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                 </div>
 
                 <div>
-                  <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
+                  <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.22em] text-[#161412] block">
                     AREA
                   </span>
                   <p className="font-secondary text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
@@ -239,7 +239,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                 </div>
 
                 <div>
-                  <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
+                  <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.22em] text-[#161412] block">
                     TIMELINE
                   </span>
                   <p className="font-secondary text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
@@ -248,7 +248,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                 </div>
 
                 <div>
-                  <span className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#161412] block">
+                  <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.22em] text-[#161412] block">
                     YEAR
                   </span>
                   <p className="font-secondary text-[15px] sm:text-[16px] text-[#161412]/80 mt-1">
@@ -261,7 +261,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-start">
             <div className="lg:col-span-4">
-              <h2 className="kelly-wordmark-left uppercase text-[14px] sm:text-[15px] tracking-[0.04em] text-[#161412]">
+              <h2 className="kelly-wordmark-left uppercase text-[14.5px] sm:text-[15.5px] tracking-[0.22em] text-[#161412]">
                 ABOUT THE PROJECT
               </h2>
             </div>
@@ -329,7 +329,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
           (activeTab === 'ALL' || activeTab === 'VIDEOS') && (
             <section className="space-y-12">
               <div className="pb-6 border-b border-[#161412]/12">
-                <span className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.04em] text-[#6E655B]">
+                <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13.5px] tracking-[0.22em] text-[#6E655B]">
                   CLIENT PERSPECTIVE
                 </span>
                 <h2 className="font-display-serif text-[32px] sm:text-[42px] leading-tight mt-2">
@@ -385,7 +385,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
           (activeTab === 'ALL' || activeTab === 'VIDEOS') && (
             <section className="space-y-12">
               <div className="pb-6 border-b border-[#161412]/12">
-                <span className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.04em] text-[#6E655B]">
+                <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13.5px] tracking-[0.22em] text-[#6E655B]">
                   MOVING ARCHITECTURE
                 </span>
                 <h2 className="font-display-serif text-[32px] sm:text-[42px] leading-tight mt-2">
@@ -464,7 +464,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
                           )}
                         </div>
                         <div className="md:col-span-7 space-y-3">
-                          <span className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.04em] text-[#8E7961]">
+                          <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13.5px] tracking-[0.22em] text-[#8E7961]">
                             FEATURED WALKTHROUGH
                           </span>
                           <h3 className="font-display-serif text-[26px] sm:text-[32px] leading-tight">
@@ -497,7 +497,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
           (activeTab === 'ALL' || activeTab === 'SITE_PHOTOS') && (
             <section className="space-y-12">
               <div className="pb-6 border-b border-[#161412]/12">
-                <span className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.04em] text-[#6E655B]">
+                <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13.5px] tracking-[0.22em] text-[#6E655B]">
                   COMPLETED PHOTOGRAPHY
                 </span>
                 <h2 className="font-display-serif text-[32px] sm:text-[42px] leading-tight mt-2">
@@ -635,7 +635,7 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
             onClick={(e) => e.stopPropagation()}
           >
             <div className="space-y-0.5">
-              <p className="kelly-wordmark-left uppercase text-[12px] tracking-[0.04em] text-[#C5AF90]">
+              <p className="kelly-wordmark-left uppercase text-[12.5px] tracking-[0.20em] text-[#C5AF90]">
                 {project.title}
               </p>
               <p className="font-editorial text-[16px] sm:text-[18px]">

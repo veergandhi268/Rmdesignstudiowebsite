@@ -159,12 +159,12 @@ export const ContactPage: React.FC<ContactPageProps> = ({
           <div className="max-w-2xl animate-fade-up">
             <div className="flex items-center gap-3 mb-3 sm:mb-4">
               <span className="inline-block w-7 h-px bg-[#FAF7F2]/65" />
-              <p className="kelly-wordmark-left text-[12px] sm:text-[13.5px] lg:text-[14.5px] tracking-[0.06em] uppercase text-[#FAF7F2]/90">
+              <p className="kelly-wordmark-left text-[12.5px] sm:text-[14px] lg:text-[15.5px] tracking-[0.20em] uppercase text-[#FAF7F2]/90">
                 PRIVATE CONSULTATIONS
               </p>
             </div>
 
-            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[34px] sm:text-[52px] lg:text-[68px] leading-[1.01] tracking-[-0.015em]">
+            <h1 className="font-display-serif font-normal text-[#FAF7F2] text-[34px] sm:text-[52px] lg:text-[68px] leading-[1.01] tracking-[0.015em]">
               Design Starts
               <br />
               With a Conversation
@@ -181,7 +181,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
             <div className="lg:col-span-5 space-y-10">
               <div className="space-y-4">
                 <div>
-                  <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#161412]">
+                  <span className="kelly-wordmark-left uppercase text-[13px] sm:text-[14px] tracking-[0.22em] text-[#161412]">
                     RM DESIGN STUDIO
                   </span>
                 </div>
@@ -194,7 +194,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
               <div className="border-t border-b border-[#161412]/12 divide-y divide-[#161412]/12">
                 <div className="py-5 sm:py-6 space-y-2.5">
                   <div>
-                    <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#161412]">
+                    <span className="kelly-wordmark-left uppercase text-[13px] sm:text-[14px] tracking-[0.22em] text-[#161412]">
                       DIRECT TELEPHONE
                     </span>
                   </div>
@@ -211,7 +211,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
 
                 <div className="py-5 sm:py-6 space-y-2.5">
                   <div>
-                    <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#161412]">
+                    <span className="kelly-wordmark-left uppercase text-[13px] sm:text-[14px] tracking-[0.22em] text-[#161412]">
                       STUDIO EMAIL
                     </span>
                   </div>
@@ -228,7 +228,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
 
                 <div className="py-5 sm:py-6 space-y-2.5">
                   <div>
-                    <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#161412]">
+                    <span className="kelly-wordmark-left uppercase text-[13px] sm:text-[14px] tracking-[0.22em] text-[#161412]">
                       STUDIO OFFICE
                     </span>
                   </div>
@@ -261,7 +261,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
               <div className="pb-6 border-b border-[#161412]/14 flex items-baseline justify-between gap-4">
                 <div>
                   <div>
-                    <span className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.04em] text-[#161412]">
+                    <span className="kelly-wordmark-left uppercase text-[13px] sm:text-[14px] tracking-[0.22em] text-[#161412]">
                       PROJECT INQUIRY
                     </span>
                   </div>
@@ -311,7 +311,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                       <div className="mb-1.5">
                         <label
                           htmlFor="contact-name"
-                          className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.03em] text-[#161412]/80"
+                          className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.20em] text-[#161412]/80"
                         >
                           FULL NAME *
                         </label>
@@ -331,7 +331,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                       <div className="mb-1.5">
                         <label
                           htmlFor="contact-email"
-                          className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.03em] text-[#161412]/80"
+                          className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.20em] text-[#161412]/80"
                         >
                           EMAIL ADDRESS *
                         </label>
@@ -354,7 +354,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                       <div className="mb-1.5">
                         <label
                           htmlFor="contact-phone"
-                          className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.03em] text-[#161412]/80"
+                          className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.20em] text-[#161412]/80"
                         >
                           PHONE NUMBER *
                         </label>
@@ -374,7 +374,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                       <div className="mb-1.5">
                         <label
                           htmlFor="contact-city"
-                          className="kelly-wordmark-left uppercase text-[12px] sm:text-[12.5px] tracking-[0.03em] text-[#161412]/80"
+                          className="kelly-wordmark-left uppercase text-[12.5px] sm:text-[13px] tracking-[0.20em] text-[#161412]/80"
                         >
                           LOCATION
                         </label>

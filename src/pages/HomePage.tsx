@@ -47,10 +47,10 @@ export const HomePage: React.FC<HomePageProps> = ({
       <section className="bg-[#F5F1EB] text-[#161412] py-16 sm:py-28">
         <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
           <div className="max-w-4xl space-y-5">
-            <span className="kelly-wordmark-left text-[11px] sm:text-[14px] tracking-[0.05em] uppercase text-[#6E655B] block max-w-[85%] sm:max-w-none leading-[1.4]">
+            <span className="kelly-wordmark-left text-[11.5px] sm:text-[14px] tracking-[0.16em] sm:tracking-[0.22em] uppercase text-[#6E655B] block max-w-[85%] sm:max-w-none leading-[1.4]">
               RM DESIGN STUDIO · BY AR. RISHA MEHTA
             </span>
-            <p className="font-display-serif text-[26px] sm:text-[42px] leading-[1.15] tracking-[-0.015em]">
+            <p className="font-display-serif text-[26px] sm:text-[42px] leading-[1.15] tracking-[0.018em]">
               Bespoke residential interiors and modern commercial spaces.
             </p>
           </div>
@@ -84,7 +84,7 @@ export const HomePage: React.FC<HomePageProps> = ({
 
             <div className="absolute inset-x-0 bottom-8 sm:bottom-14 px-5 sm:px-6 flex flex-col items-center text-center">
               <div className="max-w-[85%] mx-auto">
-                <h2 className="kelly-wordmark uppercase text-[#FAF7F2] text-[24px] sm:text-[32px] lg:text-[36px] leading-[1.06] tracking-[0.02em] drop-shadow-[0_2px_14px_rgba(0,0,0,0.45)]">
+                <h2 className="kelly-wordmark uppercase text-[#FAF7F2] text-[26px] sm:text-[36px] lg:text-[42px] leading-[1.06] tracking-[0.22em] sm:tracking-[0.28em] drop-shadow-[0_2px_14px_rgba(0,0,0,0.45)]">
                   {item.title}
                 </h2>
               </div>

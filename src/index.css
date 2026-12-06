@@ -2,13 +2,13 @@
 
 @theme {
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-serif: 'Big Caslon', 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
+  --font-serif: 'Big Caslon', 'Libre Caslon Text', Georgia, serif;
   --font-mono: 'Inter', monospace;
 }
 
 :root {
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-serif: 'Big Caslon', 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
+  --font-serif: 'Big Caslon', 'Libre Caslon Text', Georgia, serif;
   --bg-limestone: #f5f1eb;
   --bg-travertine: #eae3d7;
   --bg-obsidian: #151311;
@@ -27,13 +27,13 @@
     overflow-x: clip;
     background-color: var(--bg-limestone);
     color: var(--ink-obsidian);
-    font-family: 'Big Caslon', 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
+    font-family: 'Big Caslon', 'Libre Caslon Text', Georgia, serif;
     font-variant-numeric: lining-nums tabular-nums;
   }
 
   body {
     overflow-x: clip;
-    font-family: 'Big Caslon', 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
+    font-family: 'Big Caslon', 'Libre Caslon Text', Georgia, serif;
     font-weight: 500;
     font-variant-numeric: lining-nums tabular-nums;
     -webkit-font-smoothing: antialiased;
@@ -50,35 +50,42 @@
 }
 
 @layer components {
-  /* Primary: Big Caslon (medium) */
+  /* Primary: Big Caslon (medium) calibrated to previous Libre Caslon Text x-height & measure */
   .font-editorial {
-    font-family: 'Big Caslon', 'Libre Caslon Display', 'Libre Caslon Text', Georgia, serif;
+    font-family: 'Big Caslon', 'Libre Caslon Text', Georgia, serif;
     font-weight: 500;
+    font-size-adjust: 0.522;
+    letter-spacing: 0.022em;
   }
 
-  /* Title: Sirenik (regular) */
+  /* Title: Sirenik (regular) calibrated to previous headline cap-height & measure */
   .font-display-serif {
     font-family: 'Sirenik', 'Italiana', Georgia, serif;
     font-weight: 400;
+    font-size-adjust: 0.545;
+    letter-spacing: 0.018em;
   }
 
   .kelly-wordmark {
     font-family: 'Sirenik', 'Italiana', Georgia, serif;
     font-weight: 400;
+    font-size-adjust: none;
     display: inline-block;
   }
 
-  /* Secondary: Inter (regular) for small UI labels, captions & controls */
+  /* Secondary: Inter (regular) calibrated for labels, eyebrows, metadata & controls */
   .kelly-wordmark-left,
   .font-secondary {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     font-weight: 400;
+    font-size-adjust: none;
   }
 
   .font-display-wide,
   .font-sans-ui {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     font-weight: 400;
+    font-size-adjust: none;
   }
 
   /* Gallery hairline hover underline */

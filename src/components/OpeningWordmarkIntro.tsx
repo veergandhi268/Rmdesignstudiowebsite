@@ -34,18 +34,18 @@ export const OpeningWordmarkIntro: React.FC<OpeningWordmarkIntroProps> = ({
       <div className="kw-intro-logo w-full mx-auto max-w-[1600px] px-4 sm:px-8 lg:px-14 pt-4 sm:pt-5 pb-2 text-[#FAF7F2] drop-shadow-[0_2px_20px_rgba(18,16,14,0.3)]">
         {/* Desktop (>=1024px): Single wide edge-to-edge row matching Kelly Wearstler intro-glyphs-h */}
         <div className="hidden lg:flex justify-center overflow-hidden">
-          <span className="kw-intro-logo-line kelly-wordmark uppercase leading-[0.88] whitespace-nowrap tracking-[0.025em] text-[min(7.8vw,7.4rem)]">
+          <span className="kw-intro-logo-line kelly-wordmark uppercase leading-[0.88] whitespace-nowrap tracking-[0.26em] text-[min(9.5vw,9rem)]">
             RISHA MEHTA
           </span>
         </div>
 
         {/* Mobile/Tablet (<1024px): Bold stacked 2 rows matching Kelly Wearstler intro-glyphs-v */}
-        <div className="flex lg:hidden flex-col items-center overflow-hidden leading-[0.9] gap-1">
-          <span className="kw-intro-logo-line kelly-wordmark uppercase leading-[0.88] whitespace-nowrap tracking-[0.03em] text-[clamp(2.6rem,14.8vw,5rem)]">
+        <div className="flex lg:hidden flex-col items-center overflow-hidden leading-[0.92] gap-1">
+          <span className="kw-intro-logo-line kelly-wordmark uppercase leading-[0.88] whitespace-nowrap tracking-[0.2em] text-[clamp(3rem,16.5vw,5.6rem)]">
             RISHA
           </span>
           <span
-            className="kw-intro-logo-line kelly-wordmark uppercase leading-[0.88] whitespace-nowrap tracking-[0.03em] text-[clamp(2.6rem,14.8vw,5rem)]"
+            className="kw-intro-logo-line kelly-wordmark uppercase leading-[0.88] whitespace-nowrap tracking-[0.2em] text-[clamp(3rem,16.5vw,5.6rem)]"
             style={{ animationDelay: '70ms' }}
           >
             MEHTA
