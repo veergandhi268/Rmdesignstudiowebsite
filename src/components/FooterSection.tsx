@@ -19,7 +19,7 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
   };
 
   return (
-    <footer className="bg-[#0D0C0B] text-[#FAF7F2] pt-14 sm:pt-24 pb-24 sm:pb-20">
+    <footer className="bg-[#0D0C0B] text-[#FAF7F2] pt-14 sm:pt-24 pb-8">
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 pb-12 sm:pb-24">
           <div className="lg:col-span-5 space-y-4 max-w-md">

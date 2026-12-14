@@ -322,6 +322,11 @@
   box-shadow: -4px 0 25px rgba(221, 42, 123, 0.4);
 }
 
+.social-btn.whatsapp {
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  box-shadow: -4px 0 25px rgba(37, 211, 102, 0.38);
+}
+
 .social-btn::before {
   content: '';
   position: absolute;
@@ -397,4 +402,8 @@
 
 .social-btn.instagram:hover {
   box-shadow: -6px 0 30px rgba(221, 42, 123, 0.7);
+}
+
+.social-btn.whatsapp:hover {
+  box-shadow: -6px 0 30px rgba(37, 211, 102, 0.72);
 }
