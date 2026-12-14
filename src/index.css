@@ -323,8 +323,13 @@
 }
 
 .social-btn.whatsapp {
-  background: linear-gradient(135deg, #25d366, #128c7e);
+  background: #25d366;
   box-shadow: -4px 0 25px rgba(37, 211, 102, 0.38);
+}
+
+.social-btn.whatsapp .social-icon {
+  fill: none;
+  stroke: #fff;
 }
 
 .social-btn::before {
@@ -405,5 +410,6 @@
 }
 
 .social-btn.whatsapp:hover {
+  background: #1ebe5d;
   box-shadow: -6px 0 30px rgba(37, 211, 102, 0.72);
 }
