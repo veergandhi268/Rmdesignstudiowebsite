@@ -455,6 +455,9 @@ export const DESIGN_PROCESS = [
 export const STUDIO_CONTACT = {
   phone: '+91 98200 32572',
   phoneHref: 'tel:+919820032572',
+  whatsappNumber: '919820032572',
+  whatsappHref:
+    'https://wa.me/919820032572?text=Hello%20RM%20Design%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20an%20interior%20design%20project.',
   email: 'rishamdesignstudio@gmail.com',
   emailHref: 'mailto:rishamdesignstudio@gmail.com',
   addressLines: [

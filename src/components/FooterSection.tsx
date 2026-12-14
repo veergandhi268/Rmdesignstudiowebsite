@@ -19,7 +19,7 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
   };
 
   return (
-    <footer className="bg-[#0D0C0B] text-[#FAF7F2] pt-14 sm:pt-24 pb-8">
+    <footer className="bg-[#0D0C0B] text-[#FAF7F2] pt-14 sm:pt-24 pb-24 sm:pb-20">
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 pb-12 sm:pb-24">
           <div className="lg:col-span-5 space-y-4 max-w-md">
@@ -141,7 +141,7 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
       </div>
 
       {/* Extreme Bottom Legal & Agency Attribution Row */}
-      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 pt-5 border-t border-[#FAF7F2]/12 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13px] sm:text-[13.5px] text-[#FAF7F2]/75 font-secondary">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-14 pt-5 border-t border-[#FAF7F2]/12 flex flex-col lg:flex-row items-center justify-between gap-4 text-[13px] sm:text-[13.5px] text-[#FAF7F2]/75 font-secondary">
         <button
           type="button"
           onClick={scrollToTop}
@@ -150,9 +150,33 @@ export const FooterSection: React.FC<FooterSectionProps> = ({
           Back to Top ↑
         </button>
 
-        <span className="text-[13px] sm:text-[13.5px] text-[#FAF7F2]/85">
-          RM Design Studio {new Date().getFullYear()} © All Rights Reserved
-        </span>
+        <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[13px] sm:text-[13.5px]">
+          <span className="text-[#FAF7F2]/85">
+            RM Design Studio {new Date().getFullYear()} © All Rights Reserved
+          </span>
+          <a
+            href="/terms"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('terms');
+            }}
+            data-active={activePage === 'terms'}
+            className="editorial-link hover:text-[#FAF7F2] transition-colors cursor-pointer"
+          >
+            Terms &amp; Conditions
+          </a>
+          <a
+            href="/privacy-policy"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('privacy');
+            }}
+            data-active={activePage === 'privacy'}
+            className="editorial-link hover:text-[#FAF7F2] transition-colors cursor-pointer"
+          >
+            Privacy Policy
+          </a>
+        </div>
 
         <a
           href="https://www.snehaenterprises.in"

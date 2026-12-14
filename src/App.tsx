@@ -4,12 +4,15 @@ import { OpeningWordmarkIntro } from './components/OpeningWordmarkIntro';
 import { NavigationDrawer } from './components/NavigationDrawer';
 import { FooterSection } from './components/FooterSection';
 import { FloatingSocialBar } from './components/FloatingSocialBar';
+import { FloatingWhatsAppButton } from './components/FloatingWhatsAppButton';
 import { VideoPrewarmer } from './components/VideoPrewarmer';
 import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { PortfolioPage } from './pages/PortfolioPage';
 import { ProjectDetailPage } from './pages/ProjectDetailPage';
 import { ContactPage } from './pages/ContactPage';
+import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
+import { TermsPage } from './pages/TermsPage';
 import { PROJECTS } from './data/studioData';
 import type { PageRoute, ProjectItem } from './types';
 
@@ -23,6 +26,12 @@ function parseLocation(pathname: string): ParsedLocation {
   if (clean === '/about') return { page: 'about', projectSlug: null };
   if (clean === '/portfolio') return { page: 'portfolio', projectSlug: null };
   if (clean === '/contact') return { page: 'contact', projectSlug: null };
+  if (clean === '/privacy-policy' || clean === '/privacy') {
+    return { page: 'privacy', projectSlug: null };
+  }
+  if (clean === '/terms' || clean === '/terms-and-conditions') {
+    return { page: 'terms', projectSlug: null };
+  }
   if (clean.startsWith('/portfolio/')) {
     const slug = clean.replace('/portfolio/', '');
     if (PROJECTS.some((p) => p.slug === slug)) {
@@ -43,6 +52,10 @@ function pathnameFor(page: PageRoute, projectSlug: string | null = null): string
       return projectSlug ? `/portfolio/${projectSlug}` : '/portfolio';
     case 'contact':
       return '/contact';
+    case 'privacy':
+      return '/privacy-policy';
+    case 'terms':
+      return '/terms';
     default:
       return '/';
   }
@@ -218,6 +231,12 @@ export function App() {
             isHeroPlaying={isHeroPlaying}
           />
         )}
+        {locationState.page === 'privacy' && (
+          <PrivacyPolicyPage onNavigate={handleNavigate} />
+        )}
+        {locationState.page === 'terms' && (
+          <TermsPage onNavigate={handleNavigate} />
+        )}
       </main>
 
       <FooterSection
@@ -234,6 +253,7 @@ export function App() {
       />
 
       <FloatingSocialBar visible={!isMenuOpen} />
+      <FloatingWhatsAppButton visible={!isMenuOpen && !isIntroActive} />
       <VideoPrewarmer activePage={locationState.page} />
     </div>
   );

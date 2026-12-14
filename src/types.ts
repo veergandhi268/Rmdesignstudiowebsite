@@ -1,4 +1,11 @@
-export type PageRoute = 'home' | 'about' | 'portfolio' | 'project' | 'contact';
+export type PageRoute =
+  | 'home'
+  | 'about'
+  | 'portfolio'
+  | 'project'
+  | 'contact'
+  | 'privacy'
+  | 'terms';
 
 export interface VideoClipSpec {
   posterTime: number;
