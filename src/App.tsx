@@ -253,7 +253,7 @@ export function App() {
       />
 
       <FloatingSocialBar visible={!isMenuOpen} />
-      <FloatingWhatsAppButton visible={!isMenuOpen && !isIntroActive} />
+      <FloatingWhatsAppButton visible={!isMenuOpen} />
       <VideoPrewarmer activePage={locationState.page} />
     </div>
   );
